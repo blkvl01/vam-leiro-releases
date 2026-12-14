@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 350,
- "updated": "2026-11-11T13:45:54+00:00",
+ "revision": 351,
+ "updated": "2026-12-14T12:37:08+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -78,6 +78,14 @@
    "source": "ellenorzes",
    "updated": "2026-10-15T08:07:22+00:00",
    "by": "Szótárellenőrzés 2026-10-15"
+  },
+  {
+   "en": "activated carbon",
+   "hu": "bambusszén növényeknek",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-14T12:37:07+00:00",
+   "by": "vilmos.bilek"
   },
   {
    "en": "activated carbon filter",
@@ -3588,6 +3596,14 @@
    "by": "csilla.szabo"
   },
   {
+   "en": "digital watch",
+   "hu": "óra",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-14T12:37:07+00:00",
+   "by": "vilmos.bilek"
+  },
+  {
    "en": "dinner bag",
    "hu": "ebédtáska",
    "status": "approved",
@@ -4608,6 +4624,14 @@
    "hu": "alvómaszk",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "eye glasses",
+   "hu": "szemüveg",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-14T12:37:07+00:00",
+   "by": "vilmos.bilek"
   },
   {
    "en": "eye mask",
@@ -8892,6 +8916,14 @@
    "status": "approved",
    "source": "tanulas-2026-10-14",
    "note": "„evezés”"
+  },
+  {
+   "en": "paint",
+   "hu": "autófesték",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-14T12:37:07+00:00",
+   "by": "vilmos.bilek"
   },
   {
    "en": "paint brush",
