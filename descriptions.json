@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 351,
- "updated": "2026-12-14T12:37:08+00:00",
+ "revision": 352,
+ "updated": "2026-12-14T15:16:15+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -7154,6 +7154,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "keychain",
+   "hu": "kulcstartó",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-14T15:16:14+00:00",
+   "by": "vilmos.bilek"
+  },
+  {
    "en": "keychain decoration",
    "hu": "kulcstartó",
    "status": "approved",
@@ -13052,6 +13060,14 @@
    "hu": "vontatóheveder",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "towel",
+   "hu": "törölköző",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-14T15:16:14+00:00",
+   "by": "vilmos.bilek"
   },
   {
    "en": "towel for toiletries",
