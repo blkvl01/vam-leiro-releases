@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 375,
- "updated": "2026-12-15T12:27:35+00:00",
+ "revision": 376,
+ "updated": "2026-12-15T12:46:23+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -7395,6 +7395,14 @@
    "hu": "csengettyű",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "joss stick",
+   "hu": "Illatosító",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-15T12:46:23+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "en": "jump rope",
