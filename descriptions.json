@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 376,
- "updated": "2026-12-15T12:46:23+00:00",
+ "revision": 377,
+ "updated": "2026-12-15T12:46:26+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -7841,6 +7841,14 @@
    "source": "kozos",
    "updated": "2026-10-25T14:24:53+00:00",
    "by": "lili.lorge"
+  },
+  {
+   "en": "lip stick",
+   "hu": "rúzs",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-15T12:46:26+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "en": "lipstick bag",
