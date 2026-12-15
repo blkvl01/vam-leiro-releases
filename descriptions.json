@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 386,
- "updated": "2026-12-15T12:54:35+00:00",
+ "revision": 387,
+ "updated": "2026-12-15T18:51:29+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -11586,6 +11586,14 @@
    "hu": "tengelykapcsoló",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "shaker cup",
+   "hu": "shaker",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-15T18:51:29+00:00",
+   "by": "csilla.szabo"
   },
   {
    "en": "shampoo",
