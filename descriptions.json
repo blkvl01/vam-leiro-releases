@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 363,
- "updated": "2026-12-15T12:23:57+00:00",
+ "revision": 364,
+ "updated": "2026-12-15T12:24:07+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -1630,6 +1630,14 @@
    "status": "approved",
    "source": "tanulas-2026-10-14",
    "note": "„vajas pisztoly”"
+  },
+  {
+   "en": "button batteries",
+   "hu": "Gombelem",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-15T12:24:07+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "en": "button cover",
