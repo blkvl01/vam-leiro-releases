@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 353,
- "updated": "2026-12-14T15:38:34+00:00",
+ "revision": 354,
+ "updated": "2026-12-15T09:47:15+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -530,6 +530,14 @@
    "by": "Szótárellenőrzés 2026-10-14"
   },
   {
+   "en": "back massager",
+   "hu": "Fa masszázseszköz",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-15T09:47:15+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
    "en": "back scratcher",
    "hu": "hátvakaró",
    "status": "approved",
@@ -968,6 +976,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "beauty needle",
+   "hu": "Arcápoló készlet",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-15T09:47:15+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
    "en": "beauty tool",
    "hu": "szépségápolási eszköz",
    "status": "approved",
@@ -1006,6 +1022,14 @@
    "status": "approved",
    "source": "tanulas-2026-10-14",
    "note": "„ágynemű kényelmes”"
+  },
+  {
+   "en": "bedhead cover",
+   "hu": "Kanapéhuzat",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-15T09:47:15+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "en": "bee gear",
@@ -1333,6 +1357,14 @@
    "hu": "könyvtáska",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "book clips",
+   "hu": "könyvlapozó",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-15T09:47:15+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "en": "book cover",
@@ -1849,6 +1881,14 @@
    "by": "lili.lorge"
   },
   {
+   "en": "car reservoir",
+   "hu": "szélvédőmosó folyadéktartály kupak",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-15T09:47:15+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
    "en": "car retainer clip",
    "hu": "ajtókárpit kapocs",
    "status": "approved",
@@ -2178,6 +2218,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "chain saw blade",
+   "hu": "láncfűrész lánc tároló állvány",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-15T09:47:15+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
    "en": "chain saw sharpener",
    "hu": "láncfűrészélező",
    "status": "approved",
@@ -2373,6 +2421,14 @@
    "status": "approved",
    "source": "tanulas-2026-10-14",
    "note": "HS 6804 – csiszolókorong, nem fém fűrészlap"
+  },
+  {
+   "en": "clamp for office use",
+   "hu": "stúdióháttér-rögzítő készlet",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-15T09:47:15+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "en": "cleaning agents",
@@ -2594,6 +2650,14 @@
    "source": "ellenorzes",
    "updated": "2026-10-14T12:57:25+00:00",
    "by": "Szótárellenőrzés 2026-10-14"
+  },
+  {
+   "en": "coin purse",
+   "hu": "Sminktáska",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-15T09:47:15+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "en": "collapsible musical instrument",
@@ -3024,6 +3088,14 @@
    "hu": "pohárfedő",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "cup set",
+   "hu": "Pohár szett",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-15T09:47:15+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "en": "cup sleeve",
@@ -3697,6 +3769,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "disposable masks",
+   "hu": "Eldobható arckmaszk",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-15T09:47:15+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
    "en": "disposable slippers",
    "hu": "eldobható papucs",
    "status": "approved",
@@ -3981,6 +4061,14 @@
    "by": "Szótárellenőrzés 2026-10-15"
   },
   {
+   "en": "dropper bottle",
+   "hu": "pipettás cseppentőflakon",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-15T09:47:15+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
    "en": "dumbbells",
    "hu": "kézisúlyzó",
    "status": "approved",
@@ -4070,6 +4158,14 @@
    "source": "kozos",
    "updated": "2026-10-20T06:59:12+00:00",
    "by": "erika.csikos"
+  },
+  {
+   "en": "ear wire",
+   "hu": "Fültisztító pálcika szálas véggel",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-15T09:47:15+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "en": "earmuff for machines and instruments",
@@ -4510,6 +4606,14 @@
    "by": "Szótárellenőrzés 2026-10-15"
   },
   {
+   "en": "engraving pen",
+   "hu": "gravírozó toll",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-15T09:47:15+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
    "en": "engraving tool",
    "hu": "gravírozó szerszám",
    "status": "approved",
@@ -4677,6 +4781,14 @@
    "status": "approved",
    "source": "tanulas-2026-10-14",
    "note": "„templomfedél” – súlyos félrefordítás"
+  },
+  {
+   "en": "eyelash bottle",
+   "hu": "Szempillaspirál tubus",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-15T09:47:15+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "en": "eyelash brush",
@@ -5040,6 +5152,14 @@
    "source": "kozos",
    "updated": "2026-10-28T20:32:24+00:00",
    "by": "csilla.szabo"
+  },
+  {
+   "en": "fire blanket",
+   "hu": "Hőálló szönyeg",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-15T09:47:15+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "en": "fireplace fan",
@@ -5814,6 +5934,14 @@
    "by": "mariann.gyori"
   },
   {
+   "en": "golf shoes",
+   "hu": "Női golfcipő",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-15T09:47:15+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
    "en": "grabber reacher",
    "hu": "fogóbot",
    "status": "approved",
@@ -6229,6 +6357,14 @@
    "note": "egyeztetve 10-14"
   },
   {
+   "en": "handmade paper",
+   "hu": "papírkártya",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-15T09:47:15+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
    "en": "handmade tools",
    "hu": "Precíziós Varrássegéd Professzionális és Otthoni Használatra",
    "status": "approved",
@@ -6398,6 +6534,22 @@
    "hu": "fejdísz",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "head massager",
+   "hu": "Fa masszázseszköz",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-15T09:47:15+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "en": "headband set",
+   "hu": "fejpánt",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-15T09:47:15+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "en": "headbands",
@@ -7253,6 +7405,14 @@
    "by": "adrienn.ellenbacher"
   },
   {
+   "en": "knife holder",
+   "hu": "Késtároló",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-15T09:47:15+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
    "en": "knife sharpener",
    "hu": "késélező",
    "status": "approved",
@@ -7713,6 +7873,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "manicure set",
+   "hu": "körömdiszítő ecsetkészlet",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-15T09:47:15+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
    "en": "manual crusher",
    "hu": "kézi aprító",
    "status": "approved",
@@ -8145,6 +8313,14 @@
    "hu": "havi naptár",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "mop",
+   "hu": "felmosó",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-15T09:47:15+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "en": "mop cloths",
@@ -8799,6 +8975,14 @@
    "by": "Szótárellenőrzés 2026-10-15"
   },
   {
+   "en": "oil brush",
+   "hu": "konyhai kenőecset",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-15T09:47:15+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
    "en": "oil injector",
    "hu": "olajozó",
    "status": "approved",
@@ -8938,6 +9122,14 @@
    "hu": "ecset",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "paint stirrer",
+   "hu": "Többfunkciós Festékkeverő Eszköz",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-15T09:47:15+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "en": "painted egg",
@@ -9199,6 +9391,14 @@
    "hu": "ceruza",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "pencil lead",
+   "hu": "Faipari ceruza",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-15T09:47:15+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "en": "pencil sharpener",
@@ -9552,6 +9752,14 @@
    "hu": "párna",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "pillow case",
+   "hu": "Ágynemű huzat",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-15T09:47:15+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "en": "pillowcase",
@@ -10732,6 +10940,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "sanitary nursing pads",
+   "hu": "eldobható melltartóbetét",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-15T09:47:15+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
    "en": "santa hat",
    "hu": "mikulássapka",
    "status": "approved",
@@ -10901,6 +11117,14 @@
    "status": "approved",
    "source": "tanulas-2026-10-14",
    "note": "„tömítő tömítés”"
+  },
+  {
+   "en": "sealing machine",
+   "hu": "Vákuumcsomagoló",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-15T09:47:15+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "en": "sealing sticker",
@@ -11881,6 +12105,14 @@
    "source": "ellenorzes",
    "updated": "2026-10-14T12:57:25+00:00",
    "by": "Szótárellenőrzés 2026-10-14"
+  },
+  {
+   "en": "square tube",
+   "hu": "csőkészlet",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-15T09:47:15+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "en": "squeeze toys",
@@ -13238,6 +13470,14 @@
    "by": "Szótárellenőrzés 2026-10-14"
   },
   {
+   "en": "triangular shawl",
+   "hu": "háromszögkendő",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-15T09:47:15+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
    "en": "trimmer spool",
    "hu": "fűkaszadamil-orsó",
    "status": "approved",
@@ -13363,6 +13603,14 @@
    "status": "approved",
    "source": "tanulas-2026-10-14",
    "note": "„Alsónemű tartály” – tank = trikó"
+  },
+  {
+   "en": "upright brooms",
+   "hu": "Seprű és lapát szett",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-15T09:47:15+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "en": "urine bag",
@@ -13993,6 +14241,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "wire saw",
+   "hu": "gyémánthuzal fűrész",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-15T09:47:15+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
    "en": "wire slots",
    "hu": "kábelcsatorna",
    "status": "approved",
@@ -14272,6 +14528,7 @@
   "hard rubber": "gumi",
   "hemp": "kender",
   "high speed steel": "acél",
+  "horn": "bivalyszarú",
   "human hair": "emberi haj",
   "iron": "vas",
   "jute": "juta",
@@ -14281,6 +14538,7 @@
   "linen&ramie": "len",
   "lyocell": "tencel",
   "man made fibre": "műszál",
+  "man made fibres": "Poliészter",
   "metal": "fém",
   "microfiber": "mikroszál",
   "microfiber coating materials": "műbőr",
