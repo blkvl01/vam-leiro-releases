@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 370,
- "updated": "2026-12-15T12:26:40+00:00",
+ "revision": 371,
+ "updated": "2026-12-15T12:26:54+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -6236,6 +6236,14 @@
    "hu": "hajfésűkészlet",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "hair conditioner",
+   "hu": "Hajformázó spray",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-15T12:26:54+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "en": "hair dryer holder",
