@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 378,
- "updated": "2026-12-15T12:46:31+00:00",
+ "revision": 379,
+ "updated": "2026-12-15T12:46:50+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -8403,6 +8403,14 @@
    "hu": "mobiltelefon-lánc",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "mobile phone charger",
+   "hu": "USB töltő adapter",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-15T12:46:50+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "en": "mobile phone holder",
