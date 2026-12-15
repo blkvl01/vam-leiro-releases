@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 380,
- "updated": "2026-12-15T12:46:58+00:00",
+ "revision": 381,
+ "updated": "2026-12-15T12:48:41+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -9894,6 +9894,14 @@
    "hu": "fotóalbum",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "photo camera",
+   "hu": "Digitális fényképezőgép",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-15T12:48:41+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "en": "photo clip",
