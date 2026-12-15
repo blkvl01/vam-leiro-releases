@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 364,
- "updated": "2026-12-15T12:24:07+00:00",
+ "revision": 365,
+ "updated": "2026-12-15T12:25:23+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -4519,6 +4519,14 @@
    "hu": "elektronikus ébresztőóra",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "electronic lighter",
+   "hu": "Öngyújtó",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-15T12:25:22+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "en": "electronic musical instrument parts",
