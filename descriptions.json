@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 367,
- "updated": "2026-12-15T12:25:51+00:00",
+ "revision": 368,
+ "updated": "2026-12-15T12:26:11+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -4914,6 +4914,14 @@
    "source": "kozos",
    "updated": "2026-10-23T14:54:31+00:00",
    "by": "csilla.szabo"
+  },
+  {
+   "en": "face massager",
+   "hu": "masszázseszköz",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-15T12:26:11+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "en": "face slimming belt",
