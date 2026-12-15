@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 362,
- "updated": "2026-12-15T12:23:45+00:00",
+ "revision": 363,
+ "updated": "2026-12-15T12:23:57+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -854,6 +854,14 @@
    "hu": "fürdőkesztyű",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "bath salts",
+   "hu": "Fürdősó",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-15T12:23:57+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "en": "bath sponge",
