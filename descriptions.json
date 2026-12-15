@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 358,
- "updated": "2026-12-15T12:21:22+00:00",
+ "revision": 359,
+ "updated": "2026-12-15T12:22:31+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -4656,6 +4656,14 @@
    "hu": "borítékkészlet",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "essence serum",
+   "hu": "Körömápoló",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-15T12:22:31+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "en": "ethernet cable",
