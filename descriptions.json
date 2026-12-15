@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 357,
- "updated": "2026-12-15T09:47:40+00:00",
+ "revision": 358,
+ "updated": "2026-12-15T12:21:22+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -2763,6 +2763,14 @@
    "hu": "edénykészlet",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "compass for outdoor use",
+   "hu": "Szerszámkészlet",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-15T12:21:22+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "en": "compass set",
