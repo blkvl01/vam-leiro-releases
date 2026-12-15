@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 360,
- "updated": "2026-12-15T12:22:56+00:00",
+ "revision": 361,
+ "updated": "2026-12-15T12:23:35+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -10234,6 +10234,14 @@
    "hu": "tréfás kellék",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "pressure gauge",
+   "hu": "nyomásmérő órával",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-15T12:23:35+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "en": "pressure plate",
