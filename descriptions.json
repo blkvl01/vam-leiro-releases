@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 383,
- "updated": "2026-12-15T12:51:53+00:00",
+ "revision": 384,
+ "updated": "2026-12-15T12:52:21+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -12144,6 +12144,14 @@
    "hu": "talajmérő",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "solar lights",
+   "hu": "Napelemes fényfüzér",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-15T12:52:21+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "en": "solid yoga brick",
