@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 384,
- "updated": "2026-12-15T12:52:21+00:00",
+ "revision": 385,
+ "updated": "2026-12-15T12:53:07+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -13007,6 +13007,14 @@
    "hu": "terítő",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "tablet computers",
+   "hu": "Tablet PC",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-15T12:53:07+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "en": "tail wing",
