@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 420,
- "updated": "2026-12-16T11:50:11+00:00",
+ "revision": 421,
+ "updated": "2026-12-16T11:50:21+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -4902,6 +4902,14 @@
    "hu": "szemtapasz",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "eye shadow",
+   "hu": "Szemhéjpúder",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-16T11:50:21+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "en": "eye shadow box",
@@ -15852,6 +15860,13 @@
    "source": "9004109100",
    "code": "9004109100",
    "updated": "2026-12-16T11:50:11+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "en": "eye shadow",
+   "source": "3304200000",
+   "code": "3304200000",
+   "updated": "2026-12-16T11:50:21+00:00",
    "by": "vivien.haraszti"
   },
   {
