@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 406,
- "updated": "2026-12-16T11:41:46+00:00",
+ "revision": 407,
+ "updated": "2026-12-16T11:42:17+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -4553,6 +4553,14 @@
    "source": "ellenorzes",
    "updated": "2026-10-14T12:57:25+00:00",
    "by": "Szótárellenőrzés 2026-10-14"
+  },
+  {
+   "en": "electron microscope",
+   "hu": "Mikroszkóp",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-16T11:42:17+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "en": "electronic alarm clock",
@@ -15692,6 +15700,13 @@
    "source": "9401710000",
    "code": "9401710000",
    "updated": "2026-12-16T11:41:46+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "en": "electron microscope",
+   "source": "9012100000",
+   "code": "9012100000",
+   "updated": "2026-12-16T11:42:17+00:00",
    "by": "vivien.haraszti"
   },
   {
