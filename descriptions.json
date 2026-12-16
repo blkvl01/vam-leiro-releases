@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 440,
- "updated": "2026-12-16T11:58:03+00:00",
+ "revision": 441,
+ "updated": "2026-12-16T11:58:12+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -11829,6 +11829,14 @@
    "by": "erika.csikos"
   },
   {
+   "en": "setting spray",
+   "hu": "Sminkfixáló",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-16T11:58:12+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
    "en": "sewing machine",
    "hu": "varrógép",
    "status": "approved",
@@ -16209,6 +16217,13 @@
    "source": "8422300000",
    "code": "8422300000",
    "updated": "2026-12-16T11:40:42+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "en": "setting spray",
+   "source": "3304990000",
+   "code": "3304990000",
+   "updated": "2026-12-16T11:58:12+00:00",
    "by": "vivien.haraszti"
   },
   {
