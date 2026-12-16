@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 446,
- "updated": "2026-12-16T12:01:41+00:00",
+ "revision": 447,
+ "updated": "2026-12-16T12:02:06+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -15012,6 +15012,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "wood chip",
+   "hu": "Füstölő készlet faforgácsból",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-16T12:02:05+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
    "en": "wooden board",
    "hu": "fatábla",
    "status": "approved",
@@ -16341,6 +16349,13 @@
    "source": "8529106590",
    "code": "8529106590",
    "updated": "2026-12-16T12:01:41+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "en": "wood chip",
+   "source": "4421999999",
+   "code": "4421999999",
+   "updated": "2026-12-16T12:02:05+00:00",
    "by": "vivien.haraszti"
   }
  ]
