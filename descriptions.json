@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 411,
- "updated": "2026-12-16T11:44:50+00:00",
+ "revision": 412,
+ "updated": "2026-12-16T11:45:49+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -12229,6 +12229,14 @@
    "by": "Szótárellenőrzés 2026-10-14"
   },
   {
+   "en": "soap bar",
+   "hu": "Szappan lapka",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-16T11:45:49+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
    "en": "soap dispenser",
    "hu": "szappanadagoló",
    "status": "approved",
@@ -15823,6 +15831,13 @@
    "source": "8517620000",
    "code": "8517620000",
    "updated": "2026-12-16T11:44:50+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "en": "soap bar",
+   "source": "3401110000",
+   "code": "3401110000",
+   "updated": "2026-12-16T11:45:49+00:00",
    "by": "vivien.haraszti"
   },
   {
