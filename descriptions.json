@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 405,
- "updated": "2026-12-16T11:41:09+00:00",
+ "revision": 406,
+ "updated": "2026-12-16T11:41:46+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -2272,6 +2272,14 @@
    "source": "ellenorzes",
    "updated": "2026-10-14T12:57:25+00:00",
    "by": "Szótárellenőrzés 2026-10-14"
+  },
+  {
+   "en": "chair",
+   "hu": "Fémvázas kárpitozott szék",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-16T11:41:46+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "en": "chair cover",
@@ -15677,6 +15685,13 @@
    "source": "9018901000",
    "code": "9018901000",
    "updated": "2026-12-16T11:41:08+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "en": "chair",
+   "source": "9401710000",
+   "code": "9401710000",
+   "updated": "2026-12-16T11:41:46+00:00",
    "by": "vivien.haraszti"
   },
   {
