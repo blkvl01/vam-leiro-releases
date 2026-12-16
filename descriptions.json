@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 416,
- "updated": "2026-12-16T11:48:18+00:00",
+ "revision": 417,
+ "updated": "2026-12-16T11:48:47+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -2961,6 +2961,14 @@
    "source": "kozos",
    "updated": "2026-10-22T02:14:39+00:00",
    "by": "lili.lorge"
+  },
+  {
+   "en": "cookie cutter",
+   "hu": "Kézi konyhai süteményvágó",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-16T11:48:46+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "en": "cooking apron",
@@ -15793,6 +15801,13 @@
    "source": "9401710000",
    "code": "9401710000",
    "updated": "2026-12-16T11:41:46+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "en": "cookie cutter",
+   "source": "8205510000",
+   "code": "8205510000",
+   "updated": "2026-12-16T11:48:46+00:00",
    "by": "vivien.haraszti"
   },
   {
