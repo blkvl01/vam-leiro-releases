@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 394,
- "updated": "2026-12-16T07:18:00+00:00",
+ "revision": 395,
+ "updated": "2026-12-16T07:18:22+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -9890,6 +9890,14 @@
    "hu": "kisállat itatókút",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "petticoats",
+   "hu": "Női alsó szoknya",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-16T07:18:22+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "en": "phone case",
