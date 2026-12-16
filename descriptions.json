@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 431,
- "updated": "2026-12-16T11:54:36+00:00",
+ "revision": 432,
+ "updated": "2026-12-16T11:54:53+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -8392,6 +8392,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "massage cream",
+   "hu": "Testápoló",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-16T11:54:53+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
    "en": "massage device",
    "hu": "masszírozóeszköz",
    "status": "approved",
@@ -16052,6 +16060,13 @@
    "source": "3304200000",
    "code": "3304200000",
    "updated": "2026-12-16T11:54:36+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "en": "massage cream",
+   "source": "3304990000",
+   "code": "3304990000",
+   "updated": "2026-12-16T11:54:53+00:00",
    "by": "vivien.haraszti"
   },
   {
