@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 433,
- "updated": "2026-12-16T11:55:04+00:00",
+ "revision": 434,
+ "updated": "2026-12-16T11:55:13+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -9150,6 +9150,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "nail gel",
+   "hu": "Körömlakk",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-16T11:55:13+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
    "en": "nail gun",
    "hu": "szögbelövő",
    "status": "approved",
@@ -16082,6 +16090,13 @@
    "source": "9102110000",
    "code": "9102110000",
    "updated": "2026-12-16T11:55:04+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "en": "nail gel",
+   "source": "3304300000",
+   "code": "3304300000",
+   "updated": "2026-12-16T11:55:13+00:00",
    "by": "vivien.haraszti"
   },
   {
