@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 442,
- "updated": "2026-12-16T11:58:26+00:00",
+ "revision": 443,
+ "updated": "2026-12-16T12:00:26+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -13734,6 +13734,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "tie rod",
+   "hu": "elektromos munkahenger",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-16T12:00:26+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
    "en": "tights",
    "hu": "harisnyanadrág",
    "status": "approved",
@@ -16281,6 +16289,13 @@
    "source": "9005100000",
    "code": "9005100000",
    "updated": "2026-12-16T11:46:15+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "en": "tie rod",
+   "source": "8516797090",
+   "code": "8516797090",
+   "updated": "2026-12-16T12:00:26+00:00",
    "by": "vivien.haraszti"
   }
  ]
