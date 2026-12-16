@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 395,
- "updated": "2026-12-16T07:18:22+00:00",
+ "revision": 396,
+ "updated": "2026-12-16T07:18:55+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -12223,6 +12223,14 @@
    "status": "approved",
    "source": "kozos",
    "updated": "2026-12-15T12:52:21+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "en": "solar panels",
+   "hu": "Napelemes telefontöltő",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-16T07:18:55+00:00",
    "by": "vivien.haraszti"
   },
   {
