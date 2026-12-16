@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 409,
- "updated": "2026-12-16T11:43:20+00:00",
+ "revision": 410,
+ "updated": "2026-12-16T11:44:20+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -12059,6 +12059,14 @@
    "by": "Szótárellenőrzés 2026-10-14"
   },
   {
+   "en": "single speaker",
+   "hu": "Hangszóró",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-16T11:44:20+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
    "en": "sink mat",
    "hu": "mosogatóalátét",
    "status": "approved",
@@ -15786,6 +15794,20 @@
    "source": "8422300000",
    "code": "8422300000",
    "updated": "2026-12-16T11:40:42+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "en": "single speaker",
+   "source": "8518210000",
+   "code": "8518210000",
+   "updated": "2026-12-16T11:44:20+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "en": "single speaker",
+   "source": "8543709099",
+   "code": "8518210000",
+   "updated": "2026-12-16T11:44:20+00:00",
    "by": "vivien.haraszti"
   },
   {
