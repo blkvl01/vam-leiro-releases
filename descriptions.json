@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 400,
- "updated": "2026-12-16T11:37:37+00:00",
+ "revision": 401,
+ "updated": "2026-12-16T11:38:02+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -15645,6 +15645,13 @@
    "source": "3506100000",
    "code": "3506100000",
    "updated": "2026-12-16T11:37:37+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "en": "sunglasses",
+   "source": "9004109100",
+   "code": "9004109100",
+   "updated": "2026-12-16T11:38:02+00:00",
    "by": "vivien.haraszti"
   }
  ]
