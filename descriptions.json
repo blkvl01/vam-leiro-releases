@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 408,
- "updated": "2026-12-16T11:42:53+00:00",
+ "revision": 409,
+ "updated": "2026-12-16T11:43:20+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -10054,6 +10054,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "pigment for painting",
+   "hu": "Pigment",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-16T11:43:20+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
    "en": "pilates rings",
    "hu": "pilates gyűrű",
    "status": "approved",
@@ -15764,6 +15772,13 @@
    "source": "6108320000",
    "code": "6108320000",
    "updated": "2026-12-16T11:42:52+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "en": "pigment for painting",
+   "source": "3212900000",
+   "code": "3212900000",
+   "updated": "2026-12-16T11:43:20+00:00",
    "by": "vivien.haraszti"
   },
   {
