@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 436,
- "updated": "2026-12-16T11:55:58+00:00",
+ "revision": 437,
+ "updated": "2026-12-16T11:56:55+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -9610,6 +9610,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "painting pigment",
+   "hu": "Művészfesték",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-16T11:56:55+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
    "en": "painting set",
    "hu": "Festőpaletta készlet",
    "status": "approved",
@@ -16127,6 +16135,13 @@
    "source": "9006400000",
    "code": "9006400000",
    "updated": "2026-12-16T11:55:58+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "en": "painting pigment",
+   "source": "3213900000",
+   "code": "3213900000",
+   "updated": "2026-12-16T11:56:55+00:00",
    "by": "vivien.haraszti"
   },
   {
