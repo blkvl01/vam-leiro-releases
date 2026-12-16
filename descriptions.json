@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 441,
- "updated": "2026-12-16T11:58:12+00:00",
+ "revision": 442,
+ "updated": "2026-12-16T11:58:26+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -13514,6 +13514,14 @@
    "by": "brigitta.talamaszl"
   },
   {
+   "en": "teeth whitening strips",
+   "hu": "Fogfehérítő",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-16T11:58:26+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
    "en": "teether for baby teeth grinding",
    "hu": "rágóka",
    "status": "approved",
@@ -16259,6 +16267,13 @@
    "source": "9004109100",
    "code": "9004109100",
    "updated": "2026-12-16T11:38:02+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "en": "teeth whitening strips",
+   "source": "3306900000",
+   "code": "3306900000",
+   "updated": "2026-12-16T11:58:26+00:00",
    "by": "vivien.haraszti"
   },
   {
