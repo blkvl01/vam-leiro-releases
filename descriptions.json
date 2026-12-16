@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 435,
- "updated": "2026-12-16T11:55:29+00:00",
+ "revision": 436,
+ "updated": "2026-12-16T11:55:58+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -9488,6 +9488,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "one-time imaging camera",
+   "hu": "Azonnal előhívó (polaroid) fényképezőgép",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-16T11:55:58+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
    "en": "open end wrench",
    "hu": "villáskulcs",
    "status": "approved",
@@ -16112,6 +16120,13 @@
    "source": "3304990000",
    "code": "3304990000",
    "updated": "2026-12-16T11:55:29+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "en": "one-time imaging camera",
+   "source": "9006400000",
+   "code": "9006400000",
+   "updated": "2026-12-16T11:55:58+00:00",
    "by": "vivien.haraszti"
   },
   {
