@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 415,
- "updated": "2026-12-16T11:47:16+00:00",
+ "revision": 416,
+ "updated": "2026-12-16T11:48:18+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -1855,6 +1855,14 @@
    "source": "ellenorzes",
    "updated": "2026-10-14T12:57:25+00:00",
    "by": "Szótárellenőrzés 2026-10-14"
+  },
+  {
+   "en": "car diagnostic scanner",
+   "hu": "autódiagnosztikai készülék",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-16T11:48:18+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "en": "car door lock",
@@ -15771,6 +15779,13 @@
    "source": "9018901000",
    "code": "9018901000",
    "updated": "2026-12-16T11:41:08+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "en": "car diagnostic scanner",
+   "source": "8543709099",
+   "code": "8543709099",
+   "updated": "2026-12-16T11:48:18+00:00",
    "by": "vivien.haraszti"
   },
   {
