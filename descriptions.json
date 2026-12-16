@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 432,
- "updated": "2026-12-16T11:54:53+00:00",
+ "revision": 433,
+ "updated": "2026-12-16T11:55:04+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -8466,6 +8466,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "mechanical watch",
+   "hu": "Karóra",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-16T11:55:04+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
    "en": "medal",
    "hu": "érem",
    "status": "approved",
@@ -16067,6 +16075,13 @@
    "source": "3304990000",
    "code": "3304990000",
    "updated": "2026-12-16T11:54:53+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "en": "mechanical watch",
+   "source": "9102110000",
+   "code": "9102110000",
+   "updated": "2026-12-16T11:55:04+00:00",
    "by": "vivien.haraszti"
   },
   {
