@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 418,
- "updated": "2026-12-16T11:48:57+00:00",
+ "revision": 419,
+ "updated": "2026-12-16T11:49:43+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -4748,6 +4748,14 @@
    "source": "ellenorzes",
    "updated": "2026-10-15T08:07:22+00:00",
    "by": "Szótárellenőrzés 2026-10-15"
+  },
+  {
+   "en": "engine valve cover",
+   "hu": "Szelep készlet",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-16T11:49:43+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "en": "engraving pen",
@@ -15830,6 +15838,13 @@
    "source": "9012100000",
    "code": "9012100000",
    "updated": "2026-12-16T11:42:17+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "en": "engine valve cover",
+   "source": "8481809990",
+   "code": "8481809990",
+   "updated": "2026-12-16T11:49:43+00:00",
    "by": "vivien.haraszti"
   },
   {
