@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 397,
- "updated": "2026-12-16T07:19:03+00:00",
+ "revision": 398,
+ "updated": "2026-12-16T11:14:10+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -15021,6 +15021,11 @@
    "by": "vilmos.bilek"
   },
   {
+   "code": "4202221000",
+   "updated": "2026-12-16T11:14:10+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
    "code": "4202229090",
    "updated": "2026-12-14T15:38:34+00:00",
    "by": "vilmos.bilek"
@@ -15059,6 +15064,11 @@
    "code": "6104230000",
    "updated": "2026-12-14T15:38:34+00:00",
    "by": "vilmos.bilek"
+  },
+  {
+   "code": "6104330000",
+   "updated": "2026-12-16T11:14:10+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "code": "6104430000",
@@ -15131,6 +15141,11 @@
    "by": "vilmos.bilek"
   },
   {
+   "code": "6109100010",
+   "updated": "2026-12-16T11:14:10+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
    "code": "6109100090",
    "updated": "2026-12-14T00:00:00+00:00",
    "by": "Kezdő lista"
@@ -15201,9 +15216,19 @@
    "by": "vilmos.bilek"
   },
   {
+   "code": "6116108091",
+   "updated": "2026-12-16T11:14:10+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
    "code": "6116930000",
    "updated": "2026-12-14T15:38:34+00:00",
    "by": "vilmos.bilek"
+  },
+  {
+   "code": "6201309099",
+   "updated": "2026-12-16T11:14:10+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "code": "6201401019",
@@ -15239,6 +15264,11 @@
    "code": "6203238000",
    "updated": "2026-12-14T15:38:34+00:00",
    "by": "vilmos.bilek"
+  },
+  {
+   "code": "6203329000",
+   "updated": "2026-12-16T11:14:10+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "code": "6203339000",
@@ -15391,6 +15421,11 @@
    "by": "Kezdő lista"
   },
   {
+   "code": "6402995000",
+   "updated": "2026-12-16T11:14:10+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
    "code": "6402999100",
    "updated": "2026-12-14T15:38:34+00:00",
    "by": "vilmos.bilek"
@@ -15481,9 +15516,54 @@
    "by": "vilmos.bilek"
   },
   {
+   "code": "8201100000",
+   "updated": "2026-12-16T11:14:10+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "code": "8212101000",
+   "updated": "2026-12-16T11:14:10+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "code": "8413308090",
+   "updated": "2026-12-16T11:14:10+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
    "code": "8414592590",
    "updated": "2026-12-14T15:38:34+00:00",
    "by": "vilmos.bilek"
+  },
+  {
+   "code": "8471300000",
+   "updated": "2026-12-16T11:14:10+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "code": "8504406090",
+   "updated": "2026-12-16T11:14:10+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "code": "8506503000",
+   "updated": "2026-12-16T11:14:10+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "code": "8507600090",
+   "updated": "2026-12-16T11:14:10+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "code": "8510200000",
+   "updated": "2026-12-16T11:14:10+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "code": "8516299900",
+   "updated": "2026-12-16T11:14:10+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "code": "8523511000",
@@ -15494,6 +15574,41 @@
    "code": "8523520000",
    "updated": "2026-12-14T15:38:34+00:00",
    "by": "vilmos.bilek"
+  },
+  {
+   "code": "8525890000",
+   "updated": "2026-12-16T11:14:10+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "code": "9026208000",
+   "updated": "2026-12-16T11:14:10+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "code": "9102110000",
+   "updated": "2026-12-16T11:14:10+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "code": "9105110000",
+   "updated": "2026-12-16T11:14:10+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "code": "9105210000",
+   "updated": "2026-12-16T11:14:10+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "code": "9603309000",
+   "updated": "2026-12-16T11:14:10+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "code": "9608101000",
+   "updated": "2026-12-16T11:14:10+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "code": "9608200000",
@@ -15513,5 +15628,6 @@
  ],
  "customs_rates": {
   "2026-12": 367.54
- }
+ },
+ "tariff_codes": []
 }
