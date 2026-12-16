@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 445,
- "updated": "2026-12-16T12:01:17+00:00",
+ "revision": 446,
+ "updated": "2026-12-16T12:01:41+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -14223,6 +14223,14 @@
    "by": "vivien.haraszti"
   },
   {
+   "en": "tv antenna",
+   "hu": "TV antenna",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-16T12:01:41+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
    "en": "tweezers",
    "hu": "csipesz",
    "status": "approved",
@@ -16326,6 +16334,13 @@
    "source": "8207809000",
    "code": "8207809000",
    "updated": "2026-12-16T12:01:17+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "en": "tv antenna",
+   "source": "8529106590",
+   "code": "8529106590",
+   "updated": "2026-12-16T12:01:41+00:00",
    "by": "vivien.haraszti"
   }
  ]
