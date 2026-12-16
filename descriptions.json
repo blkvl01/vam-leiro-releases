@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 398,
- "updated": "2026-12-16T11:14:10+00:00",
+ "revision": 399,
+ "updated": "2026-12-16T11:14:38+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -15482,11 +15482,6 @@
   },
   {
    "code": "6506910000",
-   "updated": "2026-12-14T15:38:34+00:00",
-   "by": "vilmos.bilek"
-  },
-  {
-   "code": "6702100000",
    "updated": "2026-12-14T15:38:34+00:00",
    "by": "vilmos.bilek"
   },
