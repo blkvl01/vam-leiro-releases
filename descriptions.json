@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 429,
- "updated": "2026-12-16T11:52:34+00:00",
+ "revision": 430,
+ "updated": "2026-12-16T11:54:16+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -7747,6 +7747,14 @@
    "source": "kozos",
    "updated": "2026-10-16T11:31:10+00:00",
    "by": "adrienn.ellenbacher"
+  },
+  {
+   "en": "knife handle",
+   "hu": "Műanyag kellék kés",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-16T11:54:16+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "en": "knife holder",
@@ -16022,6 +16030,13 @@
    "source": "8536501900",
    "code": "8536501900",
    "updated": "2026-12-16T11:52:34+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "en": "knife handle",
+   "source": "8211950000",
+   "code": "3926909790",
+   "updated": "2026-12-16T11:54:16+00:00",
    "by": "vivien.haraszti"
   },
   {
