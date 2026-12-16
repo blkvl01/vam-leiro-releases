@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 423,
- "updated": "2026-12-16T11:50:42+00:00",
+ "revision": 424,
+ "updated": "2026-12-16T11:51:09+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -6141,6 +6141,14 @@
    "status": "approved",
    "source": "kozos",
    "updated": "2026-12-16T11:37:37+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "en": "glue stick",
+   "hu": "Ragasztó",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-16T11:51:08+00:00",
    "by": "vivien.haraszti"
   },
   {
@@ -15932,6 +15940,13 @@
    "source": "3506100000",
    "code": "3506100000",
    "updated": "2026-12-16T11:37:37+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "en": "glue stick",
+   "source": "3506100000",
+   "code": "3506100000",
+   "updated": "2026-12-16T11:51:08+00:00",
    "by": "vivien.haraszti"
   },
   {
