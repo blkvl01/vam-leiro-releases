@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 390,
- "updated": "2026-12-16T07:08:47+00:00",
+ "revision": 391,
+ "updated": "2026-12-16T07:16:18+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -4458,6 +4458,14 @@
    "source": "ellenorzes",
    "updated": "2026-10-14T12:57:25+00:00",
    "by": "Szótárellenőrzés 2026-10-14"
+  },
+  {
+   "en": "electric razor",
+   "hu": "Borotva",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-16T07:16:18+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "en": "electric razor head",
