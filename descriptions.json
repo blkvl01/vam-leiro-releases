@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 426,
- "updated": "2026-12-16T11:51:55+00:00",
+ "revision": 427,
+ "updated": "2026-12-16T11:52:02+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -6790,6 +6790,14 @@
    "hu": "vasalat",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "harmonica",
+   "hu": "harmonika",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-16T11:52:02+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "en": "harness",
@@ -15977,6 +15985,13 @@
    "source": "3304990000",
    "code": "3304990000",
    "updated": "2026-12-16T11:51:55+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "en": "harmonica",
+   "source": "9205903000",
+   "code": "9205903000",
+   "updated": "2026-12-16T11:52:02+00:00",
    "by": "vivien.haraszti"
   },
   {
