@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 402,
- "updated": "2026-12-16T11:39:49+00:00",
+ "revision": 403,
+ "updated": "2026-12-16T11:40:42+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -11401,6 +11401,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "sealer machine",
+   "hu": "Zsáklezáró",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-16T11:40:42+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
    "en": "sealing clip",
    "hu": "zacskózáró csipesz",
    "status": "approved",
@@ -15674,6 +15682,13 @@
    "source": "3506100000",
    "code": "3506100000",
    "updated": "2026-12-16T11:37:37+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "en": "sealer machine",
+   "source": "8422300000",
+   "code": "8422300000",
+   "updated": "2026-12-16T11:40:42+00:00",
    "by": "vivien.haraszti"
   },
   {
