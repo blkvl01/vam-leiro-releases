@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 422,
- "updated": "2026-12-16T11:50:30+00:00",
+ "revision": 423,
+ "updated": "2026-12-16T11:50:42+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -5735,6 +5735,14 @@
    "hu": "cipővédő huzat",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "foot cream",
+   "hu": "Lábápoló krém",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-16T11:50:41+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "en": "foot guards",
@@ -15882,6 +15890,13 @@
    "source": "3506100000",
    "code": "3506100000",
    "updated": "2026-12-16T11:50:30+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "en": "foot cream",
+   "source": "3304990000",
+   "code": "3304990000",
+   "updated": "2026-12-16T11:50:41+00:00",
    "by": "vivien.haraszti"
   },
   {
