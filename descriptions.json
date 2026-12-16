@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 412,
- "updated": "2026-12-16T11:45:49+00:00",
+ "revision": 413,
+ "updated": "2026-12-16T11:46:15+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -13310,6 +13310,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "telescope",
+   "hu": "Távcső",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-16T11:46:15+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
    "en": "temperature probe",
    "hu": "Süteménytesztelő tű",
    "status": "approved",
@@ -15845,6 +15853,13 @@
    "source": "9004109100",
    "code": "9004109100",
    "updated": "2026-12-16T11:38:02+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "en": "telescope",
+   "source": "9005100000",
+   "code": "9005100000",
+   "updated": "2026-12-16T11:46:15+00:00",
    "by": "vivien.haraszti"
   }
  ]
