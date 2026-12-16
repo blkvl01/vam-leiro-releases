@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 439,
- "updated": "2026-12-16T11:57:41+00:00",
+ "revision": 440,
+ "updated": "2026-12-16T11:58:03+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -11180,6 +11180,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "rinsing sink",
+   "hu": "Konyhai mosogató rozsdamentes acélból",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-16T11:58:02+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
    "en": "rivets be used for building",
    "hu": "szegecs",
    "status": "approved",
@@ -16187,6 +16195,13 @@
    "source": "9015100000",
    "code": "9015100000",
    "updated": "2026-12-16T11:57:40+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "en": "rinsing sink",
+   "source": "7324100090",
+   "code": "7324100090",
+   "updated": "2026-12-16T11:58:02+00:00",
    "by": "vivien.haraszti"
   },
   {
