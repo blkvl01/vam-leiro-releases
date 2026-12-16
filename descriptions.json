@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 443,
- "updated": "2026-12-16T12:00:26+00:00",
+ "revision": 444,
+ "updated": "2026-12-16T12:00:41+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -13754,6 +13754,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "timing switch",
+   "hu": "Automata Okos Öntözőrendszer",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-16T12:00:41+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
    "en": "tin absorbing strip",
    "hu": "ónszívó szalag",
    "status": "approved",
@@ -16296,6 +16304,13 @@
    "source": "8516797090",
    "code": "8516797090",
    "updated": "2026-12-16T12:00:26+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "en": "timing switch",
+   "source": "9107000090",
+   "code": "9107000090",
+   "updated": "2026-12-16T12:00:41+00:00",
    "by": "vivien.haraszti"
   }
  ]
