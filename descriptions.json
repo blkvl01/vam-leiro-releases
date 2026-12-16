@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 438,
- "updated": "2026-12-16T11:57:31+00:00",
+ "revision": 439,
+ "updated": "2026-12-16T11:57:41+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -10993,6 +10993,14 @@
    "by": "lili.lorge"
   },
   {
+   "en": "rangefinder",
+   "hu": "Lézeres Távolságmérő",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-16T11:57:40+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
    "en": "ratchet wrench",
    "hu": "racsnis csavarkulcs",
    "status": "approved",
@@ -16172,6 +16180,13 @@
    "source": "3212900000",
    "code": "3212900000",
    "updated": "2026-12-16T11:43:20+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "en": "rangefinder",
+   "source": "9015100000",
+   "code": "9015100000",
+   "updated": "2026-12-16T11:57:40+00:00",
    "by": "vivien.haraszti"
   },
   {
