@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 559,
- "updated": "2026-12-17T10:02:42+00:00",
+ "revision": 560,
+ "updated": "2026-12-17T10:04:16+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -2155,6 +2155,14 @@
    "hu": "kormányvédő huzat",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "car stereo",
+   "hu": "autó Hangszóró",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T10:04:16+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "car sticker",
@@ -17230,6 +17238,13 @@
    "code": "8543709099",
    "updated": "2026-12-16T11:48:18+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "car stereo",
+   "source": "8518210000",
+   "code": "8518210000",
+   "updated": "2026-12-17T10:04:16+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "carbon brush",
