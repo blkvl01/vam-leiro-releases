@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 541,
- "updated": "2026-12-17T09:22:26+00:00",
+ "revision": 542,
+ "updated": "2026-12-17T09:22:49+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -1429,6 +1429,14 @@
    "hu": "blézer",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "blazers set",
+   "hu": "Kosztüm",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T09:22:49+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "block eraser",
@@ -17002,6 +17010,13 @@
    "code": "8207809000",
    "updated": "2026-12-17T07:25:37+00:00",
    "by": "laszlone.sebok"
+  },
+  {
+   "en": "blazers set",
+   "source": "6204130000",
+   "code": "6204130000",
+   "updated": "2026-12-17T09:22:49+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "blood pressure meter",
