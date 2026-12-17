@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 452,
- "updated": "2026-12-17T01:20:19+00:00",
+ "revision": 453,
+ "updated": "2026-12-17T01:21:20+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -2600,6 +2600,14 @@
    "hu": "tisztítószivacs",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "cleaning tablets",
+   "hu": "Tisztító tabletta",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T01:21:20+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "cleaning tool",
@@ -16089,6 +16097,13 @@
    "code": "9401710000",
    "updated": "2026-12-16T11:41:46+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "cleaning tablets",
+   "source": "3402509000",
+   "code": "3402509000",
+   "updated": "2026-12-17T01:21:20+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "cookie cutter",
