@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 509,
- "updated": "2026-12-17T08:42:39+00:00",
+ "revision": 510,
+ "updated": "2026-12-17T08:46:19+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -17295,6 +17295,13 @@
    "code": "4420190000",
    "updated": "2026-12-17T07:54:04+00:00",
    "by": "laszlone.sebok"
+  },
+  {
+   "en": "safety glasses",
+   "source": "9004109100",
+   "code": "9004109100",
+   "updated": "2026-12-17T08:46:19+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "saxophone",
