@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 539,
- "updated": "2026-12-17T09:14:51+00:00",
+ "revision": 540,
+ "updated": "2026-12-17T09:21:48+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -3473,6 +3473,14 @@
    "hu": "vágókorong",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "cycling trousers",
+   "hu": "kerékpáros ruha",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T09:21:48+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "cymbal",
@@ -17084,6 +17092,20 @@
    "code": "8205510000",
    "updated": "2026-12-16T11:48:46+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "cycling trousers",
+   "source": "6103430000",
+   "code": "6103430000",
+   "updated": "2026-12-17T09:21:48+00:00",
+   "by": "mariann.gyori"
+  },
+  {
+   "en": "cycling trousers",
+   "source": "6114300000",
+   "code": "6114300000",
+   "updated": "2026-12-17T09:21:48+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "decorative fasteners",
