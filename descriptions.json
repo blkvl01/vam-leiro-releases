@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 482,
- "updated": "2026-12-17T07:41:06+00:00",
+ "revision": 483,
+ "updated": "2026-12-17T07:41:15+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -5238,6 +5238,14 @@
    "source": "kozos",
    "updated": "2026-10-20T06:47:22+00:00",
    "by": "krisztina.dallos"
+  },
+  {
+   "en": "facial cream",
+   "hu": "arc krém",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T07:41:14+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "facial mask",
@@ -16510,6 +16518,13 @@
    "source": "3304990000",
    "code": "3304990000",
    "updated": "2026-12-17T07:41:06+00:00",
+   "by": "laszlone.sebok"
+  },
+  {
+   "en": "facial cream",
+   "source": "3304990000",
+   "code": "3304990000",
+   "updated": "2026-12-17T07:41:14+00:00",
    "by": "laszlone.sebok"
   },
   {
