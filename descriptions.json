@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 455,
- "updated": "2026-12-17T01:24:23+00:00",
+ "revision": 456,
+ "updated": "2026-12-17T01:25:44+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -4211,6 +4211,14 @@
    "hu": "ivóvíztasak",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "drone",
+   "hu": "Drone",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T01:25:43+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "drool towel",
@@ -16140,6 +16148,13 @@
    "source": "3307900000",
    "code": "3307900000",
    "updated": "2026-12-17T01:24:23+00:00",
+   "by": "laszlone.sebok"
+  },
+  {
+   "en": "drone",
+   "source": "8806211000",
+   "code": "8806211000",
+   "updated": "2026-12-17T01:25:43+00:00",
    "by": "laszlone.sebok"
   },
   {
