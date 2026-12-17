@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 551,
- "updated": "2026-12-17T09:37:52+00:00",
+ "revision": 552,
+ "updated": "2026-12-17T09:38:38+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -11399,6 +11399,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "printing pen",
+   "hu": "3D nyomtató toll",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T09:38:38+00:00",
+   "by": "mariann.gyori"
+  },
+  {
    "en": "projection screen",
    "hu": "vetítővászon",
    "status": "approved",
@@ -17816,6 +17824,13 @@
    "source": "8536501900",
    "code": "8536501900",
    "updated": "2026-12-17T09:37:52+00:00",
+   "by": "mariann.gyori"
+  },
+  {
+   "en": "printing pen",
+   "source": "8477809990",
+   "code": "8477809990",
+   "updated": "2026-12-17T09:38:38+00:00",
    "by": "mariann.gyori"
   },
   {
