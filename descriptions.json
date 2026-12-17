@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 624,
- "updated": "2026-12-17T19:53:53+00:00",
+ "revision": 625,
+ "updated": "2026-12-17T19:55:56+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -8684,6 +8684,14 @@
    "hu": "lábszármelegítő",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "leisure suits",
+   "hu": "szbadidő szett",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T19:55:56+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "lens",
@@ -18634,6 +18642,13 @@
    "code": "6307901000",
    "updated": "2026-12-17T11:16:57+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "leisure suits",
+   "source": "6104230000",
+   "code": "6104230000",
+   "updated": "2026-12-17T19:55:56+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "lip liner",
