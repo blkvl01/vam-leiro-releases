@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 546,
- "updated": "2026-12-17T09:32:38+00:00",
+ "revision": 547,
+ "updated": "2026-12-17T09:33:43+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -2805,6 +2805,14 @@
    "hu": "köpeny",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "clock",
+   "hu": "Elektromos óra",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T09:33:43+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "cloth patch",
@@ -17147,6 +17155,13 @@
    "code": "3402509000",
    "updated": "2026-12-17T01:21:20+00:00",
    "by": "laszlone.sebok"
+  },
+  {
+   "en": "clock",
+   "source": "9105910000",
+   "code": "9105910000",
+   "updated": "2026-12-17T09:33:43+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "colours in sets",
