@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 606,
- "updated": "2026-12-17T11:43:40+00:00",
+ "revision": 607,
+ "updated": "2026-12-17T11:44:32+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -13546,6 +13546,14 @@
    "by": "mariann.gyori"
   },
   {
+   "en": "sofa",
+   "hu": "heverőkanapé",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T11:44:32+00:00",
+   "by": "mariann.gyori"
+  },
+  {
    "en": "sofa cushion",
    "hu": "kanapépárna",
    "status": "approved",
@@ -18690,6 +18698,13 @@
    "source": "6111309000",
    "code": "6111309000",
    "updated": "2026-12-17T11:43:40+00:00",
+   "by": "mariann.gyori"
+  },
+  {
+   "en": "sofa",
+   "source": "9401800000",
+   "code": "9401800000",
+   "updated": "2026-12-17T11:44:32+00:00",
    "by": "mariann.gyori"
   },
   {
