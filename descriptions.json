@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 462,
- "updated": "2026-12-17T01:29:44+00:00",
+ "revision": 463,
+ "updated": "2026-12-17T01:30:48+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -9256,6 +9256,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "nail drill",
+   "hu": "Körömcsiszoló",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T01:30:48+00:00",
+   "by": "laszlone.sebok"
+  },
+  {
    "en": "nail file",
    "hu": "körömreszelő",
    "status": "approved",
@@ -16407,6 +16415,13 @@
    "code": "9102110000",
    "updated": "2026-12-16T11:55:04+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "nail drill",
+   "source": "8509800000",
+   "code": "8509800000",
+   "updated": "2026-12-17T01:30:48+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "nail gel",
