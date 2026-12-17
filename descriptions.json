@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 590,
- "updated": "2026-12-17T11:14:55+00:00",
+ "revision": 591,
+ "updated": "2026-12-17T11:16:58+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -8429,6 +8429,14 @@
    "hu": "öntapadós címke",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "lace foot jewelry",
+   "hu": "Textil bokalánc",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T11:16:57+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "en": "lace trim",
@@ -18030,6 +18038,13 @@
    "source": "8211950000",
    "code": "3926909790",
    "updated": "2026-12-16T11:54:16+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "en": "lace foot jewelry",
+   "source": "6307901000",
+   "code": "6307901000",
+   "updated": "2026-12-17T11:16:57+00:00",
    "by": "vivien.haraszti"
   },
   {
