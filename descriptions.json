@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 630,
- "updated": "2026-12-17T20:08:20+00:00",
+ "revision": 631,
+ "updated": "2026-12-17T20:08:51+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -14708,6 +14708,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "tea set",
+   "hu": "Hordozható teakészlet,",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T20:08:50+00:00",
+   "by": "laszlone.sebok"
+  },
+  {
    "en": "tea strainer",
    "hu": "teaszűrő",
    "status": "approved",
@@ -19262,6 +19270,13 @@
    "source": "8543709099",
    "code": "8467292000",
    "updated": "2026-12-17T07:23:23+00:00",
+   "by": "laszlone.sebok"
+  },
+  {
+   "en": "tea set",
+   "source": "6912002910",
+   "code": "6912002910",
+   "updated": "2026-12-17T20:08:50+00:00",
    "by": "laszlone.sebok"
   },
   {
