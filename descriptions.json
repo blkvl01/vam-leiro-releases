@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 469,
- "updated": "2026-12-17T07:21:19+00:00",
+ "revision": 470,
+ "updated": "2026-12-17T07:22:03+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -12151,6 +12151,14 @@
    "by": "mariann.gyori"
   },
   {
+   "en": "shell opener",
+   "hu": "kézi szerszám",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T07:22:03+00:00",
+   "by": "laszlone.sebok"
+  },
+  {
    "en": "shielding bag",
    "hu": "kártyavédő fólia",
    "status": "approved",
@@ -16589,6 +16597,13 @@
    "code": "3304990000",
    "updated": "2026-12-16T11:58:12+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "shell opener",
+   "source": "8205510000",
+   "code": "8205510000",
+   "updated": "2026-12-17T07:22:03+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "single speaker",
