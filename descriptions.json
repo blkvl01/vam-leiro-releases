@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 538,
- "updated": "2026-12-17T09:14:02+00:00",
+ "revision": 539,
+ "updated": "2026-12-17T09:14:51+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -15378,6 +15378,14 @@
    "by": "lili.lorge"
   },
   {
+   "en": "waterproof sealant",
+   "hu": "Üvegezőgitt",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T09:14:51+00:00",
+   "by": "laszlone.sebok"
+  },
+  {
    "en": "wax base",
    "hu": "viaszalap",
    "status": "approved",
@@ -17866,6 +17874,13 @@
    "source": "3210009000",
    "code": "3210009000",
    "updated": "2026-12-17T07:59:09+00:00",
+   "by": "laszlone.sebok"
+  },
+  {
+   "en": "waterproof sealant",
+   "source": "3214900000",
+   "code": "3214900000",
+   "updated": "2026-12-17T09:14:51+00:00",
    "by": "laszlone.sebok"
   },
   {
