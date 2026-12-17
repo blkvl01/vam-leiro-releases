@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 560,
- "updated": "2026-12-17T10:04:16+00:00",
+ "revision": 561,
+ "updated": "2026-12-17T10:11:10+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -2892,6 +2892,14 @@
    "hu": "vállfa",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "coconut coir liner",
+   "hu": "Természetes Kókuszrost Talajtakaró Cserepes Növényekhez",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T10:11:10+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "coffee cup and saucer set",
@@ -17293,6 +17301,13 @@
    "source": "9105910000",
    "code": "9105910000",
    "updated": "2026-12-17T09:33:43+00:00",
+   "by": "mariann.gyori"
+  },
+  {
+   "en": "coconut coir liner",
+   "source": "3918900090",
+   "code": "5305000000",
+   "updated": "2026-12-17T10:11:10+00:00",
    "by": "mariann.gyori"
   },
   {
