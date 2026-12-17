@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 631,
- "updated": "2026-12-17T20:08:51+00:00",
+ "revision": 632,
+ "updated": "2026-12-17T20:09:47+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -15118,6 +15118,14 @@
    "by": "Szótárellenőrzés 2026-10-14"
   },
   {
+   "en": "toner",
+   "hu": "arckrém spray",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T20:09:47+00:00",
+   "by": "laszlone.sebok"
+  },
+  {
    "en": "tongue brush",
    "hu": "nyelvtisztító kefe",
    "status": "approved",
@@ -19341,6 +19349,13 @@
    "code": "6307909899",
    "updated": "2026-12-17T10:36:02+00:00",
    "by": "mariann.gyori"
+  },
+  {
+   "en": "toner",
+   "source": "3304990000",
+   "code": "3304990000",
+   "updated": "2026-12-17T20:09:47+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "tooth cleaning products",
