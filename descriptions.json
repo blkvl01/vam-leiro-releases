@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 564,
- "updated": "2026-12-17T10:15:40+00:00",
+ "revision": 565,
+ "updated": "2026-12-17T10:17:01+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -5626,6 +5626,14 @@
    "status": "approved",
    "source": "tanulas-2026-10-14",
    "note": "„etetés vályú”"
+  },
+  {
+   "en": "feeler gauge",
+   "hu": "Menetmérő sablon",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T10:17:01+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "felt piece",
@@ -17556,6 +17564,13 @@
    "source": "6704190000",
    "code": "6704190000",
    "updated": "2026-12-17T09:34:42+00:00",
+   "by": "mariann.gyori"
+  },
+  {
+   "en": "feeler gauge",
+   "source": "9031802000",
+   "code": "9031802000",
+   "updated": "2026-12-17T10:17:01+00:00",
    "by": "mariann.gyori"
   },
   {
