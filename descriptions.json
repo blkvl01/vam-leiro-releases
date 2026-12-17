@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 499,
- "updated": "2026-12-17T07:55:11+00:00",
+ "revision": 500,
+ "updated": "2026-12-17T07:55:55+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -13986,6 +13986,14 @@
    "by": "mariann.gyori"
   },
   {
+   "en": "tent for outdoor use",
+   "hu": "Sátorponyva",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T07:55:55+00:00",
+   "by": "laszlone.sebok"
+  },
+  {
    "en": "terminal",
    "hu": "vezetékösszekötő",
    "status": "approved",
@@ -17292,6 +17300,13 @@
    "code": "9005100000",
    "updated": "2026-12-16T11:46:15+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "tent for outdoor use",
+   "source": "3926909790",
+   "code": "3926909790",
+   "updated": "2026-12-17T07:55:55+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "tie rod",
