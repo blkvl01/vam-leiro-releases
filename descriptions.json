@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 600,
- "updated": "2026-12-17T11:35:42+00:00",
+ "revision": 601,
+ "updated": "2026-12-17T11:36:26+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -5872,6 +5872,14 @@
    "source": "kozos",
    "updated": "2026-12-15T09:47:15+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "fire paint wax",
+   "hu": "pecsétviasz",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T11:36:26+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "fireplace fan",
@@ -17921,6 +17929,13 @@
    "source": "9002190000",
    "code": "9002190000",
    "updated": "2026-12-17T09:36:00+00:00",
+   "by": "mariann.gyori"
+  },
+  {
+   "en": "fire paint wax",
+   "source": "3404900000",
+   "code": "3404900000",
+   "updated": "2026-12-17T11:36:26+00:00",
    "by": "mariann.gyori"
   },
   {
