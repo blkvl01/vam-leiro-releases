@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 525,
- "updated": "2026-12-17T09:07:28+00:00",
+ "revision": 526,
+ "updated": "2026-12-17T09:07:31+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -6899,6 +6899,14 @@
    "hu": "kézi szorító",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "hand cream",
+   "hu": "Kézkrém",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T09:07:31+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "hand grip strengthener",
@@ -17217,6 +17225,13 @@
    "source": "3307900000",
    "code": "3307900000",
    "updated": "2026-12-17T07:44:46+00:00",
+   "by": "laszlone.sebok"
+  },
+  {
+   "en": "hand cream",
+   "source": "3304990000",
+   "code": "3304990000",
+   "updated": "2026-12-17T09:07:31+00:00",
    "by": "laszlone.sebok"
   },
   {
