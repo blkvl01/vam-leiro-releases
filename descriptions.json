@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 510,
- "updated": "2026-12-17T08:46:19+00:00",
+ "revision": 511,
+ "updated": "2026-12-17T08:48:24+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -12437,6 +12437,14 @@
    "by": "adrienn.ellenbacher"
   },
   {
+   "en": "shoe brush set",
+   "hu": "cipőkefe készlet",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T08:48:24+00:00",
+   "by": "mariann.gyori"
+  },
+  {
    "en": "shoe cabinet",
    "hu": "cipősszekrény",
    "status": "approved",
@@ -17330,6 +17338,13 @@
    "code": "8205510000",
    "updated": "2026-12-17T07:22:03+00:00",
    "by": "laszlone.sebok"
+  },
+  {
+   "en": "shoe brush set",
+   "source": "9603909100",
+   "code": "9603909100",
+   "updated": "2026-12-17T08:48:24+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "single speaker",
