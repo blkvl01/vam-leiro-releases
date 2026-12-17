@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 524,
- "updated": "2026-12-17T09:06:50+00:00",
+ "revision": 525,
+ "updated": "2026-12-17T09:07:28+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -6776,6 +6776,14 @@
    "source": "kozos",
    "updated": "2026-12-15T12:27:16+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "hair removal agent",
+   "hu": "Arcszőrtelenítő Pálca Készlet",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T09:07:28+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "hair removal brush",
@@ -17196,6 +17204,13 @@
    "code": "3305900000",
    "updated": "2026-12-16T11:51:29+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "hair removal agent",
+   "source": "3307900000",
+   "code": "3307900000",
+   "updated": "2026-12-17T09:07:28+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "hair removal cream",
