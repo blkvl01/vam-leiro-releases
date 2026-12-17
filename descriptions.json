@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 579,
- "updated": "2026-12-17T10:36:02+00:00",
+ "revision": 580,
+ "updated": "2026-12-17T10:37:39+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -14916,6 +14916,14 @@
    "by": "Szótárellenőrzés 2026-10-14"
   },
   {
+   "en": "tourniquet",
+   "hu": "érszorító",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T10:37:39+00:00",
+   "by": "mariann.gyori"
+  },
+  {
    "en": "tow rope",
    "hu": "vontatókötél",
    "status": "approved",
@@ -18433,6 +18441,13 @@
    "code": "3306100000",
    "updated": "2026-12-17T07:57:16+00:00",
    "by": "laszlone.sebok"
+  },
+  {
+   "en": "tourniquet",
+   "source": "6307909899",
+   "code": "6307909899",
+   "updated": "2026-12-17T10:37:39+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "transformers",
