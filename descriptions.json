@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 498,
- "updated": "2026-12-17T07:54:30+00:00",
+ "revision": 499,
+ "updated": "2026-12-17T07:55:11+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -13544,6 +13544,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "suitcase",
+   "hu": "Bőrönd müa felülettel",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T07:55:11+00:00",
+   "by": "laszlone.sebok"
+  },
+  {
    "en": "sun shade",
    "hu": "napfénytető takaró",
    "status": "approved",
@@ -17242,6 +17250,13 @@
    "code": "3401110000",
    "updated": "2026-12-16T11:45:49+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "suitcase",
+   "source": "4202121900",
+   "code": "4202121900",
+   "updated": "2026-12-17T07:55:11+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "sunglasses",
