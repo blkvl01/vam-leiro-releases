@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 463,
- "updated": "2026-12-17T01:30:48+00:00",
+ "revision": 464,
+ "updated": "2026-12-17T01:31:36+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -9417,6 +9417,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "nickel metal hydride battery",
+   "hu": "Nikkel fém hibrid akkumulátor",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T01:31:36+00:00",
+   "by": "laszlone.sebok"
+  },
+  {
    "en": "night gown",
    "hu": "hálóing",
    "status": "approved",
@@ -16436,6 +16444,13 @@
    "code": "3304990000",
    "updated": "2026-12-16T11:55:29+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "nickel metal hydride battery",
+   "source": "8507500090",
+   "code": "8507500090",
+   "updated": "2026-12-17T01:31:36+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "one-time imaging camera",
