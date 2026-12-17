@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 476,
- "updated": "2026-12-17T07:27:19+00:00",
+ "revision": 477,
+ "updated": "2026-12-17T07:36:56+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -2090,6 +2090,14 @@
    "hu": "kerékívvédő",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "carbon brush",
+   "hu": "szénkefe",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T07:36:55+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "card",
@@ -16302,6 +16310,13 @@
    "code": "8543709099",
    "updated": "2026-12-16T11:48:18+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "carbon brush",
+   "source": "8545200000",
+   "code": "8545200000",
+   "updated": "2026-12-17T07:36:55+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "cd-rom drive",
