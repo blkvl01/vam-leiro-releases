@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 602,
- "updated": "2026-12-17T11:37:17+00:00",
+ "revision": 603,
+ "updated": "2026-12-17T11:37:53+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -10498,6 +10498,14 @@
    "by": "csilla.szabo"
   },
   {
+   "en": "painting stand",
+   "hu": "festékpaletta",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T11:37:53+00:00",
+   "by": "mariann.gyori"
+  },
+  {
    "en": "pajama pants",
    "hu": "pizsamanadrág",
    "status": "approved",
@@ -18407,6 +18415,13 @@
    "code": "3213900000",
    "updated": "2026-12-16T11:56:55+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "painting stand",
+   "source": "3926100000",
+   "code": "3926100000",
+   "updated": "2026-12-17T11:37:53+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "pajama tops",
