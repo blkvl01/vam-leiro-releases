@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 474,
- "updated": "2026-12-17T07:25:38+00:00",
+ "revision": 475,
+ "updated": "2026-12-17T07:25:49+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -1427,6 +1427,14 @@
    "status": "approved",
    "source": "tanulas-2026-10-14",
    "note": "„bobby zokni” nem magyar"
+  },
+  {
+   "en": "body deodorant",
+   "hu": "dezodor",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T07:25:48+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "bolster cases",
@@ -16265,6 +16273,13 @@
    "code": "9018901000",
    "updated": "2026-12-16T11:41:08+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "body deodorant",
+   "source": "3307200000",
+   "code": "3307200000",
+   "updated": "2026-12-17T07:25:48+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "car diagnostic scanner",
