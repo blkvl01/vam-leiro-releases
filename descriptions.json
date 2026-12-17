@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 572,
- "updated": "2026-12-17T10:26:02+00:00",
+ "revision": 573,
+ "updated": "2026-12-17T10:27:54+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -9373,6 +9373,14 @@
    "by": "adrienn.ellenbacher"
   },
   {
+   "en": "monitor",
+   "hu": "Monitor",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T10:27:54+00:00",
+   "by": "mariann.gyori"
+  },
+  {
    "en": "monthly calendar",
    "hu": "havi naptár",
    "status": "approved",
@@ -17935,6 +17943,13 @@
    "source": "3304990000",
    "code": "3304990000",
    "updated": "2026-12-17T09:09:17+00:00",
+   "by": "mariann.gyori"
+  },
+  {
+   "en": "monitor",
+   "source": "8528529900",
+   "code": "8528529900",
+   "updated": "2026-12-17T10:27:54+00:00",
    "by": "mariann.gyori"
   },
   {
