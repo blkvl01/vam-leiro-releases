@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 517,
- "updated": "2026-12-17T09:02:52+00:00",
+ "revision": 518,
+ "updated": "2026-12-17T09:03:19+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -70,6 +70,14 @@
    "source": "kozos",
    "updated": "2026-10-23T14:54:27+00:00",
    "by": "csilla.szabo"
+  },
+  {
+   "en": "acne patch",
+   "hu": "Arc Tapasz",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T09:03:19+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "acoustic panels",
@@ -16728,6 +16736,13 @@
   "2026-12": 367.54
  },
  "tariff_codes": [
+  {
+   "en": "acne patch",
+   "source": "3005100000",
+   "code": "3005100000",
+   "updated": "2026-12-17T09:03:19+00:00",
+   "by": "mariann.gyori"
+  },
   {
    "en": "air freshener",
    "source": "3307490090",
