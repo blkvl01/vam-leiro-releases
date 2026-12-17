@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 544,
- "updated": "2026-12-17T09:25:03+00:00",
+ "revision": 545,
+ "updated": "2026-12-17T09:25:51+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -2293,6 +2293,14 @@
    "hu": "faragótű",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "cash clip",
+   "hu": "számla mappa",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T09:25:50+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "caster wheels",
@@ -17096,6 +17104,13 @@
    "code": "8545200000",
    "updated": "2026-12-17T07:36:55+00:00",
    "by": "laszlone.sebok"
+  },
+  {
+   "en": "cash clip",
+   "source": "3926100000",
+   "code": "3926100000",
+   "updated": "2026-12-17T09:25:50+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "cd-rom drive",
