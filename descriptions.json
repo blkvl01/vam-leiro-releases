@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 493,
- "updated": "2026-12-17T07:50:56+00:00",
+ "revision": 494,
+ "updated": "2026-12-17T07:51:18+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -15746,6 +15746,11 @@
    "by": "vilmos.bilek"
   },
   {
+   "code": "4015190000",
+   "updated": "2026-12-17T07:51:18+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
    "code": "4202210090",
    "updated": "2026-12-14T15:38:34+00:00",
    "by": "vilmos.bilek"
@@ -15759,6 +15764,11 @@
    "code": "4202229090",
    "updated": "2026-12-14T15:38:34+00:00",
    "by": "vilmos.bilek"
+  },
+  {
+   "code": "5705003090",
+   "updated": "2026-12-17T07:51:18+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "code": "6101309000",
@@ -15801,9 +15811,19 @@
    "by": "vivien.haraszti"
   },
   {
+   "code": "6104420000",
+   "updated": "2026-12-17T07:51:18+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
    "code": "6104430000",
    "updated": "2026-12-14T00:00:00+00:00",
    "by": "Kezdő lista"
+  },
+  {
+   "code": "6104440000",
+   "updated": "2026-12-17T07:51:18+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "code": "6104530000",
@@ -15819,6 +15839,11 @@
    "code": "6104630000",
    "updated": "2026-12-14T00:00:00+00:00",
    "by": "Kezdő lista"
+  },
+  {
+   "code": "6104690091",
+   "updated": "2026-12-17T07:51:18+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "code": "6105201000",
@@ -15869,6 +15894,11 @@
    "code": "6108320000",
    "updated": "2026-12-14T15:38:34+00:00",
    "by": "vilmos.bilek"
+  },
+  {
+   "code": "6108920000",
+   "updated": "2026-12-17T07:51:18+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "code": "6109100010",
@@ -15931,9 +15961,19 @@
    "by": "vilmos.bilek"
   },
   {
+   "code": "6115290000",
+   "updated": "2026-12-17T07:51:18+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
    "code": "6115301900",
    "updated": "2026-12-14T15:38:34+00:00",
    "by": "vilmos.bilek"
+  },
+  {
+   "code": "6115940000",
+   "updated": "2026-12-17T07:51:18+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "code": "6115950000",
@@ -15986,6 +16026,11 @@
    "by": "vilmos.bilek"
   },
   {
+   "code": "6202409019",
+   "updated": "2026-12-17T07:51:18+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
    "code": "6203120000",
    "updated": "2026-12-14T15:38:34+00:00",
    "by": "vilmos.bilek"
@@ -16011,6 +16056,11 @@
    "by": "vilmos.bilek"
   },
   {
+   "code": "6203423500",
+   "updated": "2026-12-17T07:51:18+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
    "code": "6203431900",
    "updated": "2026-12-14T15:38:34+00:00",
    "by": "vilmos.bilek"
@@ -16029,6 +16079,11 @@
    "code": "6204238000",
    "updated": "2026-12-14T00:00:00+00:00",
    "by": "Kezdő lista"
+  },
+  {
+   "code": "6204391900",
+   "updated": "2026-12-17T07:51:18+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "code": "6204420090",
@@ -16059,6 +16114,11 @@
    "code": "6204631890",
    "updated": "2026-12-14T15:38:34+00:00",
    "by": "vilmos.bilek"
+  },
+  {
+   "code": "6204633990",
+   "updated": "2026-12-17T07:51:18+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "code": "6204639090",
@@ -16106,6 +16166,11 @@
    "by": "vilmos.bilek"
   },
   {
+   "code": "6212101000",
+   "updated": "2026-12-17T07:51:18+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
    "code": "6212109000",
    "updated": "2026-12-14T15:38:34+00:00",
    "by": "vilmos.bilek"
@@ -16121,14 +16186,54 @@
    "by": "vilmos.bilek"
   },
   {
+   "code": "6213900010",
+   "updated": "2026-12-17T07:51:18+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "code": "6214100090",
+   "updated": "2026-12-17T07:51:18+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "code": "6214200090",
+   "updated": "2026-12-17T07:51:18+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
    "code": "6214300090",
    "updated": "2026-12-14T15:38:34+00:00",
    "by": "vilmos.bilek"
   },
   {
+   "code": "6215200090",
+   "updated": "2026-12-17T07:51:18+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "code": "6216000000",
+   "updated": "2026-12-17T07:51:18+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "code": "6301100000",
+   "updated": "2026-12-17T07:51:18+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
    "code": "6301401000",
    "updated": "2026-12-14T15:38:34+00:00",
    "by": "vilmos.bilek"
+  },
+  {
+   "code": "6301409099",
+   "updated": "2026-12-17T07:51:18+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "code": "6303929090",
+   "updated": "2026-12-17T07:51:18+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "code": "6401929000",
@@ -16211,6 +16316,11 @@
    "by": "vilmos.bilek"
   },
   {
+   "code": "6506101000",
+   "updated": "2026-12-17T07:51:18+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
    "code": "6506910000",
    "updated": "2026-12-14T15:38:34+00:00",
    "by": "vilmos.bilek"
@@ -16219,6 +16329,16 @@
    "code": "6804210020",
    "updated": "2026-12-14T15:38:34+00:00",
    "by": "vilmos.bilek"
+  },
+  {
+   "code": "7007198095",
+   "updated": "2026-12-17T07:51:18+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "code": "7013289000",
+   "updated": "2026-12-17T07:51:18+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "code": "7013379900",
@@ -16241,6 +16361,11 @@
    "by": "vilmos.bilek"
   },
   {
+   "code": "7116208000",
+   "updated": "2026-12-17T07:51:18+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
    "code": "8201100000",
    "updated": "2026-12-16T11:14:10+00:00",
    "by": "vivien.haraszti"
@@ -16261,8 +16386,28 @@
    "by": "vilmos.bilek"
   },
   {
+   "code": "8414808090",
+   "updated": "2026-12-17T07:51:18+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "code": "8443321000",
+   "updated": "2026-12-17T07:51:18+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
    "code": "8471300000",
    "updated": "2026-12-16T11:14:10+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "code": "8471607000",
+   "updated": "2026-12-17T07:51:18+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "code": "8471703000",
+   "updated": "2026-12-17T07:51:18+00:00",
    "by": "vivien.haraszti"
   },
   {
@@ -16276,8 +16421,23 @@
    "by": "vivien.haraszti"
   },
   {
+   "code": "8506808000",
+   "updated": "2026-12-17T07:51:18+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "code": "8507500090",
+   "updated": "2026-12-17T07:51:18+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
    "code": "8507600090",
    "updated": "2026-12-16T11:14:10+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "code": "8508110000",
+   "updated": "2026-12-17T07:51:18+00:00",
    "by": "vivien.haraszti"
   },
   {
@@ -16288,6 +16448,16 @@
   {
    "code": "8516299900",
    "updated": "2026-12-16T11:14:10+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "code": "8516797090",
+   "updated": "2026-12-17T07:51:18+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "code": "8519810090",
+   "updated": "2026-12-17T07:51:18+00:00",
    "by": "vivien.haraszti"
   },
   {
@@ -16303,6 +16473,26 @@
   {
    "code": "8525890000",
    "updated": "2026-12-16T11:14:10+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "code": "8531109590",
+   "updated": "2026-12-17T07:51:18+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "code": "8806211000",
+   "updated": "2026-12-17T07:51:18+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "code": "9004109100",
+   "updated": "2026-12-17T07:51:18+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "code": "9005100000",
+   "updated": "2026-12-17T07:51:18+00:00",
    "by": "vivien.haraszti"
   },
   {
@@ -16323,6 +16513,21 @@
   {
    "code": "9105210000",
    "updated": "2026-12-16T11:14:10+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "code": "9205903000",
+   "updated": "2026-12-17T07:51:18+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "code": "9603293000",
+   "updated": "2026-12-17T07:51:18+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "code": "9603301000",
+   "updated": "2026-12-17T07:51:18+00:00",
    "by": "vivien.haraszti"
   },
   {
