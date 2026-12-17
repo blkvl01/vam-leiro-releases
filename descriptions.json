@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 623,
- "updated": "2026-12-17T19:53:19+00:00",
+ "revision": 624,
+ "updated": "2026-12-17T19:53:53+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -8077,6 +8077,14 @@
    "source": "kozos",
    "updated": "2026-12-17T10:24:13+00:00",
    "by": "mariann.gyori"
+  },
+  {
+   "en": "ink",
+   "hu": "tinta",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T19:53:53+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "ink cartridge",
@@ -18591,6 +18599,13 @@
    "code": "9025190090",
    "updated": "2026-12-17T10:24:13+00:00",
    "by": "mariann.gyori"
+  },
+  {
+   "en": "ink",
+   "source": "3215907090",
+   "code": "3215907090",
+   "updated": "2026-12-17T19:53:53+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "ironing board",
