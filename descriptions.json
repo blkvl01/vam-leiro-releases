@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 550,
- "updated": "2026-12-17T09:36:58+00:00",
+ "revision": 551,
+ "updated": "2026-12-17T09:37:52+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -11314,6 +11314,14 @@
    "by": "Szótárellenőrzés 2026-10-14"
   },
   {
+   "en": "power window switch assembly",
+   "hu": "pillanatkapcsoló",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T09:37:52+00:00",
+   "by": "mariann.gyori"
+  },
+  {
    "en": "practice notebook",
    "hu": "gyakorló jegyzetfüzet",
    "status": "approved",
@@ -17802,6 +17810,13 @@
    "code": "9004109100",
    "updated": "2026-12-17T09:11:29+00:00",
    "by": "laszlone.sebok"
+  },
+  {
+   "en": "power window switch assembly",
+   "source": "8536501900",
+   "code": "8536501900",
+   "updated": "2026-12-17T09:37:52+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "ramp",
