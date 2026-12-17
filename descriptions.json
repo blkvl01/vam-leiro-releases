@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 536,
- "updated": "2026-12-17T09:12:07+00:00",
+ "revision": 537,
+ "updated": "2026-12-17T09:12:47+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -12199,6 +12199,14 @@
    "by": "Szótárellenőrzés 2026-10-14"
   },
   {
+   "en": "scribing tool",
+   "hu": "Kihúzó műszer",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T09:12:47+00:00",
+   "by": "mariann.gyori"
+  },
+  {
    "en": "scythe for garden use",
    "hu": "Kézi Gyomláló Eszköz",
    "status": "approved",
@@ -17655,6 +17663,13 @@
    "code": "9205909000",
    "updated": "2026-12-17T07:54:30+00:00",
    "by": "laszlone.sebok"
+  },
+  {
+   "en": "scribing tool",
+   "source": "9017203900",
+   "code": "9017203900",
+   "updated": "2026-12-17T09:12:47+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "sealer machine",
