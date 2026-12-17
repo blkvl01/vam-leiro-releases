@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 632,
- "updated": "2026-12-17T20:09:47+00:00",
+ "revision": 633,
+ "updated": "2026-12-17T20:10:26+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -15458,6 +15458,14 @@
    "by": "Szótárellenőrzés 2026-10-14"
   },
   {
+   "en": "treadmills",
+   "hu": "Edzőberendezés",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T20:10:26+00:00",
+   "by": "laszlone.sebok"
+  },
+  {
    "en": "trench coat",
    "hu": "ballonkabát",
    "status": "approved",
@@ -19398,6 +19406,13 @@
    "code": "8543701000",
    "updated": "2026-12-17T10:38:05+00:00",
    "by": "mariann.gyori"
+  },
+  {
+   "en": "treadmills",
+   "source": "9506919000",
+   "code": "9506919000",
+   "updated": "2026-12-17T20:10:26+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "triangular support",
