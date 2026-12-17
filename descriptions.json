@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 487,
- "updated": "2026-12-17T07:46:57+00:00",
+ "revision": 488,
+ "updated": "2026-12-17T07:47:26+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -8303,6 +8303,14 @@
    "hu": "rúzstok",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "liquid foundation",
+   "hu": "Alapozó",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T07:47:26+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "lithium storage battery",
@@ -16691,6 +16699,13 @@
    "code": "3926909790",
    "updated": "2026-12-16T11:54:16+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "liquid foundation",
+   "source": "3304990000",
+   "code": "3304990000",
+   "updated": "2026-12-17T07:47:26+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "magnetic picker",
