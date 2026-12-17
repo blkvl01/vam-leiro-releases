@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 457,
- "updated": "2026-12-17T01:26:11+00:00",
+ "revision": 458,
+ "updated": "2026-12-17T01:26:58+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -4437,6 +4437,14 @@
    "hu": "könyökvédő",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "electric blanket",
+   "hu": "Elektromos takaró",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T01:26:58+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "electric blower",
@@ -16170,6 +16178,13 @@
    "source": "8506808000",
    "code": "8506808000",
    "updated": "2026-12-17T01:26:10+00:00",
+   "by": "laszlone.sebok"
+  },
+  {
+   "en": "electric blanket",
+   "source": "6301100000",
+   "code": "6301100000",
+   "updated": "2026-12-17T01:26:58+00:00",
    "by": "laszlone.sebok"
   },
   {
