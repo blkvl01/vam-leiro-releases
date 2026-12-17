@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 552,
- "updated": "2026-12-17T09:38:38+00:00",
+ "revision": 553,
+ "updated": "2026-12-17T09:39:28+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -12701,6 +12701,14 @@
    "by": "brigitta.talamaszl"
   },
   {
+   "en": "shirt set",
+   "hu": "pizsama szett",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T09:39:28+00:00",
+   "by": "mariann.gyori"
+  },
+  {
    "en": "shirts",
    "hu": "ing",
    "status": "approved",
@@ -17909,6 +17917,13 @@
    "code": "8205510000",
    "updated": "2026-12-17T07:22:03+00:00",
    "by": "laszlone.sebok"
+  },
+  {
+   "en": "shirt set",
+   "source": "6208220000",
+   "code": "6208220000",
+   "updated": "2026-12-17T09:39:28+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "shoe brush set",
