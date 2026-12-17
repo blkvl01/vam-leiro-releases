@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 460,
- "updated": "2026-12-17T01:28:00+00:00",
+ "revision": 461,
+ "updated": "2026-12-17T01:28:33+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -8307,6 +8307,14 @@
    "note": "„varázslatos kellékek”"
   },
   {
+   "en": "magnetic picker",
+   "hu": "Mágnes bot",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T01:28:33+00:00",
+   "by": "laszlone.sebok"
+  },
+  {
    "en": "magnetic stickers",
    "hu": "mágneses matrica",
    "status": "approved",
@@ -16356,6 +16364,13 @@
    "code": "3926909790",
    "updated": "2026-12-16T11:54:16+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "magnetic picker",
+   "source": "8505119099",
+   "code": "8505119099",
+   "updated": "2026-12-17T01:28:33+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "mascara",
