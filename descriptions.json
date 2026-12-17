@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 591,
- "updated": "2026-12-17T11:16:58+00:00",
+ "revision": 592,
+ "updated": "2026-12-17T11:17:04+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -14146,6 +14146,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "support pillow",
+   "hu": "Párna",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T11:17:04+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
    "en": "support rod",
    "hu": "tartórúd",
    "status": "approved",
@@ -18493,6 +18501,13 @@
    "source": "9004109100",
    "code": "9004109100",
    "updated": "2026-12-16T11:38:02+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "en": "support pillow",
+   "source": "9404909000",
+   "code": "9404909000",
+   "updated": "2026-12-17T11:17:04+00:00",
    "by": "vivien.haraszti"
   },
   {
