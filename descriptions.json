@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 540,
- "updated": "2026-12-17T09:21:48+00:00",
+ "revision": 541,
+ "updated": "2026-12-17T09:22:26+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -406,6 +406,14 @@
    "hu": "művirág",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "artificial fur fabric",
+   "hu": "Műszőrme kabát",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T09:22:26+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "artificial leather",
@@ -16938,6 +16946,13 @@
    "code": "3405909000",
    "updated": "2026-12-17T07:24:20+00:00",
    "by": "laszlone.sebok"
+  },
+  {
+   "en": "artificial fur fabric",
+   "source": "4304000000",
+   "code": "4304000000",
+   "updated": "2026-12-17T09:22:26+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "astronomical telescope",
