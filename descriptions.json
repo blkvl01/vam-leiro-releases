@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 625,
- "updated": "2026-12-17T19:55:56+00:00",
+ "revision": 626,
+ "updated": "2026-12-17T19:57:43+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -8960,6 +8960,14 @@
    "hu": "bőröndcsat",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "luggage rack",
+   "hu": "csomagtartó díszítő fedél",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T19:57:43+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "luggage tag",
@@ -18684,6 +18692,13 @@
    "code": "6307909899",
    "updated": "2026-12-17T11:02:41+00:00",
    "by": "mariann.gyori"
+  },
+  {
+   "en": "luggage rack",
+   "source": "3926909790",
+   "code": "3926909790",
+   "updated": "2026-12-17T19:57:43+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "magnetic picker",
