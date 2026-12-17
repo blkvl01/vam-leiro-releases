@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 522,
- "updated": "2026-12-17T09:05:53+00:00",
+ "revision": 523,
+ "updated": "2026-12-17T09:06:03+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -3689,6 +3689,14 @@
    "source": "kozos",
    "updated": "2026-10-24T16:34:20+00:00",
    "by": "csilla.szabo"
+  },
+  {
+   "en": "decorative fasteners",
+   "hu": "Patent",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T09:06:03+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "decorative five-pointed star",
@@ -16956,6 +16964,13 @@
    "code": "8205510000",
    "updated": "2026-12-16T11:48:46+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "decorative fasteners",
+   "source": "9606100000",
+   "code": "9606100000",
+   "updated": "2026-12-17T09:06:03+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "depilatory paper",
