@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 558,
- "updated": "2026-12-17T10:00:10+00:00",
+ "revision": 559,
+ "updated": "2026-12-17T10:02:42+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -1468,6 +1468,14 @@
    "source": "kozos",
    "updated": "2026-12-16T11:41:08+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "blush",
+   "hu": "arcpirosító",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T10:02:42+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "board games",
@@ -17166,6 +17174,13 @@
    "code": "9018901000",
    "updated": "2026-12-16T11:41:08+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "blush",
+   "source": "3304200000",
+   "code": "3304200000",
+   "updated": "2026-12-17T10:02:42+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "body deodorant",
