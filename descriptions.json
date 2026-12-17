@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 597,
- "updated": "2026-12-17T11:33:25+00:00",
+ "revision": 598,
+ "updated": "2026-12-17T11:33:58+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -1539,6 +1539,14 @@
    "source": "kozos",
    "updated": "2026-12-17T07:25:48+00:00",
    "by": "laszlone.sebok"
+  },
+  {
+   "en": "body lotion",
+   "hu": "testápoló krém",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T11:33:58+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "bolster cases",
@@ -17520,6 +17528,13 @@
    "code": "3307200000",
    "updated": "2026-12-17T07:25:48+00:00",
    "by": "laszlone.sebok"
+  },
+  {
+   "en": "body lotion",
+   "source": "3304990000",
+   "code": "3304990000",
+   "updated": "2026-12-17T11:33:58+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "braiding machine",
