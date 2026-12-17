@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 576,
- "updated": "2026-12-17T10:30:26+00:00",
+ "revision": 577,
+ "updated": "2026-12-17T10:34:12+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -13054,6 +13054,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "silencers",
+   "hu": "légkompresszor hangtompító",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T10:34:12+00:00",
+   "by": "mariann.gyori"
+  },
+  {
    "en": "simulate tree branches",
    "hu": "műfaág",
    "status": "approved",
@@ -18254,6 +18262,13 @@
    "source": "9603909100",
    "code": "9603909100",
    "updated": "2026-12-17T08:48:24+00:00",
+   "by": "mariann.gyori"
+  },
+  {
+   "en": "silencers",
+   "source": "3926909790",
+   "code": "3926909790",
+   "updated": "2026-12-17T10:34:12+00:00",
    "by": "mariann.gyori"
   },
   {
