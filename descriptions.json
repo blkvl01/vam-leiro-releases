@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 491,
- "updated": "2026-12-17T07:49:50+00:00",
+ "revision": 492,
+ "updated": "2026-12-17T07:50:40+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -9818,6 +9818,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "opto-electronic watch",
+   "hu": "Karóra",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T07:50:39+00:00",
+   "by": "laszlone.sebok"
+  },
+  {
    "en": "oral cloth circle",
    "hu": "szalvétagyűrű",
    "status": "approved",
@@ -16828,6 +16836,13 @@
    "code": "9006400000",
    "updated": "2026-12-16T11:55:58+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "opto-electronic watch",
+   "source": "9102120000",
+   "code": "9102120000",
+   "updated": "2026-12-17T07:50:39+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "painting pigment",
