@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 512,
- "updated": "2026-12-17T08:49:46+00:00",
+ "revision": 513,
+ "updated": "2026-12-17T08:51:22+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -14756,6 +14756,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "underwear",
+   "hu": "Melltartó és Alsónemű Szett",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T08:51:22+00:00",
+   "by": "mariann.gyori"
+  },
+  {
    "en": "underwear buckle",
    "hu": "melltartócsat",
    "status": "approved",
@@ -17486,6 +17494,13 @@
    "code": "8529106590",
    "updated": "2026-12-16T12:01:41+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "underwear",
+   "source": "6108210000",
+   "code": "6108210000",
+   "updated": "2026-12-17T08:51:22+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "water outlet",
