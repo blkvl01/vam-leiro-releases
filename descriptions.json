@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 532,
- "updated": "2026-12-17T09:10:29+00:00",
+ "revision": 533,
+ "updated": "2026-12-17T09:11:04+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -9217,6 +9217,14 @@
    "by": "mariann.gyori"
   },
   {
+   "en": "motor for mechanical and electrical",
+   "hu": "Elektromotor",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T09:11:04+00:00",
+   "by": "laszlone.sebok"
+  },
+  {
    "en": "motorcycle backrest",
    "hu": "motoros háttámla",
    "status": "approved",
@@ -17435,6 +17443,13 @@
    "code": "8509800000",
    "updated": "2026-12-17T09:10:29+00:00",
    "by": "mariann.gyori"
+  },
+  {
+   "en": "motor for mechanical and electrical",
+   "source": "8501310099",
+   "code": "8501310099",
+   "updated": "2026-12-17T09:11:04+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "musik-synthesizer",
