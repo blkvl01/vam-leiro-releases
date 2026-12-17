@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 529,
- "updated": "2026-12-17T09:08:31+00:00",
+ "revision": 530,
+ "updated": "2026-12-17T09:09:18+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -9118,6 +9118,14 @@
    "by": "nikoletta.sebok"
   },
   {
+   "en": "moisture cream",
+   "hu": "Hidratáló krém",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T09:09:17+00:00",
+   "by": "mariann.gyori"
+  },
+  {
    "en": "mold",
    "hu": "öntőforma",
    "status": "approved",
@@ -17390,6 +17398,13 @@
    "code": "9102110000",
    "updated": "2026-12-16T11:55:04+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "moisture cream",
+   "source": "3304990000",
+   "code": "3304990000",
+   "updated": "2026-12-17T09:09:17+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "musik-synthesizer",
