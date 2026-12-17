@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 577,
- "updated": "2026-12-17T10:34:12+00:00",
+ "revision": 578,
+ "updated": "2026-12-17T10:35:04+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -14315,6 +14315,14 @@
    "by": "Szótárellenőrzés 2026-10-14"
   },
   {
+   "en": "tailor's chalk",
+   "hu": "szabókréta",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T10:35:03+00:00",
+   "by": "mariann.gyori"
+  },
+  {
    "en": "tailor's scissors",
    "hu": "szabóolló",
    "status": "approved",
@@ -18326,6 +18334,13 @@
    "code": "9004109100",
    "updated": "2026-12-16T11:38:02+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "tailor's chalk",
+   "source": "9609909000",
+   "code": "9609909000",
+   "updated": "2026-12-17T10:35:03+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "tattoo machine",
