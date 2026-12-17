@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 627,
- "updated": "2026-12-17T19:58:29+00:00",
+ "revision": 628,
+ "updated": "2026-12-17T20:01:38+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -11812,6 +11812,14 @@
    "by": "brigitta.talamaszl"
   },
   {
+   "en": "prosthetic breast",
+   "hu": "mellprotézis",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T20:01:38+00:00",
+   "by": "laszlone.sebok"
+  },
+  {
    "en": "protection cap",
    "hu": "védősapka",
    "status": "approved",
@@ -18994,6 +19002,13 @@
    "code": "8477809990",
    "updated": "2026-12-17T09:38:38+00:00",
    "by": "mariann.gyori"
+  },
+  {
+   "en": "prosthetic breast",
+   "source": "3926909790",
+   "code": "3926909790",
+   "updated": "2026-12-17T20:01:38+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "ramp",
