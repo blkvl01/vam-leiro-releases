@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 483,
- "updated": "2026-12-17T07:41:15+00:00",
+ "revision": 484,
+ "updated": "2026-12-17T07:41:46+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -5568,6 +5568,14 @@
    "source": "kozos",
    "updated": "2026-10-15T13:20:09+00:00",
    "by": "lili.lorge"
+  },
+  {
+   "en": "first aid kit",
+   "hu": "Elsősegélydobozok",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T07:41:45+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "fish basket",
@@ -16525,6 +16533,13 @@
    "source": "3304990000",
    "code": "3304990000",
    "updated": "2026-12-17T07:41:14+00:00",
+   "by": "laszlone.sebok"
+  },
+  {
+   "en": "first aid kit",
+   "source": "3006500000",
+   "code": "3006500000",
+   "updated": "2026-12-17T07:41:45+00:00",
    "by": "laszlone.sebok"
   },
   {
