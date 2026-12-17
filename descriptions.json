@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 567,
- "updated": "2026-12-17T10:19:36+00:00",
+ "revision": 568,
+ "updated": "2026-12-17T10:19:55+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -7116,6 +7116,14 @@
    "hu": "csuklótámasz-párna",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "hand saw",
+   "hu": "Kézifűrész",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T10:19:55+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "hand strap",
@@ -17721,6 +17729,13 @@
    "code": "3304990000",
    "updated": "2026-12-16T11:51:55+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "hand saw",
+   "source": "8202100000",
+   "code": "8202100000",
+   "updated": "2026-12-17T10:19:55+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "harmonica",
