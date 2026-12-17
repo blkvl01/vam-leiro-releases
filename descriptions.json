@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 543,
- "updated": "2026-12-17T09:24:35+00:00",
+ "revision": 544,
+ "updated": "2026-12-17T09:25:03+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -1837,6 +1837,14 @@
    "status": "approved",
    "source": "kozos",
    "updated": "2026-12-17T09:24:35+00:00",
+   "by": "mariann.gyori"
+  },
+  {
+   "en": "calculator",
+   "hu": "Elektronikus számológép",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T09:25:03+00:00",
    "by": "mariann.gyori"
   },
   {
@@ -17066,6 +17074,13 @@
    "source": "8215991000",
    "code": "8215991000",
    "updated": "2026-12-17T09:24:35+00:00",
+   "by": "mariann.gyori"
+  },
+  {
+   "en": "calculator",
+   "source": "8470100000",
+   "code": "8470100000",
+   "updated": "2026-12-17T09:25:03+00:00",
    "by": "mariann.gyori"
   },
   {
