@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 480,
- "updated": "2026-12-17T07:39:59+00:00",
+ "revision": 481,
+ "updated": "2026-12-17T07:40:18+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -5040,6 +5040,14 @@
    "hu": "alvómaszk",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "eye cream",
+   "hu": "szem Púderek",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T07:40:18+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "eye glasses",
@@ -16453,6 +16461,13 @@
    "code": "8481809990",
    "updated": "2026-12-16T11:49:43+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "eye cream",
+   "source": "3304990000",
+   "code": "3304990000",
+   "updated": "2026-12-17T07:40:18+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "eye glasses",
