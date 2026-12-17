@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 609,
- "updated": "2026-12-17T11:46:50+00:00",
+ "revision": 610,
+ "updated": "2026-12-17T11:47:32+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -14493,6 +14493,14 @@
    "by": "mariann.gyori"
   },
   {
+   "en": "table tennis net",
+   "hu": "Asztalitenisz-háló",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T11:47:32+00:00",
+   "by": "mariann.gyori"
+  },
+  {
    "en": "tablecloth",
    "hu": "terítő",
    "status": "approved",
@@ -18756,6 +18764,13 @@
    "source": "9506400000",
    "code": "9506400000",
    "updated": "2026-12-17T11:46:49+00:00",
+   "by": "mariann.gyori"
+  },
+  {
+   "en": "table tennis net",
+   "source": "9506400000",
+   "code": "9506400000",
+   "updated": "2026-12-17T11:47:32+00:00",
    "by": "mariann.gyori"
   },
   {
