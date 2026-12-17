@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 568,
- "updated": "2026-12-17T10:19:55+00:00",
+ "revision": 569,
+ "updated": "2026-12-17T10:20:29+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -7668,6 +7668,14 @@
    "source": "ellenorzes",
    "updated": "2026-10-14T12:57:25+00:00",
    "by": "Szótárellenőrzés 2026-10-14"
+  },
+  {
+   "en": "hot melt adhesive stick",
+   "hu": "ragasztórúdak",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T10:20:28+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "hot melt glue gun",
@@ -17750,6 +17758,13 @@
    "code": "3304990000",
    "updated": "2026-12-17T07:46:57+00:00",
    "by": "laszlone.sebok"
+  },
+  {
+   "en": "hot melt adhesive stick",
+   "source": "3506100000",
+   "code": "3506100000",
+   "updated": "2026-12-17T10:20:28+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "household projector",
