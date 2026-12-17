@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 448,
- "updated": "2026-12-16T12:02:12+00:00",
+ "revision": 449,
+ "updated": "2026-12-17T01:17:28+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -4999,6 +4999,14 @@
    "source": "kozos",
    "updated": "2026-12-16T11:50:30+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "eyeliner pen",
+   "hu": "Szemhéjceruza",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T01:17:28+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "eyepiece",
@@ -16085,6 +16093,13 @@
    "code": "3506100000",
    "updated": "2026-12-16T11:50:30+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "eyeliner pen",
+   "source": "3304200000",
+   "code": "3304200000",
+   "updated": "2026-12-17T01:17:28+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "foot cream",
