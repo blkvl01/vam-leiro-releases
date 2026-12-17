@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 557,
- "updated": "2026-12-17T09:54:26+00:00",
+ "revision": 558,
+ "updated": "2026-12-17T10:00:10+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -828,6 +828,14 @@
    "hu": "karkötő",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "bangs stickers",
+   "hu": "Hajfogó",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T10:00:10+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "banner",
@@ -17101,6 +17109,13 @@
    "source": "8708923500",
    "code": "8708923500",
    "updated": "2026-12-17T09:04:57+00:00",
+   "by": "mariann.gyori"
+  },
+  {
+   "en": "bangs stickers",
+   "source": "9615190000",
+   "code": "9615190000",
+   "updated": "2026-12-17T10:00:10+00:00",
    "by": "mariann.gyori"
   },
   {
