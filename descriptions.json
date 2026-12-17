@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 595,
- "updated": "2026-12-17T11:30:23+00:00",
+ "revision": 596,
+ "updated": "2026-12-17T11:32:13+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -224,6 +224,14 @@
    "source": "kozos",
    "updated": "2026-12-17T09:01:44+00:00",
    "by": "laszlone.sebok"
+  },
+  {
+   "en": "alcohol tester",
+   "hu": "alkoholteszter",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T11:32:13+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "alcohol wipes",
@@ -17371,6 +17379,13 @@
    "code": "8419400000",
    "updated": "2026-12-17T09:01:44+00:00",
    "by": "laszlone.sebok"
+  },
+  {
+   "en": "alcohol tester",
+   "source": "9027101000",
+   "code": "9027101000",
+   "updated": "2026-12-17T11:32:13+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "alcohol wipes",
