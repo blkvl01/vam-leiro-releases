@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 629,
- "updated": "2026-12-17T20:05:32+00:00",
+ "revision": 630,
+ "updated": "2026-12-17T20:08:20+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -14340,6 +14340,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "supercharger",
+   "hu": "Tisztító Eszköz",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T20:08:19+00:00",
+   "by": "laszlone.sebok"
+  },
+  {
    "en": "support cushion",
    "hu": "támasztópárna",
    "status": "approved",
@@ -19199,6 +19207,13 @@
    "code": "9004109100",
    "updated": "2026-12-16T11:38:02+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "supercharger",
+   "source": "9603909900",
+   "code": "9603909900",
+   "updated": "2026-12-17T20:08:19+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "support pillow",
