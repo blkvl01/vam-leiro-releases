@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 614,
- "updated": "2026-12-17T11:50:05+00:00",
+ "revision": 615,
+ "updated": "2026-12-17T11:51:32+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -15956,6 +15956,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "water-based varnish",
+   "hu": "vízalapú lakkozó",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T11:51:31+00:00",
+   "by": "mariann.gyori"
+  },
+  {
    "en": "watering set",
    "hu": "öntözőkészlet",
    "status": "approved",
@@ -19007,6 +19015,13 @@
    "code": "3210009000",
    "updated": "2026-12-17T07:59:09+00:00",
    "by": "laszlone.sebok"
+  },
+  {
+   "en": "water-based varnish",
+   "source": "3209900000",
+   "code": "3209900000",
+   "updated": "2026-12-17T11:51:31+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "waterproof sealant",
