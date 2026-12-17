@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 545,
- "updated": "2026-12-17T09:25:51+00:00",
+ "revision": 546,
+ "updated": "2026-12-17T09:32:38+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -2476,6 +2476,14 @@
    "hu": "élletörő szerszám",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "champagne glass",
+   "hu": "pezsgőspohár",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T09:32:37+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "changing pad",
@@ -17125,6 +17133,13 @@
    "code": "9401710000",
    "updated": "2026-12-16T11:41:46+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "champagne glass",
+   "source": "3924100090",
+   "code": "7013289000",
+   "updated": "2026-12-17T09:32:37+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "cleaning tablets",
