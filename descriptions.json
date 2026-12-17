@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 580,
- "updated": "2026-12-17T10:37:39+00:00",
+ "revision": 581,
+ "updated": "2026-12-17T10:38:05+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -15064,6 +15064,14 @@
    "by": "laszlone.sebok"
   },
   {
+   "en": "translation device",
+   "hu": "okos fordító",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T10:38:05+00:00",
+   "by": "mariann.gyori"
+  },
+  {
    "en": "transmission belt",
    "hu": "hajtószíj",
    "status": "approved",
@@ -18455,6 +18463,13 @@
    "code": "9030337000",
    "updated": "2026-12-17T09:14:02+00:00",
    "by": "laszlone.sebok"
+  },
+  {
+   "en": "translation device",
+   "source": "8543701000",
+   "code": "8543701000",
+   "updated": "2026-12-17T10:38:05+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "turning tool",
