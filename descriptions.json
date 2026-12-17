@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 620,
- "updated": "2026-12-17T19:49:53+00:00",
+ "revision": 621,
+ "updated": "2026-12-17T19:51:03+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -3419,6 +3419,14 @@
    "source": "kozos",
    "updated": "2026-10-15T13:18:50+00:00",
    "by": "lili.lorge"
+  },
+  {
+   "en": "crafts resin glue",
+   "hu": "kreatív kézműves készlet",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T19:51:02+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "crash pad",
@@ -18098,6 +18106,13 @@
    "code": "4820103000",
    "updated": "2026-12-17T11:14:34+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "crafts resin glue",
+   "source": "3213100000",
+   "code": "3213100000",
+   "updated": "2026-12-17T19:51:02+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "cycling trousers",
