@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 619,
- "updated": "2026-12-17T19:49:03+00:00",
+ "revision": 620,
+ "updated": "2026-12-17T19:49:53+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -2143,6 +2143,14 @@
    "hu": "autópedál",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "car player",
+   "hu": "navigációs rendszer",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T19:49:53+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "car rearview mirror cover",
@@ -17971,6 +17979,13 @@
    "code": "8543709099",
    "updated": "2026-12-16T11:48:18+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "car player",
+   "source": "8527290000",
+   "code": "8527290000",
+   "updated": "2026-12-17T19:49:53+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "car stereo",
