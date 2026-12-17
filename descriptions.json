@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 479,
- "updated": "2026-12-17T07:39:08+00:00",
+ "revision": 480,
+ "updated": "2026-12-17T07:39:59+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -4557,6 +4557,14 @@
    "hu": "fúrótokmány",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "electric duster",
+   "hu": "elektromos Porfúvó",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T07:39:59+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "electric foot grinder",
@@ -16409,6 +16417,13 @@
    "source": "6301100000",
    "code": "6301100000",
    "updated": "2026-12-17T01:26:58+00:00",
+   "by": "laszlone.sebok"
+  },
+  {
+   "en": "electric duster",
+   "source": "8414592590",
+   "code": "8414592590",
+   "updated": "2026-12-17T07:39:59+00:00",
    "by": "laszlone.sebok"
   },
   {
