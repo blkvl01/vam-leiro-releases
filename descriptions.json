@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 451,
- "updated": "2026-12-17T01:18:50+00:00",
+ "revision": 452,
+ "updated": "2026-12-17T01:20:19+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -2252,6 +2252,14 @@
    "hu": "CD-tartó tok",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "cd-rom drive",
+   "hu": "CD-s tárolóegység",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T01:20:19+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "cd/dvd sleeve",
@@ -16067,6 +16075,13 @@
    "code": "8543709099",
    "updated": "2026-12-16T11:48:18+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "cd-rom drive",
+   "source": "8471703000",
+   "code": "8471703000",
+   "updated": "2026-12-17T01:20:19+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "chair",
