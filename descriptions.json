@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 618,
- "updated": "2026-12-17T14:40:39+00:00",
+ "revision": 619,
+ "updated": "2026-12-17T19:49:03+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -223,6 +223,14 @@
    "status": "approved",
    "source": "kozos",
    "updated": "2026-12-17T09:01:44+00:00",
+   "by": "laszlone.sebok"
+  },
+  {
+   "en": "alcohol stove",
+   "hu": "hordozható tűzhely",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T19:49:03+00:00",
    "by": "laszlone.sebok"
   },
   {
@@ -17773,6 +17781,13 @@
    "source": "8419400000",
    "code": "8419400000",
    "updated": "2026-12-17T09:01:44+00:00",
+   "by": "laszlone.sebok"
+  },
+  {
+   "en": "alcohol stove",
+   "source": "7321119000",
+   "code": "7321119000",
+   "updated": "2026-12-17T19:49:03+00:00",
    "by": "laszlone.sebok"
   },
   {
