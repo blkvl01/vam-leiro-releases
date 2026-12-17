@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 475,
- "updated": "2026-12-17T07:25:49+00:00",
+ "revision": 476,
+ "updated": "2026-12-17T07:27:19+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -1596,6 +1596,14 @@
    "status": "approved",
    "source": "tanulas-2026-10-14",
    "note": "„vasalókonzol” téves"
+  },
+  {
+   "en": "braiding machine",
+   "hu": "fa fonóeszköz",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T07:27:19+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "braiding stand",
@@ -16279,6 +16287,13 @@
    "source": "3307200000",
    "code": "3307200000",
    "updated": "2026-12-17T07:25:48+00:00",
+   "by": "laszlone.sebok"
+  },
+  {
+   "en": "braiding machine",
+   "source": "4421999999",
+   "code": "4421999999",
+   "updated": "2026-12-17T07:27:19+00:00",
    "by": "laszlone.sebok"
   },
   {
