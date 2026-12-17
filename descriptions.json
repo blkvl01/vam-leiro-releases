@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 516,
- "updated": "2026-12-17T09:02:02+00:00",
+ "revision": 517,
+ "updated": "2026-12-17T09:02:52+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -1626,6 +1626,14 @@
    "hu": "hajfonó állvány",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "brake caliper",
+   "hu": "Műa. fékbetétház",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T09:02:52+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "brake for machines and instruments",
@@ -16809,6 +16817,13 @@
    "source": "4421999999",
    "code": "4421999999",
    "updated": "2026-12-17T07:27:19+00:00",
+   "by": "laszlone.sebok"
+  },
+  {
+   "en": "brake caliper",
+   "source": "3926909790",
+   "code": "3926909790",
+   "updated": "2026-12-17T09:02:52+00:00",
    "by": "laszlone.sebok"
   },
   {
