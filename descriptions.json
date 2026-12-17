@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 596,
- "updated": "2026-12-17T11:32:13+00:00",
+ "revision": 597,
+ "updated": "2026-12-17T11:33:25+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -688,6 +688,14 @@
    "status": "approved",
    "source": "tanulas-2026-10-14",
    "note": "„jelvény motolla”"
+  },
+  {
+   "en": "badminton",
+   "hu": "tollaslabda",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T11:33:25+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "baffle plate",
@@ -17427,6 +17435,13 @@
    "source": "8708923500",
    "code": "8708923500",
    "updated": "2026-12-17T09:04:57+00:00",
+   "by": "mariann.gyori"
+  },
+  {
+   "en": "badminton",
+   "source": "9506999000",
+   "code": "9506999000",
+   "updated": "2026-12-17T11:33:25+00:00",
    "by": "mariann.gyori"
   },
   {
