@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 626,
- "updated": "2026-12-17T19:57:43+00:00",
+ "revision": 627,
+ "updated": "2026-12-17T19:58:29+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -10819,6 +10819,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "pen set",
+   "hu": "tollkészlet",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T19:58:29+00:00",
+   "by": "laszlone.sebok"
+  },
+  {
    "en": "pencil",
    "hu": "ceruza",
    "status": "approved",
@@ -18901,6 +18909,13 @@
    "source": "8205591000",
    "code": "8205591000",
    "updated": "2026-12-17T07:50:56+00:00",
+   "by": "laszlone.sebok"
+  },
+  {
+   "en": "pen set",
+   "source": "9608300000",
+   "code": "9608300000",
+   "updated": "2026-12-17T19:58:29+00:00",
    "by": "laszlone.sebok"
   },
   {
