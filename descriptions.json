@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 470,
- "updated": "2026-12-17T07:22:03+00:00",
+ "revision": 471,
+ "updated": "2026-12-17T07:23:23+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -13654,6 +13654,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "tattoo machine",
+   "hu": "tetoválógép",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T07:23:23+00:00",
+   "by": "laszlone.sebok"
+  },
+  {
    "en": "tattoo needle",
    "hu": "Tetováló Tű",
    "status": "approved",
@@ -16646,6 +16654,20 @@
    "code": "9004109100",
    "updated": "2026-12-16T11:38:02+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "tattoo machine",
+   "source": "8467292000",
+   "code": "8467292000",
+   "updated": "2026-12-17T07:23:23+00:00",
+   "by": "laszlone.sebok"
+  },
+  {
+   "en": "tattoo machine",
+   "source": "8543709099",
+   "code": "8467292000",
+   "updated": "2026-12-17T07:23:23+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "teeth whitening strips",
