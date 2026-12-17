@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 554,
- "updated": "2026-12-17T09:47:29+00:00",
+ "revision": 555,
+ "updated": "2026-12-17T09:49:09+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -15408,6 +15408,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "water brush pen",
+   "hu": "vízfesték ecset toll",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T09:49:09+00:00",
+   "by": "mariann.gyori"
+  },
+  {
    "en": "water changer",
    "hu": "akváriumi vízcserélő",
    "status": "approved",
@@ -18092,6 +18100,13 @@
    "source": "6108210000",
    "code": "6108210000",
    "updated": "2026-12-17T08:51:22+00:00",
+   "by": "mariann.gyori"
+  },
+  {
+   "en": "water brush pen",
+   "source": "9608200000",
+   "code": "9608200000",
+   "updated": "2026-12-17T09:49:09+00:00",
    "by": "mariann.gyori"
   },
   {
