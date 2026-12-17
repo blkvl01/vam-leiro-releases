@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 519,
- "updated": "2026-12-17T09:03:53+00:00",
+ "revision": 520,
+ "updated": "2026-12-17T09:04:43+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -3880,6 +3880,14 @@
    "source": "ellenorzes",
    "updated": "2026-10-14T12:57:25+00:00",
    "by": "Szótárellenőrzés 2026-10-14"
+  },
+  {
+   "en": "detergent for laundry",
+   "hu": "Mosószer",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T09:04:43+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "diagnostic apparatus",
@@ -16931,6 +16939,13 @@
    "source": "3307900000",
    "code": "3307900000",
    "updated": "2026-12-17T01:24:23+00:00",
+   "by": "laszlone.sebok"
+  },
+  {
+   "en": "detergent for laundry",
+   "source": "3402509000",
+   "code": "3402509000",
+   "updated": "2026-12-17T09:04:43+00:00",
    "by": "laszlone.sebok"
   },
   {
