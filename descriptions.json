@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 574,
- "updated": "2026-12-17T10:28:25+00:00",
+ "revision": 575,
+ "updated": "2026-12-17T10:29:40+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -9890,6 +9890,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "nail powder",
+   "hu": "körömdíszítőpor",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T10:29:40+00:00",
+   "by": "mariann.gyori"
+  },
+  {
    "en": "nail stamps",
    "hu": "körömnyomda",
    "status": "approved",
@@ -18007,6 +18015,13 @@
    "source": "3304300000",
    "code": "3304300000",
    "updated": "2026-12-17T10:28:25+00:00",
+   "by": "mariann.gyori"
+  },
+  {
+   "en": "nail powder",
+   "source": "3212900000",
+   "code": "3212900000",
+   "updated": "2026-12-17T10:29:40+00:00",
    "by": "mariann.gyori"
   },
   {
