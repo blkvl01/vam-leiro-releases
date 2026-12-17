@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 575,
- "updated": "2026-12-17T10:29:40+00:00",
+ "revision": 576,
+ "updated": "2026-12-17T10:30:26+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -10724,6 +10724,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "pet brush",
+   "hu": "Háziállat-ápoló Szőrtelenítő Kesztyű",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T10:30:26+00:00",
+   "by": "mariann.gyori"
+  },
+  {
    "en": "pet collar",
    "hu": "nyakörv",
    "status": "approved",
@@ -18100,6 +18108,13 @@
    "code": "9004109100",
    "updated": "2026-12-16T11:57:31+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "pet brush",
+   "source": "9603909100",
+   "code": "9603909100",
+   "updated": "2026-12-17T10:30:26+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "pet grooming products",
