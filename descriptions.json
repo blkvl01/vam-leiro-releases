@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 605,
- "updated": "2026-12-17T11:42:50+00:00",
+ "revision": 606,
+ "updated": "2026-12-17T11:43:40+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -13538,6 +13538,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "socks",
+   "hu": "Babazokni",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T11:43:40+00:00",
+   "by": "mariann.gyori"
+  },
+  {
    "en": "sofa cushion",
    "hu": "kanapépárna",
    "status": "approved",
@@ -18676,6 +18684,13 @@
    "code": "3401110000",
    "updated": "2026-12-16T11:45:49+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "socks",
+   "source": "6111309000",
+   "code": "6111309000",
+   "updated": "2026-12-17T11:43:40+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "speedometer",
