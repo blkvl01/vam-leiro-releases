@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 506,
- "updated": "2026-12-17T08:33:26+00:00",
+ "revision": 507,
+ "updated": "2026-12-17T08:40:00+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -4696,6 +4696,14 @@
    "source": "ellenorzes",
    "updated": "2026-10-14T12:57:25+00:00",
    "by": "Szótárellenőrzés 2026-10-14"
+  },
+  {
+   "en": "electric screwdriver",
+   "hu": "elektromos csavarhúzó",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T08:40:00+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "electric thermos cup",
@@ -16844,6 +16852,13 @@
    "code": "8509800000",
    "updated": "2026-12-16T11:48:56+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "electric screwdriver",
+   "source": "8467292000",
+   "code": "8467292000",
+   "updated": "2026-12-17T08:40:00+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "electric thermos cup",
