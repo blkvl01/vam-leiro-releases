@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 608,
- "updated": "2026-12-17T11:45:51+00:00",
+ "revision": 609,
+ "updated": "2026-12-17T11:46:50+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -14485,6 +14485,14 @@
    "by": "mariann.gyori"
   },
   {
+   "en": "table tennis bat",
+   "hu": "asztalitenisz-ütő",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T11:46:49+00:00",
+   "by": "mariann.gyori"
+  },
+  {
    "en": "tablecloth",
    "hu": "terítő",
    "status": "approved",
@@ -18742,6 +18750,13 @@
    "code": "9404909000",
    "updated": "2026-12-17T11:17:04+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "table tennis bat",
+   "source": "9506400000",
+   "code": "9506400000",
+   "updated": "2026-12-17T11:46:49+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "table tennis",
