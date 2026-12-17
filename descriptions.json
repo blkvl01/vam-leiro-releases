@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 515,
- "updated": "2026-12-17T09:01:44+00:00",
+ "revision": 516,
+ "updated": "2026-12-17T09:02:02+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -426,6 +426,14 @@
    "hu": "hamutartó",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "astronomical telescope",
+   "hu": "Teleszkóp",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T09:02:01+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "audio cable",
@@ -16738,6 +16746,13 @@
    "source": "3405909000",
    "code": "3405909000",
    "updated": "2026-12-17T07:24:20+00:00",
+   "by": "laszlone.sebok"
+  },
+  {
+   "en": "astronomical telescope",
+   "source": "9005800000",
+   "code": "9005800000",
+   "updated": "2026-12-17T09:02:01+00:00",
    "by": "laszlone.sebok"
   },
   {
