@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 604,
- "updated": "2026-12-17T11:39:44+00:00",
+ "revision": 605,
+ "updated": "2026-12-17T11:42:50+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -13388,6 +13388,14 @@
    "note": "a felhasználó promptja szerint: „bebújós blúz”"
   },
   {
+   "en": "sleeveless pullover",
+   "hu": "Rövidujjú pulóver",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T11:42:50+00:00",
+   "by": "mariann.gyori"
+  },
+  {
    "en": "sleeveless t shirt",
    "hu": "ujjatlan póló",
    "status": "approved",
@@ -18647,6 +18655,13 @@
    "code": "8543709099",
    "updated": "2026-12-17T01:34:10+00:00",
    "by": "laszlone.sebok"
+  },
+  {
+   "en": "sleeveless pullover",
+   "source": "6211439000",
+   "code": "6211439000",
+   "updated": "2026-12-17T11:42:50+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "smart watch",
