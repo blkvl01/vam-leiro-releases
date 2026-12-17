@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 611,
- "updated": "2026-12-17T11:48:14+00:00",
+ "revision": 612,
+ "updated": "2026-12-17T11:48:51+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -15476,6 +15476,14 @@
    "by": "Szótárellenőrzés 2026-10-15"
   },
   {
+   "en": "ukulele",
+   "hu": "ukulele",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T11:48:51+00:00",
+   "by": "mariann.gyori"
+  },
+  {
    "en": "ultrasonic cleaner",
    "hu": "ultrahangos tisztítókészülék",
    "status": "approved",
@@ -18934,6 +18942,13 @@
    "code": "8529106590",
    "updated": "2026-12-16T12:01:41+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "ukulele",
+   "source": "9202908000",
+   "code": "9202908000",
+   "updated": "2026-12-17T11:48:51+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "underwear",
