@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 610,
- "updated": "2026-12-17T11:47:32+00:00",
+ "revision": 611,
+ "updated": "2026-12-17T11:48:14+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -15264,6 +15264,14 @@
    "by": "Szótárellenőrzés 2026-10-14"
   },
   {
+   "en": "transfer paper",
+   "hu": "tetováló átviteli papír",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T11:48:14+00:00",
+   "by": "mariann.gyori"
+  },
+  {
    "en": "transfer sticker",
    "hu": "transzfermatrica",
    "status": "approved",
@@ -18883,6 +18891,13 @@
    "source": "6307909899",
    "code": "6307909899",
    "updated": "2026-12-17T10:37:39+00:00",
+   "by": "mariann.gyori"
+  },
+  {
+   "en": "transfer paper",
+   "source": "4816900090",
+   "code": "4816900090",
+   "updated": "2026-12-17T11:48:14+00:00",
    "by": "mariann.gyori"
   },
   {
