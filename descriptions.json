@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 547,
- "updated": "2026-12-17T09:33:43+00:00",
+ "revision": 548,
+ "updated": "2026-12-17T09:34:42+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -5434,6 +5434,14 @@
    "hu": "tündérpálca",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "fake beard",
+   "hu": "jelmez szakáll",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T09:34:42+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "fake collar",
@@ -17358,6 +17366,13 @@
    "code": "3304990000",
    "updated": "2026-12-17T07:41:14+00:00",
    "by": "laszlone.sebok"
+  },
+  {
+   "en": "fake beard",
+   "source": "6704190000",
+   "code": "6704190000",
+   "updated": "2026-12-17T09:34:42+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "first aid kit",
