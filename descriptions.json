@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 520,
- "updated": "2026-12-17T09:04:43+00:00",
+ "revision": 521,
+ "updated": "2026-12-17T09:04:57+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -478,6 +478,14 @@
    "source": "ellenorzes",
    "updated": "2026-10-14T12:57:25+00:00",
    "by": "Szótárellenőrzés 2026-10-14"
+  },
+  {
+   "en": "automobile exhaust pipe",
+   "hu": "Hangtompítós kipufogócső",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T09:04:57+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "automobile fender",
@@ -16793,6 +16801,13 @@
    "code": "9005800000",
    "updated": "2026-12-17T09:02:01+00:00",
    "by": "laszlone.sebok"
+  },
+  {
+   "en": "automobile exhaust pipe",
+   "source": "8708923500",
+   "code": "8708923500",
+   "updated": "2026-12-17T09:04:57+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "basketball",
