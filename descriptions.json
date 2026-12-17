@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 563,
- "updated": "2026-12-17T10:14:25+00:00",
+ "revision": 564,
+ "updated": "2026-12-17T10:15:40+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -5286,6 +5286,14 @@
    "source": "kozos",
    "updated": "2026-10-15T12:11:10+00:00",
    "by": "lili.lorge"
+  },
+  {
+   "en": "eye washer",
+   "hu": "szemöblítő eszköz",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T10:15:40+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "eyebrow card",
@@ -17500,6 +17508,13 @@
    "code": "3304200000",
    "updated": "2026-12-16T11:50:21+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "eye washer",
+   "source": "3926909790",
+   "code": "3926909790",
+   "updated": "2026-12-17T10:15:40+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "eyelash glue",
