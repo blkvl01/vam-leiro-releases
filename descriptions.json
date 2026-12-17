@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 622,
- "updated": "2026-12-17T19:52:09+00:00",
+ "revision": 623,
+ "updated": "2026-12-17T19:53:19+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -7072,6 +7072,14 @@
    "source": "kozos",
    "updated": "2026-12-15T12:27:16+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "hair perming agent",
+   "hu": "Hajkiegyenesítő Krém",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T19:53:19+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "hair removal agent",
@@ -18464,6 +18472,13 @@
    "code": "3926909790",
    "updated": "2026-12-17T11:29:17+00:00",
    "by": "mariann.gyori"
+  },
+  {
+   "en": "hair perming agent",
+   "source": "3305200000",
+   "code": "3305200000",
+   "updated": "2026-12-17T19:53:19+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "hair removal agent",
