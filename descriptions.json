@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 603,
- "updated": "2026-12-17T11:37:53+00:00",
+ "revision": 604,
+ "updated": "2026-12-17T11:39:44+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -11126,6 +11126,14 @@
    "by": "adrienn.ellenbacher"
   },
   {
+   "en": "pickleball racket",
+   "hu": "Pickleball Ütő",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T11:39:44+00:00",
+   "by": "mariann.gyori"
+  },
+  {
    "en": "picnic mat",
    "hu": "piknik szőnyeg",
    "status": "approved",
@@ -18471,6 +18479,13 @@
    "code": "3307900000",
    "updated": "2026-12-17T01:32:57+00:00",
    "by": "laszlone.sebok"
+  },
+  {
+   "en": "pickleball racket",
+   "source": "9506590000",
+   "code": "9506590000",
+   "updated": "2026-12-17T11:39:44+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "pigment for painting",
