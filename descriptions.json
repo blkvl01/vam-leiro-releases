@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 473,
- "updated": "2026-12-17T07:25:10+00:00",
+ "revision": 474,
+ "updated": "2026-12-17T07:25:38+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -1368,6 +1368,14 @@
    "source": "ellenorzes",
    "updated": "2026-10-14T12:57:25+00:00",
    "by": "Szótárellenőrzés 2026-10-14"
+  },
+  {
+   "en": "blade",
+   "hu": "eszterga penge",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T07:25:37+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "blanket",
@@ -16243,6 +16251,13 @@
    "code": "8512100000",
    "updated": "2026-12-16T11:47:16+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "blade",
+   "source": "8207809000",
+   "code": "8207809000",
+   "updated": "2026-12-17T07:25:37+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "blood pressure meter",
