@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 489,
- "updated": "2026-12-17T07:48:04+00:00",
+ "revision": 490,
+ "updated": "2026-12-17T07:48:36+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -9372,6 +9372,14 @@
    "by": "mariann.gyori"
   },
   {
+   "en": "musik-synthesizer",
+   "hu": "Szintetizátor",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T07:48:36+00:00",
+   "by": "laszlone.sebok"
+  },
+  {
    "en": "mutes",
    "hu": "gitár húrvédő",
    "status": "approved",
@@ -16763,6 +16771,13 @@
    "code": "9102110000",
    "updated": "2026-12-16T11:55:04+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "musik-synthesizer",
+   "source": "9207105000",
+   "code": "9207105000",
+   "updated": "2026-12-17T07:48:36+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "nail drill",
