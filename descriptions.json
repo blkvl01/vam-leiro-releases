@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 485,
- "updated": "2026-12-17T07:43:18+00:00",
+ "revision": 486,
+ "updated": "2026-12-17T07:44:47+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -6688,6 +6688,14 @@
    "source": "kozos",
    "updated": "2026-11-11T11:28:15+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "hair removal cream",
+   "hu": "Szőrtelenítő krém",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T07:44:46+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "hair remover",
@@ -16619,6 +16627,13 @@
    "code": "3305900000",
    "updated": "2026-12-16T11:51:29+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "hair removal cream",
+   "source": "3307900000",
+   "code": "3307900000",
+   "updated": "2026-12-17T07:44:46+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "hand mask",
