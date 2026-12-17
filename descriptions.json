@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 612,
- "updated": "2026-12-17T11:48:51+00:00",
+ "revision": 613,
+ "updated": "2026-12-17T11:49:23+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -15607,6 +15607,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "vacuum pump",
+   "hu": "vákuumszivattyú",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T11:49:23+00:00",
+   "by": "mariann.gyori"
+  },
+  {
    "en": "valve core",
    "hu": "szelepmag",
    "status": "approved",
@@ -18955,6 +18963,13 @@
    "source": "6108210000",
    "code": "6108210000",
    "updated": "2026-12-17T08:51:22+00:00",
+   "by": "mariann.gyori"
+  },
+  {
+   "en": "vacuum pump",
+   "source": "8414108990",
+   "code": "8414108990",
+   "updated": "2026-12-17T11:49:23+00:00",
    "by": "mariann.gyori"
   },
   {
