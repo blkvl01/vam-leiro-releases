@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 585,
- "updated": "2026-12-17T11:03:47+00:00",
+ "revision": 586,
+ "updated": "2026-12-17T11:05:34+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -6089,6 +6089,14 @@
    "hu": "virágöntöző",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "flushing device",
+   "hu": "teleszkópos lefolyótisztító kefe",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T11:05:34+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "en": "fly swatter",
@@ -17746,6 +17754,13 @@
    "code": "3006500000",
    "updated": "2026-12-17T07:41:45+00:00",
    "by": "laszlone.sebok"
+  },
+  {
+   "en": "flushing device",
+   "source": "9603909100",
+   "code": "9603909100",
+   "updated": "2026-12-17T11:05:34+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "en": "foot cream",
