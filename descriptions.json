@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 490,
- "updated": "2026-12-17T07:48:36+00:00",
+ "revision": 491,
+ "updated": "2026-12-17T07:49:50+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -9522,6 +9522,14 @@
    "by": "Szótárellenőrzés 2026-10-14"
   },
   {
+   "en": "neck brace",
+   "hu": "Múanyag nyaktartó",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T07:49:50+00:00",
+   "by": "laszlone.sebok"
+  },
+  {
    "en": "neck collar",
    "hu": "nyakgallér",
    "status": "approved",
@@ -16792,6 +16800,13 @@
    "code": "3304300000",
    "updated": "2026-12-16T11:55:13+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "neck brace",
+   "source": "3926909790",
+   "code": "3926909790",
+   "updated": "2026-12-17T07:49:50+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "neck cream",
