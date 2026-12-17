@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 484,
- "updated": "2026-12-17T07:41:46+00:00",
+ "revision": 485,
+ "updated": "2026-12-17T07:43:18+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -6394,6 +6394,14 @@
    "source": "kozos",
    "updated": "2026-10-16T11:28:30+00:00",
    "by": "adrienn.ellenbacher"
+  },
+  {
+   "en": "grease mouth",
+   "hu": "Kiöntő üveg bezáró",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T07:43:18+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "greeting card",
@@ -16590,6 +16598,13 @@
    "code": "3506100000",
    "updated": "2026-12-16T11:51:08+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "grease mouth",
+   "source": "3923509000",
+   "code": "3923509000",
+   "updated": "2026-12-17T07:43:18+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "grout filler",
