@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 481,
- "updated": "2026-12-17T07:40:18+00:00",
+ "revision": 482,
+ "updated": "2026-12-17T07:41:06+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -5222,6 +5222,14 @@
    "source": "kozos",
    "updated": "2026-10-23T14:06:25+00:00",
    "by": "csilla.szabo"
+  },
+  {
+   "en": "facial cleanser",
+   "hu": "arctisztító",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T07:41:06+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "facial cleansing tool",
@@ -16495,6 +16503,13 @@
    "source": "3304200000",
    "code": "3304200000",
    "updated": "2026-12-17T01:17:28+00:00",
+   "by": "laszlone.sebok"
+  },
+  {
+   "en": "facial cleanser",
+   "source": "3304990000",
+   "code": "3304990000",
+   "updated": "2026-12-17T07:41:06+00:00",
    "by": "laszlone.sebok"
   },
   {
