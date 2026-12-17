@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 582,
- "updated": "2026-12-17T10:38:58+00:00",
+ "revision": 583,
+ "updated": "2026-12-17T10:39:54+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -15793,6 +15793,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "welding torch",
+   "hu": "Forrasztópisztoly",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-17T10:39:54+00:00",
+   "by": "mariann.gyori"
+  },
+  {
    "en": "wheel block",
    "hu": "kerékék",
    "status": "approved",
@@ -18534,6 +18542,13 @@
    "code": "3214900000",
    "updated": "2026-12-17T09:14:51+00:00",
    "by": "laszlone.sebok"
+  },
+  {
+   "en": "welding torch",
+   "source": "8515110000",
+   "code": "8515110000",
+   "updated": "2026-12-17T10:39:54+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "wood chip",
