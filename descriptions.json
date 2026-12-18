@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 713,
- "updated": "2026-12-18T12:50:39+00:00",
+ "revision": 714,
+ "updated": "2026-12-18T12:51:47+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -5846,6 +5846,14 @@
    "source": "kozos",
    "updated": "2026-12-17T07:41:14+00:00",
    "by": "laszlone.sebok"
+  },
+  {
+   "en": "facial hair conditioner",
+   "hu": "borotválkozó készítmény",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-18T12:51:47+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "facial mask",
@@ -19312,6 +19320,13 @@
    "code": "3304990000",
    "updated": "2026-12-17T07:41:14+00:00",
    "by": "laszlone.sebok"
+  },
+  {
+   "en": "facial hair conditioner",
+   "source": "3307900000",
+   "code": "3307900000",
+   "updated": "2026-12-18T12:51:47+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "facial scrub",
