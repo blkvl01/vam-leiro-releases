@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 728,
- "updated": "2026-12-18T13:15:07+00:00",
+ "revision": 729,
+ "updated": "2026-12-18T13:16:13+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -11435,6 +11435,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "personal lubricant",
+   "hu": "Síkosító készítmény",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-18T13:16:13+00:00",
+   "by": "mariann.gyori"
+  },
+  {
    "en": "pet accessories",
    "hu": "kisállat-felszerelés napszemüveg",
    "status": "approved",
@@ -20223,6 +20231,13 @@
    "code": "9609200000",
    "updated": "2026-12-17T07:52:22+00:00",
    "by": "laszlone.sebok"
+  },
+  {
+   "en": "personal lubricant",
+   "source": "3307900000",
+   "code": "3307900000",
+   "updated": "2026-12-18T13:16:13+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "pet accessories",
