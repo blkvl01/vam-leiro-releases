@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 749,
- "updated": "2026-12-18T14:01:34+00:00",
+ "revision": 750,
+ "updated": "2026-12-18T14:02:33+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -16689,6 +16689,14 @@
    "by": "mariann.gyori"
   },
   {
+   "en": "walking aids",
+   "hu": "mobilitásskooter",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-18T14:02:33+00:00",
+   "by": "mariann.gyori"
+  },
+  {
    "en": "walking cane",
    "hu": "Összecsukható járóbot",
    "status": "approved",
@@ -21153,6 +21161,13 @@
    "source": "8517620000",
    "code": "8517620000",
    "updated": "2026-12-18T11:48:52+00:00",
+   "by": "mariann.gyori"
+  },
+  {
+   "en": "walking aids",
+   "source": "9021101000",
+   "code": "9021101000",
+   "updated": "2026-12-18T14:02:33+00:00",
    "by": "mariann.gyori"
   },
   {
