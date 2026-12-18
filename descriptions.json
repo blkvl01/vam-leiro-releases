@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 745,
- "updated": "2026-12-18T13:40:07+00:00",
+ "revision": 746,
+ "updated": "2026-12-18T13:58:07+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -12995,6 +12995,14 @@
    "by": "Szótárellenőrzés 2026-10-14"
   },
   {
+   "en": "rosin",
+   "hu": "Gyanta",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-18T13:58:07+00:00",
+   "by": "mariann.gyori"
+  },
+  {
    "en": "rotary disk",
    "hu": "forgótányér",
    "status": "approved",
@@ -20562,6 +20570,20 @@
    "code": "9506703000",
    "updated": "2026-12-17T07:53:36+00:00",
    "by": "laszlone.sebok"
+  },
+  {
+   "en": "rosin",
+   "source": "1301900000",
+   "code": "1301900000",
+   "updated": "2026-12-18T13:58:07+00:00",
+   "by": "mariann.gyori"
+  },
+  {
+   "en": "rosin",
+   "source": "3307410000",
+   "code": "1301900000",
+   "updated": "2026-12-18T13:58:07+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "round ball",
