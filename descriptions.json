@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 756,
- "updated": "2026-12-18T14:13:07+00:00",
+ "revision": 757,
+ "updated": "2026-12-18T14:14:07+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -9236,6 +9236,14 @@
    "source": "kozos",
    "updated": "2026-10-15T12:19:46+00:00",
    "by": "brigitta.talamaszl"
+  },
+  {
+   "en": "lenticular sheet",
+   "hu": "lencselemez",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-18T14:14:07+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "letter opener",
@@ -20195,6 +20203,13 @@
    "code": "6104230000",
    "updated": "2026-12-17T19:55:56+00:00",
    "by": "laszlone.sebok"
+  },
+  {
+   "en": "lenticular sheet",
+   "source": "3926909790",
+   "code": "3926909790",
+   "updated": "2026-12-18T14:14:07+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "lip liner",
