@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 712,
- "updated": "2026-12-18T12:49:33+00:00",
+ "revision": 713,
+ "updated": "2026-12-18T12:50:39+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -4787,6 +4787,14 @@
    "hu": "ivóvíztasak",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "drinking water pump",
+   "hu": "vízpumpa",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-18T12:50:39+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "drone",
@@ -19114,6 +19122,13 @@
    "source": "3924900090",
    "code": "3924900090",
    "updated": "2026-12-18T08:58:34+00:00",
+   "by": "mariann.gyori"
+  },
+  {
+   "en": "drinking water pump",
+   "source": "8413810090",
+   "code": "8413810090",
+   "updated": "2026-12-18T12:50:39+00:00",
    "by": "mariann.gyori"
   },
   {
