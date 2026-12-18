@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 689,
- "updated": "2026-12-18T11:24:21+00:00",
+ "revision": 690,
+ "updated": "2026-12-18T11:28:07+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -6339,6 +6339,14 @@
    "status": "approved",
    "source": "tanulas-2026-10-14",
    "note": "egyeztetve 10-14: 固定座"
+  },
+  {
+   "en": "fixed support pole",
+   "hu": "üvegszálas rúd",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-18T11:28:07+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "fixing unit",
@@ -19126,6 +19134,13 @@
    "source": "6115210000",
    "code": "6115210000",
    "updated": "2026-12-18T10:54:12+00:00",
+   "by": "mariann.gyori"
+  },
+  {
+   "en": "fixed support pole",
+   "source": "7019900085",
+   "code": "7019900085",
+   "updated": "2026-12-18T11:28:07+00:00",
    "by": "mariann.gyori"
   },
   {
