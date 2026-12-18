@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 725,
- "updated": "2026-12-18T13:13:30+00:00",
+ "revision": 726,
+ "updated": "2026-12-18T13:14:08+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -9050,6 +9050,14 @@
    "source": "kozos",
    "updated": "2026-11-05T14:24:45+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "led lighting module",
+   "hu": "Fényvezetékek",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-18T13:14:08+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "ledger",
@@ -19820,6 +19828,13 @@
    "source": "4205009000",
    "code": "4205009000",
    "updated": "2026-12-18T09:03:23+00:00",
+   "by": "mariann.gyori"
+  },
+  {
+   "en": "led lighting module",
+   "source": "8539510000",
+   "code": "8539510000",
+   "updated": "2026-12-18T13:14:08+00:00",
    "by": "mariann.gyori"
   },
   {
