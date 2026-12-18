@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 726,
- "updated": "2026-12-18T13:14:08+00:00",
+ "revision": 727,
+ "updated": "2026-12-18T13:14:42+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -10806,6 +10806,14 @@
    "by": "lili.lorge"
   },
   {
+   "en": "note pad",
+   "hu": "Jegyzetfüzet",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-18T13:14:42+00:00",
+   "by": "mariann.gyori"
+  },
+  {
    "en": "note pads",
    "hu": "jegyzettömb",
    "status": "approved",
@@ -20115,6 +20123,13 @@
    "source": "8525890000",
    "code": "8525890000",
    "updated": "2026-12-18T11:45:10+00:00",
+   "by": "mariann.gyori"
+  },
+  {
+   "en": "note pad",
+   "source": "4820103000",
+   "code": "4820103000",
+   "updated": "2026-12-18T13:14:42+00:00",
    "by": "mariann.gyori"
   },
   {
