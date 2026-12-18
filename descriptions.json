@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 752,
- "updated": "2026-12-18T14:09:55+00:00",
+ "revision": 753,
+ "updated": "2026-12-18T14:11:32+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -1666,6 +1666,14 @@
    "status": "approved",
    "source": "kozos",
    "updated": "2026-12-17T11:33:58+00:00",
+   "by": "mariann.gyori"
+  },
+  {
+   "en": "body shaping patch",
+   "hu": "alakformáló tapasz",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-18T14:11:32+00:00",
    "by": "mariann.gyori"
   },
   {
@@ -19098,6 +19106,13 @@
    "source": "3304990000",
    "code": "3304990000",
    "updated": "2026-12-17T11:33:58+00:00",
+   "by": "mariann.gyori"
+  },
+  {
+   "en": "body shaping patch",
+   "source": "3919908099",
+   "code": "3919908099",
+   "updated": "2026-12-18T14:11:32+00:00",
    "by": "mariann.gyori"
   },
   {
