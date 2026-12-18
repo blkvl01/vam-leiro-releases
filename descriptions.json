@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 638,
- "updated": "2026-12-18T08:48:24+00:00",
+ "revision": 639,
+ "updated": "2026-12-18T08:50:15+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -16572,6 +16572,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "writing pen",
+   "hu": "ceruza",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-18T08:50:15+00:00",
+   "by": "mariann.gyori"
+  },
+  {
    "en": "yarn for textile articles",
    "hu": "fonal",
    "status": "approved",
@@ -19609,6 +19617,13 @@
    "code": "9102110000",
    "updated": "2026-12-16T12:02:11+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "writing pen",
+   "source": "9609909000",
+   "code": "9609909000",
+   "updated": "2026-12-18T08:50:15+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "zipper",
