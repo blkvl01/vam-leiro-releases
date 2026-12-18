@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 695,
- "updated": "2026-12-18T11:45:51+00:00",
+ "revision": 696,
+ "updated": "2026-12-18T11:46:38+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -12981,6 +12981,14 @@
    "by": "lili.lorge"
   },
   {
+   "en": "school bag",
+   "hu": "iskolatáska",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-18T11:46:38+00:00",
+   "by": "mariann.gyori"
+  },
+  {
    "en": "scooter parts",
    "hu": "robogóalkatrész",
    "status": "approved",
@@ -19945,6 +19953,13 @@
    "code": "9205909000",
    "updated": "2026-12-17T07:54:30+00:00",
    "by": "laszlone.sebok"
+  },
+  {
+   "en": "school bag",
+   "source": "4202121100",
+   "code": "4202121100",
+   "updated": "2026-12-18T11:46:38+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "scribing tool",
