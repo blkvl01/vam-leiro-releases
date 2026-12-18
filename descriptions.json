@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 670,
- "updated": "2026-12-18T10:49:54+00:00",
+ "revision": 671,
+ "updated": "2026-12-18T10:50:42+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -1006,6 +1006,14 @@
    "source": "kozos",
    "updated": "2026-12-15T12:23:57+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "bath set",
+   "hu": "Fürdő szett",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-18T10:50:42+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "bath sponge",
@@ -18304,6 +18312,13 @@
    "code": "9506620000",
    "updated": "2026-12-17T01:17:50+00:00",
    "by": "laszlone.sebok"
+  },
+  {
+   "en": "bath set",
+   "source": "9603293000",
+   "code": "9603293000",
+   "updated": "2026-12-18T10:50:42+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "batteries",
