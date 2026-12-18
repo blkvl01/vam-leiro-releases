@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 715,
- "updated": "2026-12-18T12:53:23+00:00",
+ "revision": 716,
+ "updated": "2026-12-18T12:54:02+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -9245,6 +9245,14 @@
    "hu": "zárócsat",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "lock cover",
+   "hu": "szilikon ablaktörlő tengelyvédő",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-18T12:54:02+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "lock cylinder",
@@ -19747,6 +19755,13 @@
    "source": "3401300000",
    "code": "3401300000",
    "updated": "2026-12-18T12:53:23+00:00",
+   "by": "mariann.gyori"
+  },
+  {
+   "en": "lock cover",
+   "source": "3926909790",
+   "code": "3926909790",
+   "updated": "2026-12-18T12:54:02+00:00",
    "by": "mariann.gyori"
   },
   {
