@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 737,
- "updated": "2026-12-18T13:29:25+00:00",
+ "revision": 738,
+ "updated": "2026-12-18T13:30:42+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -4875,6 +4875,14 @@
    "source": "kozos",
    "updated": "2026-12-15T09:47:15+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "drum sticks",
+   "hu": "ütőhangszer",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-18T13:30:42+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "dry cell",
@@ -19378,6 +19386,13 @@
    "code": "8806211000",
    "updated": "2026-12-17T01:25:43+00:00",
    "by": "laszlone.sebok"
+  },
+  {
+   "en": "drum sticks",
+   "source": "9209997000",
+   "code": "9209997000",
+   "updated": "2026-12-18T13:30:42+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "dry cell",
