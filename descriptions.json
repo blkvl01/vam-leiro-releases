@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 710,
- "updated": "2026-12-18T12:47:14+00:00",
+ "revision": 711,
+ "updated": "2026-12-18T12:48:50+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -2473,6 +2473,14 @@
    "hu": "ácsceruza",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "carpenter's plane",
+   "hu": "Élfeldolgozó",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-18T12:48:50+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "carpet cleaner",
@@ -18833,6 +18841,13 @@
    "code": "8545200000",
    "updated": "2026-12-17T07:36:55+00:00",
    "by": "laszlone.sebok"
+  },
+  {
+   "en": "carpenter's plane",
+   "source": "8205300000",
+   "code": "8205300000",
+   "updated": "2026-12-18T12:48:50+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "cash clip",
