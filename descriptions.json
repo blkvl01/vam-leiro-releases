@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 694,
- "updated": "2026-12-18T11:45:10+00:00",
+ "revision": 695,
+ "updated": "2026-12-18T11:45:51+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -12252,6 +12252,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "pull bead chain",
+   "hu": "Szexuális wellness termék",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-18T11:45:51+00:00",
+   "by": "mariann.gyori"
+  },
+  {
    "en": "pull bow",
    "hu": "húzható masni",
    "status": "approved",
@@ -19874,6 +19882,13 @@
    "code": "3926909790",
    "updated": "2026-12-17T20:01:38+00:00",
    "by": "laszlone.sebok"
+  },
+  {
+   "en": "pull bead chain",
+   "source": "3926909790",
+   "code": "3926909790",
+   "updated": "2026-12-18T11:45:51+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "ramp",
