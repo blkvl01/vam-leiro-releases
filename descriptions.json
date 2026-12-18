@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 676,
- "updated": "2026-12-18T10:56:47+00:00",
+ "revision": 677,
+ "updated": "2026-12-18T10:57:18+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -9069,6 +9069,14 @@
    "hu": "zárócsat",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "lock cylinder",
+   "hu": "Bútorzár",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-18T10:57:17+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "lock nut",
@@ -19290,6 +19298,13 @@
    "code": "3304990000",
    "updated": "2026-12-17T07:47:26+00:00",
    "by": "laszlone.sebok"
+  },
+  {
+   "en": "lock cylinder",
+   "source": "8301300000",
+   "code": "8301300000",
+   "updated": "2026-12-18T10:57:17+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "long-handled spoon",
