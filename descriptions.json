@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 705,
- "updated": "2026-12-18T12:12:17+00:00",
+ "revision": 706,
+ "updated": "2026-12-18T12:19:23+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -9359,6 +9359,14 @@
    "source": "kozos",
    "updated": "2026-12-17T01:29:44+00:00",
    "by": "laszlone.sebok"
+  },
+  {
+   "en": "mahjong for board game",
+   "hu": "mahjong készlet",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-18T12:19:23+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "mail sack",
@@ -19660,6 +19668,13 @@
    "source": "8505119099",
    "code": "8505119099",
    "updated": "2026-12-18T09:03:55+00:00",
+   "by": "mariann.gyori"
+  },
+  {
+   "en": "mahjong for board game",
+   "source": "9504908000",
+   "code": "9504908000",
+   "updated": "2026-12-18T12:19:23+00:00",
    "by": "mariann.gyori"
   },
   {
