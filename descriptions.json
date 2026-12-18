@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 697,
- "updated": "2026-12-18T11:47:11+00:00",
+ "revision": 698,
+ "updated": "2026-12-18T11:47:59+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -16092,6 +16092,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "underwater camera",
+   "hu": "halradar",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-18T11:47:59+00:00",
+   "by": "mariann.gyori"
+  },
+  {
    "en": "underwear",
    "hu": "Melltartó és Alsónemű Szett",
    "status": "approved",
@@ -20380,6 +20388,13 @@
    "source": "9202908000",
    "code": "9202908000",
    "updated": "2026-12-17T11:48:51+00:00",
+   "by": "mariann.gyori"
+  },
+  {
+   "en": "underwater camera",
+   "source": "8525890000",
+   "code": "8525890000",
+   "updated": "2026-12-18T11:47:59+00:00",
    "by": "mariann.gyori"
   },
   {
