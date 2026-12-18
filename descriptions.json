@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 688,
- "updated": "2026-12-18T11:23:35+00:00",
+ "revision": 689,
+ "updated": "2026-12-18T11:24:21+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -5993,6 +5993,14 @@
    "hu": "irattartó",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "file set",
+   "hu": "reszelőkészlet",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-18T11:24:21+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "fill light",
@@ -19083,6 +19091,13 @@
    "source": "9031802000",
    "code": "9031802000",
    "updated": "2026-12-17T10:17:01+00:00",
+   "by": "mariann.gyori"
+  },
+  {
+   "en": "file set",
+   "source": "8203100000",
+   "code": "8203100000",
+   "updated": "2026-12-18T11:24:21+00:00",
    "by": "mariann.gyori"
   },
   {
