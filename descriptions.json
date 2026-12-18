@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 643,
- "updated": "2026-12-18T08:53:41+00:00",
+ "revision": 644,
+ "updated": "2026-12-18T08:54:44+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -2612,6 +2612,14 @@
    "source": "kozos",
    "updated": "2026-10-20T06:08:07+00:00",
    "by": "erika.csikos"
+  },
+  {
+   "en": "charcoal pen",
+   "hu": "rajzszén",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-18T08:54:44+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "charger",
@@ -18255,6 +18263,13 @@
    "source": "3924100090",
    "code": "7013289000",
    "updated": "2026-12-17T09:32:37+00:00",
+   "by": "mariann.gyori"
+  },
+  {
+   "en": "charcoal pen",
+   "source": "9609901000",
+   "code": "9609901000",
+   "updated": "2026-12-18T08:54:44+00:00",
    "by": "mariann.gyori"
   },
   {
