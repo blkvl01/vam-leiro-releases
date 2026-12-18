@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 739,
- "updated": "2026-12-18T13:31:26+00:00",
+ "revision": 740,
+ "updated": "2026-12-18T13:32:29+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -8915,6 +8915,14 @@
    "hu": "térdelőpárna",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "knife and fork",
+   "hu": "Kés és villa",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-18T13:32:29+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "knife cover",
@@ -19960,6 +19968,13 @@
    "source": "6211339000",
    "code": "6211339000",
    "updated": "2026-12-18T10:56:47+00:00",
+   "by": "mariann.gyori"
+  },
+  {
+   "en": "knife and fork",
+   "source": "8215209000",
+   "code": "8215209000",
+   "updated": "2026-12-18T13:32:29+00:00",
    "by": "mariann.gyori"
   },
   {
