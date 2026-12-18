@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 667,
- "updated": "2026-12-18T10:20:18+00:00",
+ "revision": 668,
+ "updated": "2026-12-18T10:48:35+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -2900,6 +2900,14 @@
    "source": "ellenorzes",
    "updated": "2026-10-15T08:07:22+00:00",
    "by": "Szótárellenőrzés 2026-10-15"
+  },
+  {
+   "en": "cleaning wipes",
+   "hu": "Tisztítókendő",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-18T10:48:35+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "cleansing powder puff",
@@ -18462,6 +18470,13 @@
    "code": "3402509000",
    "updated": "2026-12-17T01:21:20+00:00",
    "by": "laszlone.sebok"
+  },
+  {
+   "en": "cleaning wipes",
+   "source": "3401190000",
+   "code": "3401190000",
+   "updated": "2026-12-18T10:48:35+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "clock",
