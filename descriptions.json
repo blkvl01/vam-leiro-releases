@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 750,
- "updated": "2026-12-18T14:02:33+00:00",
+ "revision": 751,
+ "updated": "2026-12-18T14:08:48+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -6517,6 +6517,14 @@
    "hu": "zseblámpa",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "flintstone",
+   "hu": "tűzgyújtó",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-18T14:08:48+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "flip flops",
@@ -19754,6 +19762,20 @@
    "source": "7019900085",
    "code": "7019900085",
    "updated": "2026-12-18T11:28:07+00:00",
+   "by": "mariann.gyori"
+  },
+  {
+   "en": "flintstone",
+   "source": "3606901000",
+   "code": "3606909000",
+   "updated": "2026-12-18T14:08:48+00:00",
+   "by": "mariann.gyori"
+  },
+  {
+   "en": "flintstone",
+   "source": "3606909000",
+   "code": "3606909000",
+   "updated": "2026-12-18T14:08:48+00:00",
    "by": "mariann.gyori"
   },
   {
