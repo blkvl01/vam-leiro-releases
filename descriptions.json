@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 741,
- "updated": "2026-12-18T13:33:14+00:00",
+ "revision": 742,
+ "updated": "2026-12-18T13:33:44+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -12613,6 +12613,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "racket",
+   "hu": "Teniszütő",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-18T13:33:44+00:00",
+   "by": "mariann.gyori"
+  },
+  {
    "en": "radiation survey meter",
    "hu": "sugárzási mérőműszer",
    "status": "approved",
@@ -20487,6 +20495,13 @@
    "source": "3926909790",
    "code": "3926909790",
    "updated": "2026-12-18T11:45:51+00:00",
+   "by": "mariann.gyori"
+  },
+  {
+   "en": "racket",
+   "source": "9506510000",
+   "code": "9506510000",
+   "updated": "2026-12-18T13:33:44+00:00",
    "by": "mariann.gyori"
   },
   {
