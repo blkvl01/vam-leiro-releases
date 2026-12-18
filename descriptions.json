@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 687,
- "updated": "2026-12-18T11:22:58+00:00",
+ "revision": 688,
+ "updated": "2026-12-18T11:23:35+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -4198,6 +4198,14 @@
    "status": "approved",
    "source": "tanulas-2026-10-14",
    "note": "„fogászati pohár”"
+  },
+  {
+   "en": "dental floss",
+   "hu": "Fogselyem",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-18T11:23:35+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "dentures for orthodontics",
@@ -18823,6 +18831,13 @@
    "source": "9606100000",
    "code": "9606100000",
    "updated": "2026-12-17T09:06:03+00:00",
+   "by": "mariann.gyori"
+  },
+  {
+   "en": "dental floss",
+   "source": "3306200000",
+   "code": "3306200000",
+   "updated": "2026-12-18T11:23:35+00:00",
    "by": "mariann.gyori"
   },
   {
