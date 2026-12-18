@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 698,
- "updated": "2026-12-18T11:47:59+00:00",
+ "revision": 699,
+ "updated": "2026-12-18T11:48:52+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -16313,6 +16313,14 @@
    "by": "csilla.szabo"
   },
   {
+   "en": "walkie talkie",
+   "hu": "Walkie Talkie adóvevő",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-18T11:48:52+00:00",
+   "by": "mariann.gyori"
+  },
+  {
    "en": "walking cane",
    "hu": "Összecsukható járóbot",
    "status": "approved",
@@ -20409,6 +20417,13 @@
    "source": "8414108990",
    "code": "8414108990",
    "updated": "2026-12-17T11:49:23+00:00",
+   "by": "mariann.gyori"
+  },
+  {
+   "en": "walkie talkie",
+   "source": "8517620000",
+   "code": "8517620000",
+   "updated": "2026-12-18T11:48:52+00:00",
    "by": "mariann.gyori"
   },
   {
