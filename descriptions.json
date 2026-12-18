@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 649,
- "updated": "2026-12-18T08:59:17+00:00",
+ "revision": 650,
+ "updated": "2026-12-18T09:00:14+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -6263,6 +6263,14 @@
    "source": "ellenorzes",
    "updated": "2026-10-14T12:57:25+00:00",
    "by": "Szótárellenőrzés 2026-10-14"
+  },
+  {
+   "en": "floten",
+   "hu": "furulya",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-18T09:00:14+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "flour sifter",
@@ -18689,6 +18697,13 @@
    "code": "3006500000",
    "updated": "2026-12-17T07:41:45+00:00",
    "by": "laszlone.sebok"
+  },
+  {
+   "en": "floten",
+   "source": "9205909000",
+   "code": "9205909000",
+   "updated": "2026-12-18T09:00:14+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "flushing device",
