@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 706,
- "updated": "2026-12-18T12:19:23+00:00",
+ "revision": 707,
+ "updated": "2026-12-18T12:19:53+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -14778,6 +14778,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "suit",
+   "hu": "blézer",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-18T12:19:53+00:00",
+   "by": "mariann.gyori"
+  },
+  {
    "en": "suit set",
    "hu": "öltöny",
    "status": "approved",
@@ -20243,6 +20251,13 @@
    "code": "4202121900",
    "updated": "2026-12-17T07:55:11+00:00",
    "by": "laszlone.sebok"
+  },
+  {
+   "en": "suit",
+   "source": "6204339000",
+   "code": "6204339000",
+   "updated": "2026-12-18T12:19:53+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "sunglasses",
