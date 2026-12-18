@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 680,
- "updated": "2026-12-18T10:59:40+00:00",
+ "revision": 681,
+ "updated": "2026-12-18T11:00:30+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -13988,6 +13988,14 @@
    "by": "vivien.haraszti"
   },
   {
+   "en": "soldering iron",
+   "hu": "forrasztópáka",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-18T11:00:30+00:00",
+   "by": "mariann.gyori"
+  },
+  {
    "en": "solid yoga brick",
    "hu": "jógatégla",
    "status": "approved",
@@ -19873,6 +19881,13 @@
    "source": "9401800000",
    "code": "9401800000",
    "updated": "2026-12-17T11:44:32+00:00",
+   "by": "mariann.gyori"
+  },
+  {
+   "en": "soldering iron",
+   "source": "8515110000",
+   "code": "8515110000",
+   "updated": "2026-12-18T11:00:30+00:00",
    "by": "mariann.gyori"
   },
   {
