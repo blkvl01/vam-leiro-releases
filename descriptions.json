@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 718,
- "updated": "2026-12-18T12:55:54+00:00",
+ "revision": 719,
+ "updated": "2026-12-18T12:56:20+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -13540,6 +13540,14 @@
    "by": "krisztina.dallos"
   },
   {
+   "en": "shaving cream",
+   "hu": "borotválkozó készítmények",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-18T12:56:20+00:00",
+   "by": "mariann.gyori"
+  },
+  {
    "en": "shawl",
    "hu": "vállkendő",
    "status": "approved",
@@ -20269,6 +20277,13 @@
    "code": "3304990000",
    "updated": "2026-12-16T11:58:12+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "shaving cream",
+   "source": "3307900000",
+   "code": "3307900000",
+   "updated": "2026-12-18T12:56:20+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "shell opener",
