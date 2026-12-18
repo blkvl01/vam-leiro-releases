@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 678,
- "updated": "2026-12-18T10:57:38+00:00",
+ "revision": 679,
+ "updated": "2026-12-18T10:58:35+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -13673,6 +13673,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "ski bag",
+   "hu": "Sícipő Táska",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-18T10:58:35+00:00",
+   "by": "mariann.gyori"
+  },
+  {
    "en": "ski equipment",
    "hu": "hófánk",
    "status": "approved",
@@ -19781,6 +19789,13 @@
    "code": "8518210000",
    "updated": "2026-12-16T11:44:20+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "ski bag",
+   "source": "4202929190",
+   "code": "4202929190",
+   "updated": "2026-12-18T10:58:35+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "ski equipment",
