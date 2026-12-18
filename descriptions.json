@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 664,
- "updated": "2026-12-18T10:15:12+00:00",
+ "revision": 665,
+ "updated": "2026-12-18T10:15:17+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -5003,6 +5003,14 @@
    "status": "approved",
    "source": "tanulas-2026-10-14",
    "note": "„infúziós szivattyú” – súlyos félrefordítás"
+  },
+  {
+   "en": "electric juicer",
+   "hu": "hordozható turmixgép",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-18T10:15:17+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "electric machine",
@@ -18655,6 +18663,13 @@
    "code": "8509800000",
    "updated": "2026-12-16T11:48:56+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "electric juicer",
+   "source": "8509400000",
+   "code": "8509400000",
+   "updated": "2026-12-18T10:15:17+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "electric machine",
