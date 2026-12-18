@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 759,
- "updated": "2026-12-18T14:16:25+00:00",
+ "revision": 760,
+ "updated": "2026-12-18T14:17:09+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -14761,6 +14761,14 @@
    "note": "„bélyeg” téves"
   },
   {
+   "en": "stamp pad",
+   "hu": "Lenyomat készítő",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-18T14:17:09+00:00",
+   "by": "mariann.gyori"
+  },
+  {
    "en": "stamping die",
    "hu": "bélyegző",
    "status": "approved",
@@ -20981,6 +20989,13 @@
    "source": "9029203150",
    "code": "9029203150",
    "updated": "2026-12-17T08:49:46+00:00",
+   "by": "mariann.gyori"
+  },
+  {
+   "en": "stamp pad",
+   "source": "4823908580",
+   "code": "4823908580",
+   "updated": "2026-12-18T14:17:09+00:00",
    "by": "mariann.gyori"
   },
   {
