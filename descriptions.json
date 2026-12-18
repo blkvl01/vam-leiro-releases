@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 721,
- "updated": "2026-12-18T12:58:10+00:00",
+ "revision": 722,
+ "updated": "2026-12-18T13:05:44+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -2062,6 +2062,14 @@
    "hu": "kameraállvány",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "cami dress",
+   "hu": "Erotikus női fehérnemű",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-18T13:05:44+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "campsite lights",
@@ -18885,6 +18893,13 @@
    "source": "8470100000",
    "code": "8470100000",
    "updated": "2026-12-17T09:25:03+00:00",
+   "by": "mariann.gyori"
+  },
+  {
+   "en": "cami dress",
+   "source": "6114300000",
+   "code": "6114300000",
+   "updated": "2026-12-18T13:05:44+00:00",
    "by": "mariann.gyori"
   },
   {
