@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 723,
- "updated": "2026-12-18T13:06:14+00:00",
+ "revision": 724,
+ "updated": "2026-12-18T13:12:38+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -4399,6 +4399,14 @@
    "status": "approved",
    "source": "tanulas-2026-10-14",
    "note": "„vacsoratál”"
+  },
+  {
+   "en": "diodes",
+   "hu": "Dióda",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-18T13:12:38+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "dip pen",
@@ -19182,6 +19190,13 @@
    "code": "3402509000",
    "updated": "2026-12-17T09:04:43+00:00",
    "by": "laszlone.sebok"
+  },
+  {
+   "en": "diodes",
+   "source": "8541410000",
+   "code": "8541410000",
+   "updated": "2026-12-18T13:12:38+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "diving goggles",
