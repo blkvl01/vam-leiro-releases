@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 702,
- "updated": "2026-12-18T11:59:48+00:00",
+ "revision": 703,
+ "updated": "2026-12-18T12:09:24+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -6509,6 +6509,14 @@
    "source": "kozos",
    "updated": "2026-10-15T12:04:50+00:00",
    "by": "adrienn.ellenbacher"
+  },
+  {
+   "en": "folding knife",
+   "hu": "összecsukható kés",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-18T12:09:24+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "folding stool",
@@ -19259,6 +19267,13 @@
    "code": "9603909100",
    "updated": "2026-12-17T11:05:34+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "folding knife",
+   "source": "8211930000",
+   "code": "8211930000",
+   "updated": "2026-12-18T12:09:24+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "foot cream",
