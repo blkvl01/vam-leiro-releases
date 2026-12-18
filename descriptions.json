@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 669,
- "updated": "2026-12-18T10:48:47+00:00",
+ "revision": 670,
+ "updated": "2026-12-18T10:49:54+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -440,6 +440,14 @@
    "hu": "aromadiffúzor",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "around the spool",
+   "hu": "Kézi tekercselő a fonalhoz",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-18T10:49:54+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "artificial flowers",
@@ -18239,6 +18247,13 @@
    "source": "3820000090",
    "code": "3820000090",
    "updated": "2026-12-18T10:48:47+00:00",
+   "by": "mariann.gyori"
+  },
+  {
+   "en": "around the spool",
+   "source": "3926909790",
+   "code": "3926909790",
+   "updated": "2026-12-18T10:49:54+00:00",
    "by": "mariann.gyori"
   },
   {
