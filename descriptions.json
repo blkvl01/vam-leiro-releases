@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 714,
- "updated": "2026-12-18T12:51:47+00:00",
+ "revision": 715,
+ "updated": "2026-12-18T12:53:23+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -9215,6 +9215,14 @@
    "source": "kozos",
    "updated": "2026-12-17T07:47:26+00:00",
    "by": "laszlone.sebok"
+  },
+  {
+   "en": "liquid hand soap",
+   "hu": "kézmosó",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-18T12:53:23+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "lithium storage battery",
@@ -19733,6 +19741,13 @@
    "code": "3304990000",
    "updated": "2026-12-17T07:47:26+00:00",
    "by": "laszlone.sebok"
+  },
+  {
+   "en": "liquid hand soap",
+   "source": "3401300000",
+   "code": "3401300000",
+   "updated": "2026-12-18T12:53:23+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "lock cylinder",
