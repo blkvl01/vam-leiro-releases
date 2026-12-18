@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 641,
- "updated": "2026-12-18T08:51:37+00:00",
+ "revision": 642,
+ "updated": "2026-12-18T08:52:21+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -1357,6 +1357,14 @@
    "source": "kozos",
    "updated": "2026-10-16T06:33:45+00:00",
    "by": "lili.lorge"
+  },
+  {
+   "en": "bicycle seat",
+   "hu": "kerékpár nyereg",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-18T08:52:21+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "bicycle spoke",
@@ -18093,6 +18101,13 @@
    "code": "8512100000",
    "updated": "2026-12-16T11:47:16+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "bicycle seat",
+   "source": "8714950000",
+   "code": "8714950000",
+   "updated": "2026-12-18T08:52:21+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "blade",
