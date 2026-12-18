@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 637,
- "updated": "2026-12-18T08:41:56+00:00",
+ "revision": 638,
+ "updated": "2026-12-18T08:48:24+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -4923,6 +4923,14 @@
    "status": "approved",
    "source": "tanulas-2026-10-14",
    "note": "„infúziós szivattyú” – súlyos félrefordítás"
+  },
+  {
+   "en": "electric machine",
+   "hu": "Karbonkefe",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-18T08:48:24+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "electric massager",
@@ -18369,6 +18377,20 @@
    "code": "8509800000",
    "updated": "2026-12-16T11:48:56+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "electric machine",
+   "source": "8501101090",
+   "code": "8545200000",
+   "updated": "2026-12-18T08:48:24+00:00",
+   "by": "mariann.gyori"
+  },
+  {
+   "en": "electric machine",
+   "source": "8501310099",
+   "code": "8545200000",
+   "updated": "2026-12-18T08:48:24+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "electric screwdriver",
