@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 665,
- "updated": "2026-12-18T10:15:17+00:00",
+ "revision": 666,
+ "updated": "2026-12-18T10:19:06+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -14954,6 +14954,14 @@
    "by": "brigitta.talamaszl"
   },
   {
+   "en": "teeth aligner",
+   "hu": "Alkalmi foghéjak",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-18T10:19:06+00:00",
+   "by": "mariann.gyori"
+  },
+  {
    "en": "teeth whitening strips",
    "hu": "Fogfehérítő",
    "status": "approved",
@@ -19769,6 +19777,13 @@
    "code": "6912002910",
    "updated": "2026-12-17T20:08:50+00:00",
    "by": "laszlone.sebok"
+  },
+  {
+   "en": "teeth aligner",
+   "source": "9021109000",
+   "code": "9505900000",
+   "updated": "2026-12-18T10:19:06+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "teeth whitening strips",
