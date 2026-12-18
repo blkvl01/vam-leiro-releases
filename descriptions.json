@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 666,
- "updated": "2026-12-18T10:19:06+00:00",
+ "revision": 667,
+ "updated": "2026-12-18T10:20:18+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -15384,6 +15384,14 @@
    "by": "laszlone.sebok"
   },
   {
+   "en": "tooth wax",
+   "hu": "Fogpaszta",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-18T10:20:18+00:00",
+   "by": "mariann.gyori"
+  },
+  {
    "en": "toothbrush",
    "hu": "fogkefe",
    "status": "approved",
@@ -19861,6 +19869,13 @@
    "code": "3306100000",
    "updated": "2026-12-17T07:57:16+00:00",
    "by": "laszlone.sebok"
+  },
+  {
+   "en": "tooth wax",
+   "source": "3407000000",
+   "code": "3407000000",
+   "updated": "2026-12-18T10:20:18+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "toothpaste",
