@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 650,
- "updated": "2026-12-18T09:00:14+00:00",
+ "revision": 651,
+ "updated": "2026-12-18T09:01:13+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -7667,6 +7667,14 @@
    "source": "ellenorzes",
    "updated": "2026-10-14T12:57:25+00:00",
    "by": "Szótárellenőrzés 2026-10-14"
+  },
+  {
+   "en": "heat gun",
+   "hu": "Hőlégfúvó",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-18T09:01:13+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "heat insulation board",
@@ -18872,6 +18880,13 @@
    "code": "9603293000",
    "updated": "2026-12-17T11:06:40+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "heat gun",
+   "source": "8419899800",
+   "code": "8419899800",
+   "updated": "2026-12-18T09:01:13+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "highlighting powder",
