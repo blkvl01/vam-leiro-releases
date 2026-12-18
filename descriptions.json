@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 655,
- "updated": "2026-12-18T09:28:23+00:00",
+ "revision": 656,
+ "updated": "2026-12-18T09:28:55+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -10668,6 +10668,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "paint roller",
+   "hu": "festőhenger",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-18T09:28:55+00:00",
+   "by": "mariann.gyori"
+  },
+  {
    "en": "paint stirrer",
    "hu": "Többfunkciós Festékkeverő Eszköz",
    "status": "approved",
@@ -19255,6 +19263,13 @@
    "code": "9102120000",
    "updated": "2026-12-17T07:50:39+00:00",
    "by": "laszlone.sebok"
+  },
+  {
+   "en": "paint roller",
+   "source": "9603409000",
+   "code": "9603409000",
+   "updated": "2026-12-18T09:28:55+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "painting pigment",
