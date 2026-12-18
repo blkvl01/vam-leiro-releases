@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 674,
- "updated": "2026-12-18T10:53:03+00:00",
+ "revision": 675,
+ "updated": "2026-12-18T10:54:12+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -6209,6 +6209,14 @@
    "status": "approved",
    "source": "tanulas-2026-10-14",
    "note": "„horgászhajó” – súlyos félrefordítás"
+  },
+  {
+   "en": "fishnet stockings",
+   "hu": "hálós harisnya",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-18T10:54:12+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "fishpond oxygenator",
@@ -18952,6 +18960,13 @@
    "code": "3006500000",
    "updated": "2026-12-17T07:41:45+00:00",
    "by": "laszlone.sebok"
+  },
+  {
+   "en": "fishnet stockings",
+   "source": "6115210000",
+   "code": "6115210000",
+   "updated": "2026-12-18T10:54:12+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "floten",
