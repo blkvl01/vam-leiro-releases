@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 758,
- "updated": "2026-12-18T14:15:46+00:00",
+ "revision": 759,
+ "updated": "2026-12-18T14:16:25+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -13220,6 +13220,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "safety helmets",
+   "hu": "védősisak",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-18T14:16:25+00:00",
+   "by": "mariann.gyori"
+  },
+  {
    "en": "safety lock",
    "hu": "gyerekzár",
    "status": "approved",
@@ -20777,6 +20785,13 @@
    "source": "9004109100",
    "code": "9004109100",
    "updated": "2026-12-17T08:46:19+00:00",
+   "by": "mariann.gyori"
+  },
+  {
+   "en": "safety helmets",
+   "source": "6506910000",
+   "code": "6506910000",
+   "updated": "2026-12-18T14:16:25+00:00",
    "by": "mariann.gyori"
   },
   {
