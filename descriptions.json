@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 642,
- "updated": "2026-12-18T08:52:21+00:00",
+ "revision": 643,
+ "updated": "2026-12-18T08:53:41+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -1796,6 +1796,14 @@
    "hu": "bross",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "brush",
+   "hu": "autó szellőzőkefe és részletkefe",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-18T08:53:41+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "bubble maker",
@@ -18164,6 +18172,13 @@
    "code": "3926909790",
    "updated": "2026-12-17T09:02:52+00:00",
    "by": "laszlone.sebok"
+  },
+  {
+   "en": "brush",
+   "source": "9603909900",
+   "code": "9603909900",
+   "updated": "2026-12-18T08:53:41+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "cake mould",
