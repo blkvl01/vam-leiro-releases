@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 673,
- "updated": "2026-12-18T10:52:31+00:00",
+ "revision": 674,
+ "updated": "2026-12-18T10:53:03+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -5710,6 +5710,14 @@
    "source": "kozos",
    "updated": "2026-12-17T07:41:06+00:00",
    "by": "laszlone.sebok"
+  },
+  {
+   "en": "facial cleansing brush",
+   "hu": "arctisztítókefe",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-18T10:53:03+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "facial cleansing tool",
@@ -18888,6 +18896,13 @@
    "code": "3304990000",
    "updated": "2026-12-17T07:41:06+00:00",
    "by": "laszlone.sebok"
+  },
+  {
+   "en": "facial cleansing brush",
+   "source": "9603298000",
+   "code": "9603298000",
+   "updated": "2026-12-18T10:53:03+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "facial cream",
