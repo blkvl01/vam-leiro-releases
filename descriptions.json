@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 755,
- "updated": "2026-12-18T14:12:23+00:00",
+ "revision": 756,
+ "updated": "2026-12-18T14:13:07+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -8197,6 +8197,14 @@
    "source": "ellenorzes",
    "updated": "2026-10-14T12:57:25+00:00",
    "by": "Szótárellenőrzés 2026-10-14"
+  },
+  {
+   "en": "honeycomb paper",
+   "hu": "méhsejt díszek",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-18T14:13:07+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "hoodie",
@@ -20040,6 +20048,13 @@
    "code": "3304990000",
    "updated": "2026-12-17T07:46:57+00:00",
    "by": "laszlone.sebok"
+  },
+  {
+   "en": "honeycomb paper",
+   "source": "4823908580",
+   "code": "4823908580",
+   "updated": "2026-12-18T14:13:07+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "hot melt adhesive stick",
