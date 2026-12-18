@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 733,
- "updated": "2026-12-18T13:26:33+00:00",
+ "revision": 734,
+ "updated": "2026-12-18T13:27:10+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -2769,6 +2769,14 @@
    "hu": "zseníliafonal",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "cheongsam",
+   "hu": "Blúz",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-18T13:27:10+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "chess game",
@@ -19072,6 +19080,13 @@
    "source": "9506999000",
    "code": "9506999000",
    "updated": "2026-12-18T13:26:33+00:00",
+   "by": "mariann.gyori"
+  },
+  {
+   "en": "cheongsam",
+   "source": "6206400000",
+   "code": "6206400000",
+   "updated": "2026-12-18T13:27:10+00:00",
    "by": "mariann.gyori"
   },
   {
