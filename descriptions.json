@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 639,
- "updated": "2026-12-18T08:50:15+00:00",
+ "revision": 640,
+ "updated": "2026-12-18T08:50:50+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -821,6 +821,14 @@
    "source": "ellenorzes",
    "updated": "2026-10-14T12:57:25+00:00",
    "by": "Szótárellenőrzés 2026-10-14"
+  },
+  {
+   "en": "ball valve",
+   "hu": "Golyószivattyú",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-18T08:50:49+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "balloon",
@@ -18020,6 +18028,13 @@
    "source": "9506999000",
    "code": "9506999000",
    "updated": "2026-12-17T11:33:25+00:00",
+   "by": "mariann.gyori"
+  },
+  {
+   "en": "ball valve",
+   "source": "8481808190",
+   "code": "8481808190",
+   "updated": "2026-12-18T08:50:49+00:00",
    "by": "mariann.gyori"
   },
   {
