@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 761,
- "updated": "2026-12-18T14:19:42+00:00",
+ "revision": 762,
+ "updated": "2026-12-18T14:21:05+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -17562,6 +17562,14 @@
    "by": "krisztina.dallos"
   },
   {
+   "en": "yoga rope",
+   "hu": "jógakötél",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-18T14:21:05+00:00",
+   "by": "mariann.gyori"
+  },
+  {
    "en": "yoyo ball",
    "hu": "jojó",
    "status": "approved",
@@ -21452,6 +21460,13 @@
    "source": "9609909000",
    "code": "9609909000",
    "updated": "2026-12-18T08:50:15+00:00",
+   "by": "mariann.gyori"
+  },
+  {
+   "en": "yoga rope",
+   "source": "9506919000",
+   "code": "9506919000",
+   "updated": "2026-12-18T14:21:05+00:00",
    "by": "mariann.gyori"
   },
   {
