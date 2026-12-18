@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 661,
- "updated": "2026-12-18T09:43:19+00:00",
+ "revision": 662,
+ "updated": "2026-12-18T09:43:57+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -14789,6 +14789,14 @@
    "by": "mariann.gyori"
   },
   {
+   "en": "table tennis racket set",
+   "hu": "Asztalitenisz-felszerelés",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-18T09:43:57+00:00",
+   "by": "mariann.gyori"
+  },
+  {
    "en": "tablecloth",
    "hu": "terítő",
    "status": "approved",
@@ -19680,6 +19688,13 @@
    "source": "9506400000",
    "code": "9506400000",
    "updated": "2026-12-17T11:47:32+00:00",
+   "by": "mariann.gyori"
+  },
+  {
+   "en": "table tennis racket set",
+   "source": "9506400000",
+   "code": "9506400000",
+   "updated": "2026-12-18T09:43:57+00:00",
    "by": "mariann.gyori"
   },
   {
