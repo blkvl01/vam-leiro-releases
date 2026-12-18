@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 692,
- "updated": "2026-12-18T11:42:25+00:00",
+ "revision": 693,
+ "updated": "2026-12-18T11:43:36+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -10436,6 +10436,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "nameplate",
+   "hu": "névtábla",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-18T11:43:36+00:00",
+   "by": "mariann.gyori"
+  },
+  {
    "en": "napkin for home use",
    "hu": "szalvéta",
    "status": "approved",
@@ -19661,6 +19669,13 @@
    "source": "3212900000",
    "code": "3212900000",
    "updated": "2026-12-17T10:29:40+00:00",
+   "by": "mariann.gyori"
+  },
+  {
+   "en": "nameplate",
+   "source": "8310000000",
+   "code": "8310000000",
+   "updated": "2026-12-18T11:43:36+00:00",
    "by": "mariann.gyori"
   },
   {
