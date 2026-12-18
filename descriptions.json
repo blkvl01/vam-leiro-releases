@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 704,
- "updated": "2026-12-18T12:10:36+00:00",
+ "revision": 705,
+ "updated": "2026-12-18T12:12:17+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -8506,6 +8506,14 @@
    "hu": "IC-teszter",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "intelligent mobile phone",
+   "hu": "Okostelefon",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-18T12:12:17+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "interdental brush",
@@ -19526,6 +19534,13 @@
    "source": "6203228000",
    "code": "6203228000",
    "updated": "2026-12-18T11:30:35+00:00",
+   "by": "mariann.gyori"
+  },
+  {
+   "en": "intelligent mobile phone",
+   "source": "8517130000",
+   "code": "8517130000",
+   "updated": "2026-12-18T12:12:17+00:00",
    "by": "mariann.gyori"
   },
   {
