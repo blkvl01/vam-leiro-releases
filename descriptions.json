@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 746,
- "updated": "2026-12-18T13:58:07+00:00",
+ "revision": 747,
+ "updated": "2026-12-18T13:58:46+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -8777,6 +8777,14 @@
    "source": "kozos",
    "updated": "2026-12-17T09:09:24+00:00",
    "by": "laszlone.sebok"
+  },
+  {
+   "en": "jump type electronic stopwatch",
+   "hu": "időregisztráló",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-18T13:58:45+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "jumpsuit",
@@ -20010,6 +20018,13 @@
    "code": "8507600090",
    "updated": "2026-12-17T09:09:24+00:00",
    "by": "laszlone.sebok"
+  },
+  {
+   "en": "jump type electronic stopwatch",
+   "source": "9106100000",
+   "code": "9106100000",
+   "updated": "2026-12-18T13:58:45+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "jumpsuit set",
