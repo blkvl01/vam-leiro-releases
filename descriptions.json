@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 724,
- "updated": "2026-12-18T13:12:38+00:00",
+ "revision": 725,
+ "updated": "2026-12-18T13:13:30+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -5095,6 +5095,14 @@
    "hu": "elektromos hajsütővas",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "electric dental cleaner",
+   "hu": "Multifunkcionális fogtisztító",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-18T13:13:30+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "electric doorbell",
@@ -19260,6 +19268,13 @@
    "code": "6301100000",
    "updated": "2026-12-17T01:26:58+00:00",
    "by": "laszlone.sebok"
+  },
+  {
+   "en": "electric dental cleaner",
+   "source": "8509800000",
+   "code": "8509800000",
+   "updated": "2026-12-18T13:13:30+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "electric doorbell",
