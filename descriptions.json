@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 696,
- "updated": "2026-12-18T11:46:38+00:00",
+ "revision": 697,
+ "updated": "2026-12-18T11:47:11+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -15186,6 +15186,14 @@
    "by": "mariann.gyori"
   },
   {
+   "en": "teeth whitening pen",
+   "hu": "Fogtisztító toll",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-18T11:47:11+00:00",
+   "by": "mariann.gyori"
+  },
+  {
    "en": "teeth whitening strips",
    "hu": "Fogfehérítő",
    "status": "approved",
@@ -20211,6 +20219,13 @@
    "source": "9021109000",
    "code": "9505900000",
    "updated": "2026-12-18T10:19:06+00:00",
+   "by": "mariann.gyori"
+  },
+  {
+   "en": "teeth whitening pen",
+   "source": "3306100000",
+   "code": "3306100000",
+   "updated": "2026-12-18T11:47:11+00:00",
    "by": "mariann.gyori"
   },
   {
