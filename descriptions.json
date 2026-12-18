@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 657,
- "updated": "2026-12-18T09:31:11+00:00",
+ "revision": 658,
+ "updated": "2026-12-18T09:31:57+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -12239,6 +12239,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "reamer for material processing",
+   "hu": "Szerszámkészlet",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-18T09:31:57+00:00",
+   "by": "mariann.gyori"
+  },
+  {
    "en": "receiver",
    "hu": "Digitális-Analóg Átalakító",
    "status": "approved",
@@ -19425,6 +19433,13 @@
    "code": "9015100000",
    "updated": "2026-12-16T11:57:40+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "reamer for material processing",
+   "source": "8205598000",
+   "code": "8205598000",
+   "updated": "2026-12-18T09:31:57+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "rinsing sink",
