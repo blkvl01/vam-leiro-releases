@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 719,
- "updated": "2026-12-18T12:56:20+00:00",
+ "revision": 720,
+ "updated": "2026-12-18T12:57:36+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -14527,6 +14527,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "staples for non-industrial use",
+   "hu": "Fűzőkapocs",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-18T12:57:36+00:00",
+   "by": "mariann.gyori"
+  },
+  {
    "en": "static electricity sticker",
    "hu": "tapadó ablakmatrica",
    "status": "approved",
@@ -20423,6 +20431,13 @@
    "source": "9029203150",
    "code": "9029203150",
    "updated": "2026-12-17T08:49:46+00:00",
+   "by": "mariann.gyori"
+  },
+  {
+   "en": "staples for non-industrial use",
+   "source": "8305200000",
+   "code": "8305200000",
+   "updated": "2026-12-18T12:57:36+00:00",
    "by": "mariann.gyori"
   },
   {
