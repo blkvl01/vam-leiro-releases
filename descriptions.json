@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 662,
- "updated": "2026-12-18T09:43:57+00:00",
+ "revision": 663,
+ "updated": "2026-12-18T09:44:37+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -16385,6 +16385,14 @@
    "by": "mariann.gyori"
   },
   {
+   "en": "wet wipes",
+   "hu": "nedves törlőkendő csomag",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-18T09:44:37+00:00",
+   "by": "mariann.gyori"
+  },
+  {
    "en": "wheel block",
    "hu": "kerékék",
    "status": "approved",
@@ -19947,6 +19955,13 @@
    "source": "8515110000",
    "code": "8515110000",
    "updated": "2026-12-17T10:39:54+00:00",
+   "by": "mariann.gyori"
+  },
+  {
+   "en": "wet wipes",
+   "source": "3307900000",
+   "code": "3307900000",
+   "updated": "2026-12-18T09:44:37+00:00",
    "by": "mariann.gyori"
   },
   {
