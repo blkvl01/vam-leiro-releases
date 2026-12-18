@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 735,
- "updated": "2026-12-18T13:28:06+00:00",
+ "revision": 736,
+ "updated": "2026-12-18T13:28:49+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -3659,6 +3659,14 @@
    "source": "kozos",
    "updated": "2026-12-17T19:51:02+00:00",
    "by": "laszlone.sebok"
+  },
+  {
+   "en": "crank arm",
+   "hu": "hajtókar",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-18T13:28:49+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "crash pad",
@@ -19243,6 +19251,13 @@
    "code": "3213100000",
    "updated": "2026-12-17T19:51:02+00:00",
    "by": "laszlone.sebok"
+  },
+  {
+   "en": "crank arm",
+   "source": "8714999089",
+   "code": "8714999089",
+   "updated": "2026-12-18T13:28:49+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "crop top set",
