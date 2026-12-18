@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 671,
- "updated": "2026-12-18T10:50:42+00:00",
+ "revision": 672,
+ "updated": "2026-12-18T10:51:56+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -2821,6 +2821,14 @@
    "source": "kozos",
    "updated": "2026-12-15T09:47:15+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "clay strips",
+   "hu": "Mintázópaszta",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-18T10:51:56+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "cleaning agents",
@@ -18507,6 +18515,13 @@
    "source": "9609901000",
    "code": "9609901000",
    "updated": "2026-12-18T08:54:44+00:00",
+   "by": "mariann.gyori"
+  },
+  {
+   "en": "clay strips",
+   "source": "3407000000",
+   "code": "3407000000",
+   "updated": "2026-12-18T10:51:56+00:00",
    "by": "mariann.gyori"
   },
   {
