@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 765,
- "updated": "2026-12-21T08:23:10+00:00",
+ "revision": 766,
+ "updated": "2026-12-21T08:24:47+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -2126,6 +2126,14 @@
    "hu": "gyertyakanóc",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "candy bar",
+   "hu": "nyalóka pálcikák",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-21T08:24:47+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "cap band",
@@ -19260,6 +19268,13 @@
    "code": "6114300000",
    "updated": "2026-12-18T13:05:44+00:00",
    "by": "mariann.gyori"
+  },
+  {
+   "en": "candy bar",
+   "source": "3926909790",
+   "code": "3926909790",
+   "updated": "2026-12-21T08:24:47+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "car diagnostic scanner",
