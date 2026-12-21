@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 764,
- "updated": "2026-12-21T08:22:41+00:00",
+ "revision": 765,
+ "updated": "2026-12-21T08:23:10+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -911,6 +911,14 @@
    "hu": "léggömbtartó pálca",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "ballpoint pen refill",
+   "hu": "Golyóstollbetét",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-21T08:23:10+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "ballpoint pen set",
@@ -19070,6 +19078,13 @@
    "code": "8481808190",
    "updated": "2026-12-18T08:50:49+00:00",
    "by": "mariann.gyori"
+  },
+  {
+   "en": "ballpoint pen refill",
+   "source": "9608600000",
+   "code": "9608600000",
+   "updated": "2026-12-21T08:23:10+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "bangs stickers",
