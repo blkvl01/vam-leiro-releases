@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 768,
- "updated": "2026-12-21T08:28:08+00:00",
+ "revision": 769,
+ "updated": "2026-12-21T08:37:54+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -2434,6 +2434,14 @@
    "source": "kozos",
    "updated": "2026-12-18T14:11:58+00:00",
    "by": "mariann.gyori"
+  },
+  {
+   "en": "carburetor repair kit",
+   "hu": "javítókészlet",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-21T08:37:54+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "card",
@@ -19325,6 +19333,13 @@
    "source": "8545200000",
    "code": "8545200000",
    "updated": "2026-12-17T07:36:55+00:00",
+   "by": "laszlone.sebok"
+  },
+  {
+   "en": "carburetor repair kit",
+   "source": "8409910090",
+   "code": "8409910090",
+   "updated": "2026-12-21T08:37:54+00:00",
    "by": "laszlone.sebok"
   },
   {
