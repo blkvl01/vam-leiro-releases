@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 774,
- "updated": "2026-12-22T09:51:56+00:00",
+ "revision": 775,
+ "updated": "2026-12-22T09:52:41+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -4923,6 +4923,14 @@
    "source": "kozos",
    "updated": "2026-12-18T13:29:25+00:00",
    "by": "mariann.gyori"
+  },
+  {
+   "en": "drive away spray",
+   "hu": "Kisállat helyhez szoktató spray",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-22T09:52:41+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "en": "drone",
@@ -19758,6 +19766,13 @@
    "code": "3926909790",
    "updated": "2026-12-18T13:29:25+00:00",
    "by": "mariann.gyori"
+  },
+  {
+   "en": "drive away spray",
+   "source": "3307900000",
+   "code": "3307900000",
+   "updated": "2026-12-22T09:52:41+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "en": "drone",
