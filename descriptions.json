@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 770,
- "updated": "2026-12-21T08:39:11+00:00",
+ "revision": 771,
+ "updated": "2026-12-22T09:02:51+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -17966,6 +17966,11 @@
    "by": "vivien.haraszti"
   },
   {
+   "code": "6104520000",
+   "updated": "2026-12-22T09:02:50+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
    "code": "6104530000",
    "updated": "2026-12-14T15:38:34+00:00",
    "by": "vilmos.bilek"
@@ -18196,6 +18201,11 @@
    "by": "vilmos.bilek"
   },
   {
+   "code": "6202200019",
+   "updated": "2026-12-22T09:02:50+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
    "code": "6202401019",
    "updated": "2026-12-14T15:38:34+00:00",
    "by": "vilmos.bilek"
@@ -18279,6 +18289,11 @@
    "code": "6204238000",
    "updated": "2026-12-14T00:00:00+00:00",
    "by": "Kezdő lista"
+  },
+  {
+   "code": "6204329090",
+   "updated": "2026-12-22T09:02:50+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "code": "6204339000",
@@ -18631,8 +18646,18 @@
    "by": "vilmos.bilek"
   },
   {
+   "code": "7116201100",
+   "updated": "2026-12-22T09:02:50+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
    "code": "7116208000",
    "updated": "2026-12-17T07:51:18+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "code": "7321190000",
+   "updated": "2026-12-22T09:02:50+00:00",
    "by": "vivien.haraszti"
   },
   {
@@ -18643,6 +18668,11 @@
   {
    "code": "8212101000",
    "updated": "2026-12-16T11:14:10+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "code": "8212109000",
+   "updated": "2026-12-22T09:02:50+00:00",
    "by": "vivien.haraszti"
   },
   {
@@ -18676,6 +18706,11 @@
    "by": "vivien.haraszti"
   },
   {
+   "code": "8467211000",
+   "updated": "2026-12-22T09:02:50+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
    "code": "8467292000",
    "updated": "2026-12-17T13:42:42+00:00",
    "by": "Nikoletta.sebok"
@@ -18691,6 +18726,11 @@
    "by": "vivien.haraszti"
   },
   {
+   "code": "8471606000",
+   "updated": "2026-12-22T09:02:50+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
    "code": "8471607000",
    "updated": "2026-12-17T07:51:18+00:00",
    "by": "vivien.haraszti"
@@ -18703,6 +18743,11 @@
   {
    "code": "8471800000",
    "updated": "2026-12-18T08:16:07+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "code": "8501310099",
+   "updated": "2026-12-22T09:02:50+00:00",
    "by": "vivien.haraszti"
   },
   {
@@ -18838,6 +18883,11 @@
   {
    "code": "9005100000",
    "updated": "2026-12-17T07:51:18+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "code": "9016001000",
+   "updated": "2026-12-22T09:02:50+00:00",
    "by": "vivien.haraszti"
   },
   {
