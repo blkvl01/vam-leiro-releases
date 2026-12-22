@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 773,
- "updated": "2026-12-22T09:51:34+00:00",
+ "revision": 774,
+ "updated": "2026-12-22T09:51:56+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -3961,6 +3961,14 @@
    "hu": "vágókorong",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "cycling shoes",
+   "hu": "kerákpár cipő",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-22T09:51:56+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "en": "cycling trousers",
@@ -19645,6 +19653,13 @@
    "code": "7117110000",
    "updated": "2026-12-18T08:55:51+00:00",
    "by": "mariann.gyori"
+  },
+  {
+   "en": "cycling shoes",
+   "source": "6402190000",
+   "code": "6402190000",
+   "updated": "2026-12-22T09:51:56+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "en": "cycling trousers",
