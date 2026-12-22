@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 781,
- "updated": "2026-12-22T09:57:00+00:00",
+ "revision": 782,
+ "updated": "2026-12-22T09:57:22+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -16972,6 +16972,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "warm air blower",
+   "hu": "Digitális kézmelegítő",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-22T09:57:22+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
    "en": "warning light",
    "hu": "figyelmeztető lámpa",
    "status": "approved",
@@ -21634,6 +21642,13 @@
    "code": "9021101000",
    "updated": "2026-12-18T14:02:33+00:00",
    "by": "mariann.gyori"
+  },
+  {
+   "en": "warm air blower",
+   "source": "8516299900",
+   "code": "8516299900",
+   "updated": "2026-12-22T09:57:22+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "en": "washing machine accessories",
