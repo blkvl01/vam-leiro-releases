@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 778,
- "updated": "2026-12-22T09:55:27+00:00",
+ "revision": 779,
+ "updated": "2026-12-22T09:55:39+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -11231,6 +11231,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "oscilloscope",
+   "hu": "Digitális oszcilloszkóp",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-22T09:55:39+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
    "en": "over-the-ankle sandals",
    "hu": "boka fölé érő szandál",
    "status": "approved",
@@ -20812,6 +20820,13 @@
    "code": "9102120000",
    "updated": "2026-12-17T07:50:39+00:00",
    "by": "laszlone.sebok"
+  },
+  {
+   "en": "oscilloscope",
+   "source": "9030200000",
+   "code": "9030200000",
+   "updated": "2026-12-22T09:55:39+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "en": "paint roller",
