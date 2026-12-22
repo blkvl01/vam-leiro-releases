@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 782,
- "updated": "2026-12-22T09:57:22+00:00",
+ "revision": 783,
+ "updated": "2026-12-22T14:31:42+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -21345,8 +21345,8 @@
   {
    "en": "sunglasses",
    "source": "9004109100",
-   "code": "9004109100",
-   "updated": "2026-12-22T09:50:54+00:00",
+   "code": "9004901000",
+   "updated": "2026-12-22T14:31:42+00:00",
    "by": "vivien.haraszti"
   },
   {
