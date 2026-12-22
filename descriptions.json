@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 786,
- "updated": "2026-12-22T16:10:22+00:00",
+ "revision": 787,
+ "updated": "2026-12-22T16:49:05+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -18104,6 +18104,11 @@
    "by": "vilmos.bilek"
   },
   {
+   "code": "6104130000",
+   "updated": "2026-12-22T16:49:05+00:00",
+   "by": "adrienn.ellenbacher"
+  },
+  {
    "code": "6104230000",
    "updated": "2026-12-14T15:38:34+00:00",
    "by": "vilmos.bilek"
@@ -18219,6 +18224,11 @@
    "by": "vilmos.bilek"
   },
   {
+   "code": "6108310000",
+   "updated": "2026-12-22T16:49:05+00:00",
+   "by": "adrienn.ellenbacher"
+  },
+  {
    "code": "6108320000",
    "updated": "2026-12-14T15:38:34+00:00",
    "by": "vilmos.bilek"
@@ -18322,6 +18332,11 @@
    "code": "6115950000",
    "updated": "2026-12-14T15:38:34+00:00",
    "by": "vilmos.bilek"
+  },
+  {
+   "code": "6115961000",
+   "updated": "2026-12-22T16:49:05+00:00",
+   "by": "adrienn.ellenbacher"
   },
   {
    "code": "6115969100",
