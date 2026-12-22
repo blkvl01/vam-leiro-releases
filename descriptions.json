@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 783,
- "updated": "2026-12-22T14:31:42+00:00",
+ "revision": 784,
+ "updated": "2026-12-22T15:23:50+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -8374,6 +8374,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "horticulture shed",
+   "hu": "üvegház huzat",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-22T15:23:50+00:00",
+   "by": "adrienn.ellenbacher"
+  },
+  {
    "en": "hose for liquid transport",
    "hu": "tömlő",
    "status": "approved",
@@ -10548,6 +10556,14 @@
    "by": "Szótárellenőrzés 2026-10-14"
   },
   {
+   "en": "motorcycle seat cushions",
+   "hu": "motor ülés prána",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-22T15:23:50+00:00",
+   "by": "adrienn.ellenbacher"
+  },
+  {
    "en": "motorcycle side plate",
    "hu": "motorkerékpár burkolat kiegészítő",
    "status": "approved",
@@ -11137,6 +11153,14 @@
    "source": "kozos",
    "updated": "2026-12-18T13:15:07+00:00",
    "by": "mariann.gyori"
+  },
+  {
+   "en": "oil pump",
+   "hu": "üzemanyag áttöltő pumpa",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-22T15:23:50+00:00",
+   "by": "adrienn.ellenbacher"
   },
   {
    "en": "oil-proof sticker",
@@ -12919,6 +12943,14 @@
    "by": "lili.lorge"
   },
   {
+   "en": "recipe",
+   "hu": "receptkönyv",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-22T15:23:50+00:00",
+   "by": "adrienn.ellenbacher"
+  },
+  {
    "en": "red envelope",
    "hu": "piros ajándékboríték",
    "status": "approved",
@@ -13467,6 +13499,14 @@
    "source": "kozos",
    "updated": "2026-12-18T11:46:38+00:00",
    "by": "mariann.gyori"
+  },
+  {
+   "en": "scissor pouch",
+   "hu": "olló tok",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-22T15:23:50+00:00",
+   "by": "adrienn.ellenbacher"
   },
   {
    "en": "scooter parts",
@@ -14321,6 +14361,14 @@
    "by": "mariann.gyori"
   },
   {
+   "en": "skirt",
+   "hu": "szoknya",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-22T15:23:50+00:00",
+   "by": "adrienn.ellenbacher"
+  },
+  {
    "en": "skirt pants",
    "hu": "nadrágszoknya",
    "status": "approved",
@@ -14943,6 +14991,14 @@
    "status": "approved",
    "source": "kozos",
    "updated": "2026-10-16T07:32:18+00:00",
+   "by": "adrienn.ellenbacher"
+  },
+  {
+   "en": "steamer liner",
+   "hu": "gőzölő kendő",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-22T15:23:50+00:00",
    "by": "adrienn.ellenbacher"
   },
   {
@@ -15790,6 +15846,14 @@
    "source": "kozos",
    "updated": "2026-10-28T16:39:02+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "tennis practice kit",
+   "hu": "tenisz edzőkészlet",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-22T15:23:50+00:00",
+   "by": "adrienn.ellenbacher"
   },
   {
    "en": "tennis racket bag",
@@ -17644,6 +17708,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "wrench set",
+   "hu": "csavarkulcs szett",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-22T15:23:50+00:00",
+   "by": "adrienn.ellenbacher"
+  },
+  {
    "en": "wrist braces",
    "hu": "csuklórögzítő",
    "status": "approved",
@@ -17859,6 +17931,7 @@
   "polystyrene": "hungarocel",
   "polyurethane coating materials": "műbőr",
   "polyvinyl chloride": "műanyag",
+  "polyvinyl chloride pvc": "pvc",
   "porcelain": "porcelán",
   "pp (polypropylene)": "műanyag",
   "ps (polystyrene)": "műanyag",
