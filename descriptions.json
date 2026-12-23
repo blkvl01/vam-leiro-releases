@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 829,
- "updated": "2026-12-23T14:45:32+00:00",
+ "revision": 830,
+ "updated": "2026-12-23T14:45:42+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -13259,6 +13259,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "resistor",
+   "hu": "ellenállás",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-23T14:45:42+00:00",
+   "by": "adrienn.ellenbacher"
+  },
+  {
    "en": "retaining clamp",
    "hu": "rögzítőbilincs",
    "status": "approved",
@@ -21784,6 +21792,13 @@
    "code": "8205598000",
    "updated": "2026-12-18T09:31:57+00:00",
    "by": "mariann.gyori"
+  },
+  {
+   "en": "resistor",
+   "source": "8533409000",
+   "code": "8533409000",
+   "updated": "2026-12-23T14:45:42+00:00",
+   "by": "adrienn.ellenbacher"
   },
   {
    "en": "rinsing sink",
