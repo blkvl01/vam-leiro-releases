@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 790,
- "updated": "2026-12-23T11:16:05+00:00",
+ "revision": 791,
+ "updated": "2026-12-23T11:16:29+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -15589,6 +15589,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "swivel chairs with height adjustment",
+   "hu": "Szék",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-23T11:16:28+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
    "en": "sword toys",
    "hu": "játékkard",
    "status": "approved",
@@ -21639,6 +21647,13 @@
    "source": "9404909000",
    "code": "9404909000",
    "updated": "2026-12-17T11:17:04+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
+   "en": "swivel chairs with height adjustment",
+   "source": "9401390000",
+   "code": "9401390000",
+   "updated": "2026-12-23T11:16:28+00:00",
    "by": "vivien.haraszti"
   },
   {
