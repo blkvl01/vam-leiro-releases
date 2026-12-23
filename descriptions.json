@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 827,
- "updated": "2026-12-23T14:42:37+00:00",
+ "revision": 828,
+ "updated": "2026-12-23T14:43:00+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -2182,6 +2182,14 @@
    "source": "kozos",
    "updated": "2026-10-23T15:05:35+00:00",
    "by": "csilla.szabo"
+  },
+  {
+   "en": "capacitor",
+   "hu": "kondenzátor",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-23T14:43:00+00:00",
+   "by": "adrienn.ellenbacher"
   },
   {
    "en": "capo",
@@ -19983,6 +19991,13 @@
    "code": "3926909790",
    "updated": "2026-12-21T08:24:47+00:00",
    "by": "laszlone.sebok"
+  },
+  {
+   "en": "capacitor",
+   "source": "8532300000",
+   "code": "8532300000",
+   "updated": "2026-12-23T14:43:00+00:00",
+   "by": "adrienn.ellenbacher"
   },
   {
    "en": "car diagnostic scanner",
