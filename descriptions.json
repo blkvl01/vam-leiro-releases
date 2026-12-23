@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 821,
- "updated": "2026-12-23T13:21:29+00:00",
+ "revision": 822,
+ "updated": "2026-12-23T13:22:16+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -14884,6 +14884,14 @@
    "by": "mariann.gyori"
   },
   {
+   "en": "solenoid valve",
+   "hu": "ermoelektromos szelepmozgató",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-23T13:22:16+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
    "en": "solid yoga brick",
    "hu": "jógatégla",
    "status": "approved",
@@ -21937,6 +21945,13 @@
    "code": "8515110000",
    "updated": "2026-12-18T11:00:30+00:00",
    "by": "mariann.gyori"
+  },
+  {
+   "en": "solenoid valve",
+   "source": "8481809990",
+   "code": "8481809990",
+   "updated": "2026-12-23T13:22:16+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "en": "speedometer",
