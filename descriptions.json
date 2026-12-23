@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 815,
- "updated": "2026-12-23T12:30:42+00:00",
+ "revision": 816,
+ "updated": "2026-12-23T12:50:46+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -2424,6 +2424,14 @@
    "status": "approved",
    "source": "tanulas-2026-10-14",
    "note": "ékezet nélküli forrás"
+  },
+  {
+   "en": "car tail lamp shade",
+   "hu": "autó lámpa",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-23T12:50:45+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "en": "car trunk mat",
@@ -19901,6 +19909,13 @@
    "code": "8518210000",
    "updated": "2026-12-17T10:04:16+00:00",
    "by": "mariann.gyori"
+  },
+  {
+   "en": "car tail lamp shade",
+   "source": "8708299099",
+   "code": "8708299099",
+   "updated": "2026-12-23T12:50:45+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "en": "carbon brush",
