@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 803,
- "updated": "2026-12-23T12:26:11+00:00",
+ "revision": 804,
+ "updated": "2026-12-23T12:26:24+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -10836,6 +10836,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "musical instrument parts",
+   "hu": "gitár kiegészítő készlet",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-23T12:26:24+00:00",
+   "by": "adrienn.ellenbacher"
+  },
+  {
    "en": "musical toys",
    "hu": "zenélő játék",
    "status": "approved",
@@ -21163,6 +21171,13 @@
    "code": "9030320000",
    "updated": "2026-12-21T08:28:08+00:00",
    "by": "laszlone.sebok"
+  },
+  {
+   "en": "musical instrument parts",
+   "source": "9209920000",
+   "code": "9209920000",
+   "updated": "2026-12-23T12:26:24+00:00",
+   "by": "adrienn.ellenbacher"
   },
   {
    "en": "musik-synthesizer",
