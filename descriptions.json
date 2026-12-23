@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 808,
- "updated": "2026-12-23T12:28:01+00:00",
+ "revision": 809,
+ "updated": "2026-12-23T12:28:16+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -15105,6 +15105,14 @@
    "by": "Szótárellenőrzés 2026-10-14"
   },
   {
+   "en": "stamping foils",
+   "hu": "arany fólia",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-23T12:28:16+00:00",
+   "by": "adrienn.ellenbacher"
+  },
+  {
    "en": "stand base",
    "hu": "Vezetéknélküli töltőállvány",
    "status": "approved",
@@ -21805,6 +21813,13 @@
    "code": "4823908580",
    "updated": "2026-12-18T14:17:09+00:00",
    "by": "mariann.gyori"
+  },
+  {
+   "en": "stamping foils",
+   "source": "3212100000",
+   "code": "3212100000",
+   "updated": "2026-12-23T12:28:16+00:00",
+   "by": "adrienn.ellenbacher"
   },
   {
    "en": "staples for non-industrial use",
