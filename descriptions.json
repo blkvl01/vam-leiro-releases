@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 830,
- "updated": "2026-12-23T14:45:42+00:00",
+ "revision": 831,
+ "updated": "2026-12-23T14:45:56+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -13267,6 +13267,14 @@
    "by": "adrienn.ellenbacher"
   },
   {
+   "en": "resistor kit",
+   "hu": "ellenállás szett",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-23T14:45:56+00:00",
+   "by": "adrienn.ellenbacher"
+  },
+  {
    "en": "retaining clamp",
    "hu": "rögzítőbilincs",
    "status": "approved",
@@ -21792,6 +21800,13 @@
    "code": "8205598000",
    "updated": "2026-12-18T09:31:57+00:00",
    "by": "mariann.gyori"
+  },
+  {
+   "en": "resistor kit",
+   "source": "8533310000",
+   "code": "8533310000",
+   "updated": "2026-12-23T14:45:56+00:00",
+   "by": "adrienn.ellenbacher"
   },
   {
    "en": "resistor",
