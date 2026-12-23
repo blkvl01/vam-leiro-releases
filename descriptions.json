@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 832,
- "updated": "2026-12-23T14:47:09+00:00",
+ "revision": 833,
+ "updated": "2026-12-23T14:47:29+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -17747,6 +17747,14 @@
    "by": "mariann.gyori"
   },
   {
+   "en": "welding wire",
+   "hu": "Forrasztóhuzal",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-23T14:47:29+00:00",
+   "by": "adrienn.ellenbacher"
+  },
+  {
    "en": "wet wipes",
    "hu": "nedves törlőkendő csomag",
    "status": "approved",
@@ -22634,6 +22642,13 @@
    "code": "8515110000",
    "updated": "2026-12-17T10:39:54+00:00",
    "by": "mariann.gyori"
+  },
+  {
+   "en": "welding wire",
+   "source": "8311300000",
+   "code": "8311300000",
+   "updated": "2026-12-23T14:47:29+00:00",
+   "by": "adrienn.ellenbacher"
   },
   {
    "en": "wet wipes",
