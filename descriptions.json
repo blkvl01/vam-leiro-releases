@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 823,
- "updated": "2026-12-23T13:39:55+00:00",
+ "revision": 824,
+ "updated": "2026-12-23T13:39:59+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -9569,6 +9569,14 @@
    "source": "kozos",
    "updated": "2026-10-25T14:24:53+00:00",
    "by": "lili.lorge"
+  },
+  {
+   "en": "lip gloss",
+   "hu": "Szájfény",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-23T13:39:59+00:00",
+   "by": "adrienn.ellenbacher"
   },
   {
    "en": "lip liner",
@@ -21113,6 +21121,13 @@
    "code": "3926909790",
    "updated": "2026-12-18T14:14:07+00:00",
    "by": "mariann.gyori"
+  },
+  {
+   "en": "lip gloss",
+   "source": "3304100000",
+   "code": "3304100000",
+   "updated": "2026-12-23T13:39:59+00:00",
+   "by": "adrienn.ellenbacher"
   },
   {
    "en": "lip liner",
