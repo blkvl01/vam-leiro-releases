@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 797,
- "updated": "2026-12-23T12:21:27+00:00",
+ "revision": 798,
+ "updated": "2026-12-23T12:22:30+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -2974,6 +2974,14 @@
    "hu": "cigarettapapír",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "circuit breaker",
+   "hu": "áramkör megszakító",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-23T12:22:30+00:00",
+   "by": "adrienn.ellenbacher"
   },
   {
    "en": "circular saw blade",
@@ -19834,6 +19842,13 @@
    "code": "6206400000",
    "updated": "2026-12-18T13:27:10+00:00",
    "by": "mariann.gyori"
+  },
+  {
+   "en": "circuit breaker",
+   "source": "8536508000",
+   "code": "8536508000",
+   "updated": "2026-12-23T12:22:30+00:00",
+   "by": "adrienn.ellenbacher"
   },
   {
    "en": "clay strips",
