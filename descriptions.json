@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 806,
- "updated": "2026-12-23T12:27:08+00:00",
+ "revision": 807,
+ "updated": "2026-12-23T12:27:34+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -13403,6 +13403,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "rub strips",
+   "hu": "köröm készítő szett",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-23T12:27:34+00:00",
+   "by": "adrienn.ellenbacher"
+  },
+  {
    "en": "rubber band",
    "hu": "befőttesgumi",
    "status": "approved",
@@ -21551,6 +21559,13 @@
    "code": "4420190000",
    "updated": "2026-12-17T07:54:04+00:00",
    "by": "laszlone.sebok"
+  },
+  {
+   "en": "rub strips",
+   "source": "6805300000",
+   "code": "6805300000",
+   "updated": "2026-12-23T12:27:34+00:00",
+   "by": "adrienn.ellenbacher"
   },
   {
    "en": "rubber tyre for bicycle",
