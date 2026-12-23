@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 807,
- "updated": "2026-12-23T12:27:34+00:00",
+ "revision": 808,
+ "updated": "2026-12-23T12:28:01+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -14581,6 +14581,14 @@
    "note": "a felhasználó promptja szerint: „bebújós blúz”"
   },
   {
+   "en": "sleeve blouse without opening in the neckline set",
+   "hu": "pizsama",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-23T12:28:01+00:00",
+   "by": "adrienn.ellenbacher"
+  },
+  {
    "en": "sleeveless blouse with opening in the neckline",
    "hu": "ujjatlan felső",
    "status": "approved",
@@ -21720,6 +21728,13 @@
    "code": "8543709099",
    "updated": "2026-12-17T01:34:10+00:00",
    "by": "laszlone.sebok"
+  },
+  {
+   "en": "sleeve blouse without opening in the neckline set",
+   "source": "6107210000",
+   "code": "6107210000",
+   "updated": "2026-12-23T12:28:01+00:00",
+   "by": "adrienn.ellenbacher"
   },
   {
    "en": "sleeveless pullover",
