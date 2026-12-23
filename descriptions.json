@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 825,
- "updated": "2026-12-23T13:41:21+00:00",
+ "revision": 826,
+ "updated": "2026-12-23T14:42:15+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -14015,6 +14015,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "sensor module",
+   "hu": "Időjárásmérő",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-23T14:42:15+00:00",
+   "by": "adrienn.ellenbacher"
+  },
+  {
    "en": "separator plate",
    "hu": "elválasztólap",
    "status": "approved",
@@ -21822,6 +21830,20 @@
    "code": "8422300000",
    "updated": "2026-12-16T11:40:42+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "sensor module",
+   "source": "8543709099",
+   "code": "9031900000",
+   "updated": "2026-12-23T14:42:15+00:00",
+   "by": "adrienn.ellenbacher"
+  },
+  {
+   "en": "sensor module",
+   "source": "9031900000",
+   "code": "9031900000",
+   "updated": "2026-12-23T14:42:15+00:00",
+   "by": "adrienn.ellenbacher"
   },
   {
    "en": "sensor",
