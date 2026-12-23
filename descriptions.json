@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 792,
- "updated": "2026-12-23T11:17:36+00:00",
+ "revision": 793,
+ "updated": "2026-12-23T11:17:45+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -16875,6 +16875,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "utility blades",
+   "hu": "Kés Penge",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-23T11:17:45+00:00",
+   "by": "vivien.haraszti"
+  },
+  {
    "en": "utility knife",
    "hu": "sniccer",
    "status": "approved",
@@ -21922,6 +21930,13 @@
    "code": "6108210000",
    "updated": "2026-12-17T08:51:22+00:00",
    "by": "mariann.gyori"
+  },
+  {
+   "en": "utility blades",
+   "source": "8211940000",
+   "code": "8211940000",
+   "updated": "2026-12-23T11:17:45+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "en": "vacuum pump",
