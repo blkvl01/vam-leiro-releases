@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 794,
- "updated": "2026-12-23T11:17:52+00:00",
+ "revision": 795,
+ "updated": "2026-12-23T12:18:52+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -552,6 +552,14 @@
    "source": "ellenorzes",
    "updated": "2026-10-15T08:07:22+00:00",
    "by": "Szótárellenőrzés 2026-10-15"
+  },
+  {
+   "en": "audio tuner",
+   "hu": "gitár kiegészítő készlet",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-23T12:18:52+00:00",
+   "by": "adrienn.ellenbacher"
   },
   {
    "en": "auto body parts",
@@ -19460,6 +19468,13 @@
    "code": "9005800000",
    "updated": "2026-12-17T09:02:01+00:00",
    "by": "laszlone.sebok"
+  },
+  {
+   "en": "audio tuner",
+   "source": "8543709099",
+   "code": "8543709099",
+   "updated": "2026-12-23T12:18:52+00:00",
+   "by": "adrienn.ellenbacher"
   },
   {
    "en": "automobile exhaust pipe",
