@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 820,
- "updated": "2026-12-23T13:21:16+00:00",
+ "revision": 821,
+ "updated": "2026-12-23T13:21:29+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -10579,6 +10579,14 @@
    "source": "ellenorzes",
    "updated": "2026-10-14T12:57:25+00:00",
    "by": "Szótárellenőrzés 2026-10-14"
+  },
+  {
+   "en": "motorcycle gloves",
+   "hu": "motoros kormánykesztyű",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-23T13:21:28+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "en": "motorcycle handguard",
@@ -21285,6 +21293,13 @@
    "code": "8501310099",
    "updated": "2026-12-17T09:11:04+00:00",
    "by": "laszlone.sebok"
+  },
+  {
+   "en": "motorcycle gloves",
+   "source": "6216000000",
+   "code": "6216000000",
+   "updated": "2026-12-23T13:21:28+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "en": "motorcycle side plate",
