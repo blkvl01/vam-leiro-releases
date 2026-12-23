@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 796,
- "updated": "2026-12-23T12:20:14+00:00",
+ "revision": 797,
+ "updated": "2026-12-23T12:21:27+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -1853,6 +1853,14 @@
    "hu": "melltartó-hosszabbító",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "brace trouser",
+   "hu": "Nadrágtartó",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-23T12:21:26+00:00",
+   "by": "adrienn.ellenbacher"
   },
   {
    "en": "bracket",
@@ -19658,6 +19666,13 @@
    "code": "3919908099",
    "updated": "2026-12-18T14:11:32+00:00",
    "by": "mariann.gyori"
+  },
+  {
+   "en": "brace trouser",
+   "source": "6104630000",
+   "code": "6104630000",
+   "updated": "2026-12-23T12:21:26+00:00",
+   "by": "adrienn.ellenbacher"
   },
   {
    "en": "braiding machine",
