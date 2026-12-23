@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 817,
- "updated": "2026-12-23T12:50:49+00:00",
+ "revision": 818,
+ "updated": "2026-12-23T13:20:26+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -138,6 +138,14 @@
    "source": "kozos",
    "updated": "2026-12-17T11:30:23+00:00",
    "by": "mariann.gyori"
+  },
+  {
+   "en": "adhesive remover",
+   "hu": "Matrica eltávolító eszköz",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-23T13:20:26+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "en": "adhesive strip",
@@ -19546,6 +19554,13 @@
    "code": "3919108090",
    "updated": "2026-12-17T11:30:23+00:00",
    "by": "mariann.gyori"
+  },
+  {
+   "en": "adhesive remover",
+   "source": "3402509000",
+   "code": "3402509000",
+   "updated": "2026-12-23T13:20:26+00:00",
+   "by": "vivien.haraszti"
   },
   {
    "en": "adhesive",
