@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 805,
- "updated": "2026-12-23T12:26:54+00:00",
+ "revision": 806,
+ "updated": "2026-12-23T12:27:08+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -10948,6 +10948,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "nail plate",
+   "hu": "köröm készítő szett",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-23T12:27:08+00:00",
+   "by": "adrienn.ellenbacher"
+  },
+  {
    "en": "nail polish",
    "hu": "Körömlakk",
    "status": "approved",
@@ -21214,6 +21222,13 @@
    "code": "3304300000",
    "updated": "2026-12-16T11:55:13+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "nail plate",
+   "source": "3926400000",
+   "code": "3926400000",
+   "updated": "2026-12-23T12:27:08+00:00",
+   "by": "adrienn.ellenbacher"
   },
   {
    "en": "nail polish remover",
