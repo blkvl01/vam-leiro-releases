@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 839,
- "updated": "2026-12-28T05:39:06+00:00",
+ "revision": 840,
+ "updated": "2026-12-28T05:40:15+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -6100,6 +6100,14 @@
    "hu": "függő textildísz",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "fabric softener",
+   "hu": "ruháápoló spray",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-28T05:40:15+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "fabric water repellent agent",
@@ -20935,6 +20943,13 @@
    "source": "3304200000",
    "code": "3304200000",
    "updated": "2026-12-17T01:17:28+00:00",
+   "by": "laszlone.sebok"
+  },
+  {
+   "en": "fabric softener",
+   "source": "3809910090",
+   "code": "3809910090",
+   "updated": "2026-12-28T05:40:15+00:00",
    "by": "laszlone.sebok"
   },
   {
