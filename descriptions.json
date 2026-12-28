@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 856,
- "updated": "2026-12-28T06:04:54+00:00",
+ "revision": 857,
+ "updated": "2026-12-28T06:05:08+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -7369,6 +7369,14 @@
    "hu": "ablaklehúzó",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "glasses accessories",
+   "hu": "ajándékdoboz készlet",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-28T06:05:08+00:00",
+   "by": "csilla.szabo"
   },
   {
    "en": "glasses case",
@@ -21281,6 +21289,13 @@
    "code": "3005903100",
    "updated": "2026-12-17T10:18:12+00:00",
    "by": "mariann.gyori"
+  },
+  {
+   "en": "glasses accessories",
+   "source": "9505900000",
+   "code": "9505900000",
+   "updated": "2026-12-28T06:05:08+00:00",
+   "by": "csilla.szabo"
   },
   {
    "en": "glitter for decoration",
