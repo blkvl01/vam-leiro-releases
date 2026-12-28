@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 849,
- "updated": "2026-12-28T06:00:46+00:00",
+ "revision": 850,
+ "updated": "2026-12-28T06:03:05+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -6789,6 +6789,14 @@
    "hu": "zseblámpa",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "flat knit yarn",
+   "hu": "horgolófonal",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-28T06:03:05+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "flintstone",
@@ -21135,6 +21143,13 @@
    "code": "7019900085",
    "updated": "2026-12-18T11:28:07+00:00",
    "by": "mariann.gyori"
+  },
+  {
+   "en": "flat knit yarn",
+   "source": "5511100000",
+   "code": "5511100000",
+   "updated": "2026-12-28T06:03:05+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "flintstone",
