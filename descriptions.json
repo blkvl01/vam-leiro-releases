@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 875,
- "updated": "2026-12-28T06:11:53+00:00",
+ "revision": 876,
+ "updated": "2026-12-28T06:12:33+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -13907,11 +13907,11 @@
   },
   {
    "en": "safety glasses",
-   "hu": "Túra szemüveg",
+   "hu": "szemüveg",
    "status": "approved",
    "source": "kozos",
-   "updated": "2026-12-28T06:05:50+00:00",
-   "by": "csilla.szabo"
+   "updated": "2026-12-28T06:12:32+00:00",
+   "by": "Nikoletta.sebok"
   },
   {
    "en": "safety hammer",
