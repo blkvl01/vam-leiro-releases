@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 868,
- "updated": "2026-12-28T06:10:04+00:00",
+ "revision": 869,
+ "updated": "2026-12-28T06:10:21+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -12867,6 +12867,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "pool cue",
+   "hu": "biliárd dákó",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-28T06:10:21+00:00",
+   "by": "Nikoletta.sebok"
+  },
+  {
    "en": "pop-up drain",
    "hu": "lefolyószelep",
    "status": "approved",
@@ -22365,6 +22373,13 @@
    "code": "6805300000",
    "updated": "2026-12-17T01:33:31+00:00",
    "by": "laszlone.sebok"
+  },
+  {
+   "en": "pool cue",
+   "source": "9504200000",
+   "code": "9504200000",
+   "updated": "2026-12-28T06:10:21+00:00",
+   "by": "Nikoletta.sebok"
   },
   {
    "en": "popular glasses",
