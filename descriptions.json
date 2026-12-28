@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 902,
- "updated": "2026-12-28T08:44:14+00:00",
+ "revision": 903,
+ "updated": "2026-12-28T10:22:16+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -20085,6 +20085,11 @@
    "by": "vivien.haraszti"
   },
   {
+   "code": "8516330000",
+   "updated": "2026-12-28T10:22:16+00:00",
+   "by": "Nikoletta.sebok"
+  },
+  {
    "code": "8516400000",
    "updated": "2026-12-23T15:07:09+00:00",
    "by": "laszlone.sebok"
@@ -20103,6 +20108,11 @@
    "code": "8517130000",
    "updated": "2026-12-23T15:08:10+00:00",
    "by": "laszlone.sebok"
+  },
+  {
+   "code": "8517691000",
+   "updated": "2026-12-28T10:22:16+00:00",
+   "by": "Nikoletta.sebok"
   },
   {
    "code": "8518210000",
