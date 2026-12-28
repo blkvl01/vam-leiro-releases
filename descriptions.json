@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 857,
- "updated": "2026-12-28T06:05:08+00:00",
+ "revision": 858,
+ "updated": "2026-12-28T06:05:18+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -11816,6 +11816,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "paper box",
+   "hu": "papír doboz",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-28T06:05:18+00:00",
+   "by": "csilla.szabo"
+  },
+  {
    "en": "paper card",
    "hu": "Nyomtatási Papír",
    "status": "approved",
@@ -22143,6 +22151,13 @@
    "code": "8205591000",
    "updated": "2026-12-17T07:50:56+00:00",
    "by": "laszlone.sebok"
+  },
+  {
+   "en": "paper box",
+   "source": "4819200000",
+   "code": "4819200000",
+   "updated": "2026-12-28T06:05:18+00:00",
+   "by": "csilla.szabo"
   },
   {
    "en": "paper card",
