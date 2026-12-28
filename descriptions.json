@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 854,
- "updated": "2026-12-28T06:04:20+00:00",
+ "revision": 855,
+ "updated": "2026-12-28T06:04:42+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -1723,6 +1723,14 @@
    "source": "kozos",
    "updated": "2026-12-17T11:33:58+00:00",
    "by": "mariann.gyori"
+  },
+  {
+   "en": "body shaping pad",
+   "hu": "szilikon csípőbetét",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-28T06:04:41+00:00",
+   "by": "csilla.szabo"
   },
   {
    "en": "body shaping patch",
@@ -20306,6 +20314,13 @@
    "code": "3304990000",
    "updated": "2026-12-17T11:33:58+00:00",
    "by": "mariann.gyori"
+  },
+  {
+   "en": "body shaping pad",
+   "source": "3926200000",
+   "code": "3926200000",
+   "updated": "2026-12-28T06:04:41+00:00",
+   "by": "csilla.szabo"
   },
   {
    "en": "body shaping patch",
