@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 836,
- "updated": "2026-12-28T05:27:10+00:00",
+ "revision": 837,
+ "updated": "2026-12-28T05:34:37+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -1652,6 +1652,14 @@
    "status": "approved",
    "source": "tanulas-2026-10-14",
    "note": "„blokkolás radír”"
+  },
+  {
+   "en": "blood oxygen saturation monitor",
+   "hu": "vér oxigéntelítettség mérő",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-28T05:34:37+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "blood pressure meter",
@@ -20121,6 +20129,20 @@
    "code": "6204130000",
    "updated": "2026-12-17T09:22:49+00:00",
    "by": "mariann.gyori"
+  },
+  {
+   "en": "blood oxygen saturation monitor",
+   "source": "9018191000",
+   "code": "9018191000",
+   "updated": "2026-12-28T05:34:37+00:00",
+   "by": "laszlone.sebok"
+  },
+  {
+   "en": "blood oxygen saturation monitor",
+   "source": "9018199000",
+   "code": "9018199000",
+   "updated": "2026-12-28T05:34:37+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "blood pressure meter",
