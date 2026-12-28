@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 898,
- "updated": "2026-12-28T06:20:59+00:00",
+ "revision": 899,
+ "updated": "2026-12-28T06:21:11+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -11818,6 +11818,14 @@
    "by": "laszlone.sebok"
   },
   {
+   "en": "oral cleanser",
+   "hu": "Háziállatok Szájápoló",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-28T06:21:10+00:00",
+   "by": "laszlone.sebok"
+  },
+  {
    "en": "oral cloth circle",
    "hu": "szalvétagyűrű",
    "status": "approved",
@@ -22569,6 +22577,13 @@
    "source": "9102120000",
    "code": "9102120000",
    "updated": "2026-12-17T07:50:39+00:00",
+   "by": "laszlone.sebok"
+  },
+  {
+   "en": "oral cleanser",
+   "source": "3307900000",
+   "code": "3307900000",
+   "updated": "2026-12-28T06:21:10+00:00",
    "by": "laszlone.sebok"
   },
   {
