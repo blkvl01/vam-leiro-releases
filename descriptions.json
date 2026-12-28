@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 881,
- "updated": "2026-12-28T06:15:48+00:00",
+ "revision": 882,
+ "updated": "2026-12-28T06:16:00+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -7588,6 +7588,14 @@
    "source": "ellenorzes",
    "updated": "2026-10-15T08:07:22+00:00",
    "by": "Szótárellenőrzés 2026-10-15"
+  },
+  {
+   "en": "golf clubs",
+   "hu": "Golflabda szedő",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-28T06:16:00+00:00",
+   "by": "csilla.szabo"
   },
   {
    "en": "golf hitting mat",
@@ -21587,6 +21595,13 @@
    "code": "3506100000",
    "updated": "2026-12-16T11:51:08+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "golf clubs",
+   "source": "9506310000",
+   "code": "9506310000",
+   "updated": "2026-12-28T06:16:00+00:00",
+   "by": "csilla.szabo"
   },
   {
    "en": "grease mouth",
