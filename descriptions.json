@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 892,
- "updated": "2026-12-28T06:18:54+00:00",
+ "revision": 893,
+ "updated": "2026-12-28T06:19:20+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -9738,6 +9738,14 @@
    "hu": "levélbontó kés",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "letter paper capsule",
+   "hu": "levélpapír kapszula",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-28T06:19:20+00:00",
+   "by": "adrienn.ellenbacher"
   },
   {
    "en": "level",
@@ -22032,6 +22040,13 @@
    "code": "3926909790",
    "updated": "2026-12-18T14:14:07+00:00",
    "by": "mariann.gyori"
+  },
+  {
+   "en": "letter paper capsule",
+   "source": "3923301080",
+   "code": "3923301080",
+   "updated": "2026-12-28T06:19:20+00:00",
+   "by": "adrienn.ellenbacher"
   },
   {
    "en": "light box",
