@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 853,
- "updated": "2026-12-28T06:04:16+00:00",
+ "revision": 854,
+ "updated": "2026-12-28T06:04:20+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -5536,6 +5536,14 @@
    "hu": "elektromos borotvafej",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "electric scissors",
+   "hu": "elektromos olló",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-28T06:04:20+00:00",
+   "by": "Nikoletta.sebok"
   },
   {
    "en": "electric scooter parts",
@@ -20928,6 +20936,13 @@
    "code": "8545200000",
    "updated": "2026-12-18T08:48:24+00:00",
    "by": "mariann.gyori"
+  },
+  {
+   "en": "electric scissors",
+   "source": "8467292000",
+   "code": "8467292000",
+   "updated": "2026-12-28T06:04:20+00:00",
+   "by": "Nikoletta.sebok"
   },
   {
    "en": "electric screwdriver",
