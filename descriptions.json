@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 851,
- "updated": "2026-12-28T06:03:29+00:00",
+ "revision": 852,
+ "updated": "2026-12-28T06:04:05+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -15825,11 +15825,11 @@
   },
   {
    "en": "sunglasses",
-   "hu": "napszemüveg Műanyag lencsével",
+   "hu": "napszemüveg színezett lencsével",
    "status": "approved",
    "source": "kozos",
-   "updated": "2026-12-21T08:22:41+00:00",
-   "by": "laszlone.sebok"
+   "updated": "2026-12-28T06:04:05+00:00",
+   "by": "csilla.szabo"
   },
   {
    "en": "sunshading board",
