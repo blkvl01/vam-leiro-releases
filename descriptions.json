@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 847,
- "updated": "2026-12-28T05:56:49+00:00",
+ "revision": 848,
+ "updated": "2026-12-28T05:57:31+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -7392,6 +7392,14 @@
    "source": "kozos",
    "updated": "2026-12-16T11:39:48+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "globe valve",
+   "hu": "szelep",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-28T05:57:31+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "gloves",
@@ -21203,6 +21211,13 @@
    "code": "3304990000",
    "updated": "2026-12-16T11:39:48+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "globe valve",
+   "source": "8481809990",
+   "code": "8481809990",
+   "updated": "2026-12-28T05:57:31+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "glue for adhesive",
