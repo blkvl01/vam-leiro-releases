@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 850,
- "updated": "2026-12-28T06:03:05+00:00",
+ "revision": 851,
+ "updated": "2026-12-28T06:03:29+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -648,6 +648,14 @@
    "hu": "ablaktörlő lapát",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "automotive headlight covers",
+   "hu": "fényszóróburkolat",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-28T06:03:29+00:00",
+   "by": "Nikoletta.sebok"
   },
   {
    "en": "automotive interior decorations",
@@ -20100,6 +20108,13 @@
    "code": "8708923500",
    "updated": "2026-12-17T09:04:57+00:00",
    "by": "mariann.gyori"
+  },
+  {
+   "en": "automotive headlight covers",
+   "source": "3926909790",
+   "code": "3926909790",
+   "updated": "2026-12-28T06:03:29+00:00",
+   "by": "Nikoletta.sebok"
   },
   {
    "en": "baby bottle",
