@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 871,
- "updated": "2026-12-28T06:10:46+00:00",
+ "revision": 872,
+ "updated": "2026-12-28T06:11:03+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -10657,6 +10657,14 @@
    "source": "kozos",
    "updated": "2026-12-15T09:47:15+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "mop bucket set",
+   "hu": "felmosóvödör készlet",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-28T06:11:03+00:00",
+   "by": "csilla.szabo"
   },
   {
    "en": "mop cloths",
@@ -22025,6 +22033,13 @@
    "code": "8528529900",
    "updated": "2026-12-17T10:27:54+00:00",
    "by": "mariann.gyori"
+  },
+  {
+   "en": "mop bucket set",
+   "source": "9603909900",
+   "code": "9603909900",
+   "updated": "2026-12-28T06:11:03+00:00",
+   "by": "csilla.szabo"
   },
   {
    "en": "motor brush",
