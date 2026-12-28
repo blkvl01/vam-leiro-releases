@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 893,
- "updated": "2026-12-28T06:19:20+00:00",
+ "revision": 894,
+ "updated": "2026-12-28T06:19:34+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -7367,6 +7367,14 @@
    "hu": "kerti vasvilla",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "garden hoe",
+   "hu": "kerti kapa",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-28T06:19:34+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "garden hose",
@@ -21627,6 +21635,13 @@
    "code": "8536303000",
    "updated": "2026-12-23T11:15:48+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "garden hoe",
+   "source": "8201300000",
+   "code": "8201300000",
+   "updated": "2026-12-28T06:19:34+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "gas detector",
