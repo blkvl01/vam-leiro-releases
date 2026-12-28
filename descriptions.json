@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 864,
- "updated": "2026-12-28T06:09:11+00:00",
+ "revision": 865,
+ "updated": "2026-12-28T06:09:28+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -1578,6 +1578,14 @@
    "source": "kozos",
    "updated": "2026-10-22T14:26:28+00:00",
    "by": "csilla.szabo"
+  },
+  {
+   "en": "billiards accessories",
+   "hu": "Biliárd kiegészítők",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-28T06:09:28+00:00",
+   "by": "Nikoletta.sebok"
   },
   {
    "en": "binders for office use",
@@ -20345,6 +20353,13 @@
    "code": "8714950000",
    "updated": "2026-12-18T08:52:21+00:00",
    "by": "mariann.gyori"
+  },
+  {
+   "en": "billiards accessories",
+   "source": "9504200000",
+   "code": "9504200000",
+   "updated": "2026-12-28T06:09:28+00:00",
+   "by": "Nikoletta.sebok"
   },
   {
    "en": "blade",
