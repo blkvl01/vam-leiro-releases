@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 837,
- "updated": "2026-12-28T05:34:37+00:00",
+ "revision": 838,
+ "updated": "2026-12-28T05:36:41+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -1997,6 +1997,14 @@
    "hu": "Buddha-szobor",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "buffing machine",
+   "hu": "polirozógép",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-28T05:36:41+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "bug zapper",
@@ -20213,6 +20221,13 @@
    "code": "9603909900",
    "updated": "2026-12-18T08:53:41+00:00",
    "by": "mariann.gyori"
+  },
+  {
+   "en": "buffing machine",
+   "source": "8543709099",
+   "code": "8543709099",
+   "updated": "2026-12-28T05:36:41+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "cake mould",
