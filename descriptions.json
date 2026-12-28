@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 855,
- "updated": "2026-12-28T06:04:42+00:00",
+ "revision": 856,
+ "updated": "2026-12-28T06:04:54+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -6389,6 +6389,14 @@
    "source": "kozos",
    "updated": "2026-10-26T13:12:41+00:00",
    "by": "mariann.gyori"
+  },
+  {
+   "en": "feather duster",
+   "hu": "portörlő kefe",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-28T06:04:54+00:00",
+   "by": "csilla.szabo"
   },
   {
    "en": "feeding bag",
@@ -21147,6 +21155,13 @@
    "code": "6704190000",
    "updated": "2026-12-17T09:34:42+00:00",
    "by": "mariann.gyori"
+  },
+  {
+   "en": "feather duster",
+   "source": "9603909900",
+   "code": "9603909900",
+   "updated": "2026-12-28T06:04:54+00:00",
+   "by": "csilla.szabo"
   },
   {
    "en": "feeler gauge",
