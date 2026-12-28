@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 879,
- "updated": "2026-12-28T06:14:24+00:00",
+ "revision": 880,
+ "updated": "2026-12-28T06:15:24+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -3074,6 +3074,14 @@
    "status": "approved",
    "source": "kozos",
    "updated": "2026-10-22T12:43:01+00:00",
+   "by": "csilla.szabo"
+  },
+  {
+   "en": "cigar box",
+   "hu": "Cigarattatartó doboz",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-28T06:15:24+00:00",
    "by": "csilla.szabo"
   },
   {
@@ -20738,6 +20746,13 @@
    "code": "6206400000",
    "updated": "2026-12-18T13:27:10+00:00",
    "by": "mariann.gyori"
+  },
+  {
+   "en": "cigar box",
+   "source": "4202321000",
+   "code": "4202321000",
+   "updated": "2026-12-28T06:15:24+00:00",
+   "by": "csilla.szabo"
   },
   {
    "en": "circuit breaker",
