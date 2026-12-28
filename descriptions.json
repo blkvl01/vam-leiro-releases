@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 873,
- "updated": "2026-12-28T06:11:14+00:00",
+ "revision": 874,
+ "updated": "2026-12-28T06:11:42+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -12758,6 +12758,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "play yards",
+   "hu": "baba karám",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-28T06:11:41+00:00",
+   "by": "csilla.szabo"
+  },
+  {
    "en": "playdough",
    "hu": "Körömdiszítő eszköz",
    "status": "approved",
@@ -22419,6 +22427,13 @@
    "code": "3212900000",
    "updated": "2026-12-16T11:43:20+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "play yards",
+   "source": "9503009990",
+   "code": "9503009990",
+   "updated": "2026-12-28T06:11:41+00:00",
+   "by": "csilla.szabo"
   },
   {
    "en": "pocket watch",
