@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 904,
- "updated": "2026-12-28T14:34:08+00:00",
+ "revision": 905,
+ "updated": "2026-12-28T15:13:57+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -19260,6 +19260,11 @@
    "by": "Kezdő lista"
   },
   {
+   "code": "6112319000",
+   "updated": "2026-12-28T15:13:57+00:00",
+   "by": "Nikoletta.sebok"
+  },
+  {
    "code": "6112419000",
    "updated": "2026-12-14T00:00:00+00:00",
    "by": "Kezdő lista"
@@ -19358,6 +19363,11 @@
    "code": "6202200019",
    "updated": "2026-12-22T09:02:50+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "code": "6202309099",
+   "updated": "2026-12-28T15:13:57+00:00",
+   "by": "Nikoletta.sebok"
   },
   {
    "code": "6202401019",
@@ -19650,6 +19660,11 @@
    "by": "laszlone.sebok"
   },
   {
+   "code": "6214900019",
+   "updated": "2026-12-28T15:13:57+00:00",
+   "by": "Nikoletta.sebok"
+  },
+  {
    "code": "6215200090",
    "updated": "2026-12-17T07:51:18+00:00",
    "by": "vivien.haraszti"
@@ -19708,6 +19723,11 @@
    "code": "6307909595",
    "updated": "2026-12-22T16:10:18+00:00",
    "by": "adrienn.ellenbacher"
+  },
+  {
+   "code": "6401921000",
+   "updated": "2026-12-28T15:13:57+00:00",
+   "by": "Nikoletta.sebok"
   },
   {
    "code": "6401929000",
@@ -20095,6 +20115,11 @@
    "by": "vivien.haraszti"
   },
   {
+   "code": "8516310000",
+   "updated": "2026-12-28T15:13:57+00:00",
+   "by": "Nikoletta.sebok"
+  },
+  {
    "code": "8516330000",
    "updated": "2026-12-28T10:22:16+00:00",
    "by": "Nikoletta.sebok"
@@ -20188,6 +20213,11 @@
    "code": "8531109590",
    "updated": "2026-12-17T07:51:18+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "code": "8539229090",
+   "updated": "2026-12-28T15:13:57+00:00",
+   "by": "Nikoletta.sebok"
   },
   {
    "code": "8539510000",
@@ -20285,6 +20315,11 @@
    "by": "vivien.haraszti"
   },
   {
+   "code": "9027109000",
+   "updated": "2026-12-28T15:13:57+00:00",
+   "by": "Nikoletta.sebok"
+  },
+  {
    "code": "9029203150",
    "updated": "2026-12-18T08:16:07+00:00",
    "by": "vivien.haraszti"
@@ -20327,6 +20362,16 @@
   {
    "code": "9105910000",
    "updated": "2026-12-17T14:40:39+00:00",
+   "by": "Nikoletta.sebok"
+  },
+  {
+   "code": "9106100000",
+   "updated": "2026-12-28T15:13:57+00:00",
+   "by": "Nikoletta.sebok"
+  },
+  {
+   "code": "9109100090",
+   "updated": "2026-12-28T15:13:57+00:00",
    "by": "Nikoletta.sebok"
   },
   {
@@ -20403,6 +20448,11 @@
    "code": "9608400000",
    "updated": "2026-12-14T15:38:34+00:00",
    "by": "vilmos.bilek"
+  },
+  {
+   "code": "9608600000",
+   "updated": "2026-12-28T15:13:57+00:00",
+   "by": "Nikoletta.sebok"
   }
  ],
  "customs_rates": {
