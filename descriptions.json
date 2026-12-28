@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 861,
- "updated": "2026-12-28T06:06:05+00:00",
+ "revision": 862,
+ "updated": "2026-12-28T06:08:43+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -488,6 +488,14 @@
    "source": "kozos",
    "updated": "2026-12-18T10:49:54+00:00",
    "by": "mariann.gyori"
+  },
+  {
+   "en": "art canvas",
+   "hu": "Művész Vászon",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-28T06:08:42+00:00",
+   "by": "csilla.szabo"
   },
   {
    "en": "artificial flowers",
@@ -20139,6 +20147,13 @@
    "code": "3926909790",
    "updated": "2026-12-18T10:49:54+00:00",
    "by": "mariann.gyori"
+  },
+  {
+   "en": "art canvas",
+   "source": "5901900000",
+   "code": "5901900000",
+   "updated": "2026-12-28T06:08:42+00:00",
+   "by": "csilla.szabo"
   },
   {
    "en": "artificial fur fabric",
