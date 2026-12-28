@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 887,
- "updated": "2026-12-28T06:17:45+00:00",
+ "revision": 888,
+ "updated": "2026-12-28T06:17:56+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -7405,6 +7405,14 @@
    "hu": "harisnyatartó",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "gas detector",
+   "hu": "gázszint-jelző",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-28T06:17:56+00:00",
+   "by": "adrienn.ellenbacher"
   },
   {
    "en": "gateway device",
@@ -21572,6 +21580,13 @@
    "code": "8536303000",
    "updated": "2026-12-23T11:15:48+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "gas detector",
+   "source": "9027109000",
+   "code": "9027109000",
+   "updated": "2026-12-28T06:17:56+00:00",
+   "by": "adrienn.ellenbacher"
   },
   {
    "en": "gateway device",
