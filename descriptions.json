@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 889,
- "updated": "2026-12-28T06:18:29+00:00",
+ "revision": 890,
+ "updated": "2026-12-28T06:18:37+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -17707,6 +17707,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "video camera",
+   "hu": "videokamera",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-28T06:18:37+00:00",
+   "by": "csilla.szabo"
+  },
+  {
    "en": "voltage tester",
    "hu": "feszültségmérő",
    "status": "approved",
@@ -23485,6 +23493,13 @@
    "code": "8708299099",
    "updated": "2026-12-23T11:17:52+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "video camera",
+   "source": "8525890000",
+   "code": "8525890000",
+   "updated": "2026-12-28T06:18:37+00:00",
+   "by": "csilla.szabo"
   },
   {
    "en": "walkie talkie",
