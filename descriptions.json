@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 894,
- "updated": "2026-12-28T06:19:34+00:00",
+ "revision": 895,
+ "updated": "2026-12-28T06:19:58+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -16229,6 +16229,14 @@
    "by": "lili.lorge"
   },
   {
+   "en": "swimming goggles",
+   "hu": "úszószemüveg",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-28T06:19:58+00:00",
+   "by": "adrienn.ellenbacher"
+  },
+  {
    "en": "swimming nose clip",
    "hu": "orrcsipesz úszáshoz",
    "status": "approved",
@@ -23217,6 +23225,13 @@
    "code": "9404909000",
    "updated": "2026-12-17T11:17:04+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "swimming goggles",
+   "source": "9004901000",
+   "code": "9004901000",
+   "updated": "2026-12-28T06:19:58+00:00",
+   "by": "adrienn.ellenbacher"
   },
   {
    "en": "swivel chairs with height adjustment",
