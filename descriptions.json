@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 869,
- "updated": "2026-12-28T06:10:21+00:00",
+ "revision": 870,
+ "updated": "2026-12-28T06:10:28+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -8644,6 +8644,14 @@
    "source": "kozos",
    "updated": "2026-10-16T11:30:53+00:00",
    "by": "adrienn.ellenbacher"
+  },
+  {
+   "en": "horizontal bars",
+   "hu": "húzódzkodó rúd",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-28T06:10:28+00:00",
+   "by": "csilla.szabo"
   },
   {
    "en": "horizontal bubble",
@@ -21638,6 +21646,13 @@
    "code": "4823908580",
    "updated": "2026-12-18T14:13:07+00:00",
    "by": "mariann.gyori"
+  },
+  {
+   "en": "horizontal bars",
+   "source": "9506919000",
+   "code": "9506919000",
+   "updated": "2026-12-28T06:10:28+00:00",
+   "by": "csilla.szabo"
   },
   {
    "en": "hot melt adhesive stick",
