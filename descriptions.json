@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 880,
- "updated": "2026-12-28T06:15:24+00:00",
+ "revision": 881,
+ "updated": "2026-12-28T06:15:48+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -7397,6 +7397,14 @@
    "hu": "harisnyatartó",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "gateway device",
+   "hu": "Okos lejátszó",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-28T06:15:48+00:00",
+   "by": "csilla.szabo"
   },
   {
    "en": "gauges for length measurement",
@@ -21509,6 +21517,13 @@
    "code": "8536303000",
    "updated": "2026-12-23T11:15:48+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "gateway device",
+   "source": "8517620000",
+   "code": "8517620000",
+   "updated": "2026-12-28T06:15:48+00:00",
+   "by": "csilla.szabo"
   },
   {
    "en": "gauze",
