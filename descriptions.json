@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 848,
- "updated": "2026-12-28T05:57:31+00:00",
+ "revision": 849,
+ "updated": "2026-12-28T06:00:46+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -16274,6 +16274,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "telephone accessories",
+   "hu": "telefon kiegészítő",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-28T06:00:46+00:00",
+   "by": "laszlone.sebok"
+  },
+  {
    "en": "telescope",
    "hu": "Távcső",
    "status": "approved",
@@ -22695,6 +22703,13 @@
    "code": "3306900000",
    "updated": "2026-12-16T11:58:26+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "telephone accessories",
+   "source": "8517180000",
+   "code": "8517180000",
+   "updated": "2026-12-28T06:00:46+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "telescope",
