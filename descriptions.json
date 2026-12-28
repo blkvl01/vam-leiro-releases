@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 870,
- "updated": "2026-12-28T06:10:28+00:00",
+ "revision": 871,
+ "updated": "2026-12-28T06:10:46+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -9680,6 +9680,14 @@
    "hu": "vízmérték",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "light box",
+   "hu": "Fotóstúdió fénydoboz",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-28T06:10:46+00:00",
+   "by": "csilla.szabo"
   },
   {
    "en": "light switch",
@@ -21807,6 +21815,13 @@
    "code": "3926909790",
    "updated": "2026-12-18T14:14:07+00:00",
    "by": "mariann.gyori"
+  },
+  {
+   "en": "light box",
+   "source": "9405423990",
+   "code": "9405423990",
+   "updated": "2026-12-28T06:10:46+00:00",
+   "by": "csilla.szabo"
   },
   {
    "en": "lip gloss",
