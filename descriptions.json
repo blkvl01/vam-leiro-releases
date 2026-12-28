@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 886,
- "updated": "2026-12-28T06:16:51+00:00",
+ "revision": 887,
+ "updated": "2026-12-28T06:17:45+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -13537,6 +13537,14 @@
    "by": "mariann.gyori"
   },
   {
+   "en": "receipt sheet",
+   "hu": "blokknyilvántartó",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-28T06:17:45+00:00",
+   "by": "csilla.szabo"
+  },
+  {
    "en": "receiver",
    "hu": "Digitális-Analóg Átalakító",
    "status": "approved",
@@ -22691,6 +22699,13 @@
    "code": "8205598000",
    "updated": "2026-12-18T09:31:57+00:00",
    "by": "mariann.gyori"
+  },
+  {
+   "en": "receipt sheet",
+   "source": "4820400000",
+   "code": "4820400000",
+   "updated": "2026-12-28T06:17:45+00:00",
+   "by": "csilla.szabo"
   },
   {
    "en": "resistor kit",
