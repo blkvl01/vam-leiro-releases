@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 899,
- "updated": "2026-12-28T06:21:11+00:00",
+ "revision": 900,
+ "updated": "2026-12-28T06:22:08+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -14144,6 +14144,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "sauna suit",
+   "hu": "szauna ruházat",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-28T06:22:07+00:00",
+   "by": "laszlone.sebok"
+  },
+  {
    "en": "sausage machine",
    "hu": "kolbásztöltő",
    "status": "approved",
@@ -22935,6 +22943,13 @@
    "code": "6506910000",
    "updated": "2026-12-18T14:16:25+00:00",
    "by": "mariann.gyori"
+  },
+  {
+   "en": "sauna suit",
+   "source": "6211339000",
+   "code": "6211339000",
+   "updated": "2026-12-28T06:22:07+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "saxophone",
