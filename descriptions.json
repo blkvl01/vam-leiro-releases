@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 860,
- "updated": "2026-12-28T06:05:50+00:00",
+ "revision": 861,
+ "updated": "2026-12-28T06:06:05+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -11060,6 +11060,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "musical instrument bow",
+   "hu": "hangszer vonó",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-28T06:06:05+00:00",
+   "by": "laszlone.sebok"
+  },
+  {
    "en": "musical instrument parts",
    "hu": "gitár kiegészítő készlet",
    "status": "approved",
@@ -21971,6 +21979,13 @@
    "source": "9030320000",
    "code": "9030320000",
    "updated": "2026-12-21T08:28:08+00:00",
+   "by": "laszlone.sebok"
+  },
+  {
+   "en": "musical instrument bow",
+   "source": "3926909790",
+   "code": "3926909790",
+   "updated": "2026-12-28T06:06:05+00:00",
    "by": "laszlone.sebok"
   },
   {
