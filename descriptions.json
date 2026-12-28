@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 872,
- "updated": "2026-12-28T06:11:03+00:00",
+ "revision": 873,
+ "updated": "2026-12-28T06:11:14+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -12034,6 +12034,14 @@
    "by": "nikoletta.sebok"
   },
   {
+   "en": "pastels",
+   "hu": "olajpasztell készlet",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-28T06:11:14+00:00",
+   "by": "csilla.szabo"
+  },
+  {
    "en": "pastry bags",
    "hu": "habzsák",
    "status": "approved",
@@ -22348,6 +22356,13 @@
    "code": "4823908580",
    "updated": "2026-12-18T14:15:46+00:00",
    "by": "mariann.gyori"
+  },
+  {
+   "en": "pastels",
+   "source": "9609901000",
+   "code": "9609901000",
+   "updated": "2026-12-28T06:11:14+00:00",
+   "by": "csilla.szabo"
   },
   {
    "en": "pen set",
