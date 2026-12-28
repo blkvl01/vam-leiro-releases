@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 844,
- "updated": "2026-12-28T05:46:03+00:00",
+ "revision": 845,
+ "updated": "2026-12-28T05:46:34+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -13169,6 +13169,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "rain gauge",
+   "hu": "Esőmérő",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-28T05:46:34+00:00",
+   "by": "laszlone.sebok"
+  },
+  {
    "en": "rain shoes",
    "hu": "esőcipő",
    "status": "approved",
@@ -22117,6 +22125,13 @@
    "code": "9506510000",
    "updated": "2026-12-18T13:33:44+00:00",
    "by": "mariann.gyori"
+  },
+  {
+   "en": "rain gauge",
+   "source": "9015802000",
+   "code": "9015802000",
+   "updated": "2026-12-28T05:46:34+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "ramp",
