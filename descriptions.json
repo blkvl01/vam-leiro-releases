@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 838,
- "updated": "2026-12-28T05:36:41+00:00",
+ "revision": 839,
+ "updated": "2026-12-28T05:39:06+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -2772,6 +2772,14 @@
    "hu": "cellofán ragasztószalag",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "cervical spine retractor",
+   "hu": "Nyaktámasz textil",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-28T05:39:06+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "chain bracelet",
@@ -20346,6 +20354,13 @@
    "source": "8471703000",
    "code": "8471703000",
    "updated": "2026-12-17T01:20:19+00:00",
+   "by": "laszlone.sebok"
+  },
+  {
+   "en": "cervical spine retractor",
+   "source": "6307909899",
+   "code": "6307909899",
+   "updated": "2026-12-28T05:39:06+00:00",
    "by": "laszlone.sebok"
   },
   {
