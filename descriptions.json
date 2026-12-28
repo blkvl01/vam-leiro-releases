@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 895,
- "updated": "2026-12-28T06:19:58+00:00",
+ "revision": 896,
+ "updated": "2026-12-28T06:20:17+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -8139,6 +8139,14 @@
    "source": "kozos",
    "updated": "2026-12-17T10:19:36+00:00",
    "by": "mariann.gyori"
+  },
+  {
+   "en": "hand file",
+   "hu": "Reszelő",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-28T06:20:17+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "hand grip strengthener",
@@ -21839,6 +21847,13 @@
    "code": "8205100000",
    "updated": "2026-12-17T10:19:36+00:00",
    "by": "mariann.gyori"
+  },
+  {
+   "en": "hand file",
+   "source": "8203100000",
+   "code": "8203100000",
+   "updated": "2026-12-28T06:20:17+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "hand mask",
