@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 862,
- "updated": "2026-12-28T06:08:43+00:00",
+ "revision": 863,
+ "updated": "2026-12-28T06:08:54+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -590,6 +590,14 @@
    "hu": "autókarosszéria-elem",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "automatic hand dryer",
+   "hu": "automata érzékelős kézszárító",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-28T06:08:54+00:00",
+   "by": "csilla.szabo"
   },
   {
    "en": "automobile engine frame",
@@ -20182,6 +20190,13 @@
    "code": "8543709099",
    "updated": "2026-12-23T12:18:52+00:00",
    "by": "adrienn.ellenbacher"
+  },
+  {
+   "en": "automatic hand dryer",
+   "source": "8516330000",
+   "code": "8516330000",
+   "updated": "2026-12-28T06:08:54+00:00",
+   "by": "csilla.szabo"
   },
   {
    "en": "automobile exhaust pipe",
