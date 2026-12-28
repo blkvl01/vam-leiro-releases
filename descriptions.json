@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 888,
- "updated": "2026-12-28T06:17:56+00:00",
+ "revision": 889,
+ "updated": "2026-12-28T06:18:29+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -15352,6 +15352,14 @@
    "by": "vivien.haraszti"
   },
   {
+   "en": "solid state disks",
+   "hu": "belső meghajtó",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-28T06:18:29+00:00",
+   "by": "csilla.szabo"
+  },
+  {
    "en": "solid yoga brick",
    "hu": "jógatégla",
    "status": "approved",
@@ -23029,6 +23037,13 @@
    "code": "8481809990",
    "updated": "2026-12-23T13:22:16+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "solid state disks",
+   "source": "8523511000",
+   "code": "8523511000",
+   "updated": "2026-12-28T06:18:29+00:00",
+   "by": "csilla.szabo"
   },
   {
    "en": "speedometer",
