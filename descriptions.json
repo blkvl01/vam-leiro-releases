@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 867,
- "updated": "2026-12-28T06:09:49+00:00",
+ "revision": 868,
+ "updated": "2026-12-28T06:10:04+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -5787,6 +5787,14 @@
    "source": "kozos",
    "updated": "2026-11-05T14:17:53+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "electronic video doorbell",
+   "hu": "Okos Ajtócsengő Kamera",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-28T06:10:04+00:00",
+   "by": "csilla.szabo"
   },
   {
    "en": "electronic wall clock",
@@ -21160,6 +21168,13 @@
    "code": "8536699099",
    "updated": "2026-12-23T11:15:48+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "electronic video doorbell",
+   "source": "8517691000",
+   "code": "8517691000",
+   "updated": "2026-12-28T06:10:04+00:00",
+   "by": "csilla.szabo"
   },
   {
    "en": "engine valve cover",
