@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 890,
- "updated": "2026-12-28T06:18:37+00:00",
+ "revision": 891,
+ "updated": "2026-12-28T06:18:44+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -8034,6 +8034,14 @@
    "hu": "hajszárító turbán",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "hair trimmer",
+   "hu": "hajvágó",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-28T06:18:44+00:00",
+   "by": "adrienn.ellenbacher"
   },
   {
    "en": "hairball trimmer",
@@ -21757,6 +21765,13 @@
    "code": "3307900000",
    "updated": "2026-12-17T07:44:46+00:00",
    "by": "laszlone.sebok"
+  },
+  {
+   "en": "hair trimmer",
+   "source": "8214900000",
+   "code": "8214900000",
+   "updated": "2026-12-28T06:18:44+00:00",
+   "by": "adrienn.ellenbacher"
   },
   {
    "en": "hand carry bag",
