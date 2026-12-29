@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 922,
- "updated": "2026-12-29T12:05:24+00:00",
+ "revision": 923,
+ "updated": "2026-12-29T12:07:00+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -1451,6 +1451,14 @@
    "source": "ellenorzes",
    "updated": "2026-10-14T12:57:25+00:00",
    "by": "Szótárellenőrzés 2026-10-14"
+  },
+  {
+   "en": "bicycle basket",
+   "hu": "Első Kerékpárkosár",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-29T12:06:59+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "bicycle bell",
@@ -20851,6 +20859,13 @@
    "source": "4416000000",
    "code": "4416000000",
    "updated": "2026-12-18T08:51:37+00:00",
+   "by": "mariann.gyori"
+  },
+  {
+   "en": "bicycle basket",
+   "source": "8714999089",
+   "code": "8714999089",
+   "updated": "2026-12-29T12:06:59+00:00",
    "by": "mariann.gyori"
   },
   {
