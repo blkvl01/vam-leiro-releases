@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 929,
- "updated": "2026-12-29T12:20:23+00:00",
+ "revision": 930,
+ "updated": "2026-12-29T12:37:59+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -17708,6 +17708,14 @@
    "note": "„csavarófúró”"
   },
   {
+   "en": "twisted copper wire",
+   "hu": "Növénytámasz",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-29T12:37:59+00:00",
+   "by": "mariann.gyori"
+  },
+  {
    "en": "two-piece swimsuit",
    "hu": "kétrészes fürdőruha",
    "status": "approved",
@@ -24030,6 +24038,20 @@
    "code": "8529106590",
    "updated": "2026-12-16T12:01:41+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "twisted copper wire",
+   "source": "7419809098",
+   "code": "7419809098",
+   "updated": "2026-12-29T12:37:59+00:00",
+   "by": "mariann.gyori"
+  },
+  {
+   "en": "twisted copper wire",
+   "source": "8544429090",
+   "code": "7419809098",
+   "updated": "2026-12-29T12:37:59+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "ukulele",
