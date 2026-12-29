@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 924,
- "updated": "2026-12-29T12:13:52+00:00",
+ "revision": 925,
+ "updated": "2026-12-29T12:15:53+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -4795,6 +4795,14 @@
    "hu": "termékbemutató kártya",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "display mannequin",
+   "hu": "Felfújható manöken",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-29T12:15:53+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "display screen",
@@ -21476,6 +21484,13 @@
    "source": "8541410000",
    "code": "8541410000",
    "updated": "2026-12-18T13:12:38+00:00",
+   "by": "mariann.gyori"
+  },
+  {
+   "en": "display mannequin",
+   "source": "9618000000",
+   "code": "9618000000",
+   "updated": "2026-12-29T12:15:53+00:00",
    "by": "mariann.gyori"
   },
   {
