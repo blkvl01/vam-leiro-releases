@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 909,
- "updated": "2026-12-29T00:55:46+00:00",
+ "revision": 910,
+ "updated": "2026-12-29T00:56:00+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -6969,6 +6969,14 @@
    "source": "ellenorzes",
    "updated": "2026-10-14T12:57:25+00:00",
    "by": "Szótárellenőrzés 2026-10-14"
+  },
+  {
+   "en": "floor scraper",
+   "hu": "multifunkcionális seprű",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-29T00:55:59+00:00",
+   "by": "csilla.szabo"
   },
   {
    "en": "floor-standing furniture base",
@@ -21805,6 +21813,13 @@
    "code": "3606909000",
    "updated": "2026-12-18T14:08:48+00:00",
    "by": "mariann.gyori"
+  },
+  {
+   "en": "floor scraper",
+   "source": "9603909900",
+   "code": "9603909900",
+   "updated": "2026-12-29T00:55:59+00:00",
+   "by": "csilla.szabo"
   },
   {
    "en": "floten",
