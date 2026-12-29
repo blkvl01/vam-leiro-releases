@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 911,
- "updated": "2026-12-29T00:56:20+00:00",
+ "revision": 912,
+ "updated": "2026-12-29T00:56:34+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -8102,6 +8102,14 @@
    "hu": "fodrászeszköz",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "half-body bath wrap",
+   "hu": "fürdőlepedő",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-29T00:56:33+00:00",
+   "by": "csilla.szabo"
   },
   {
    "en": "halter tank tops",
@@ -22052,6 +22060,13 @@
    "code": "8214900000",
    "updated": "2026-12-28T06:18:44+00:00",
    "by": "adrienn.ellenbacher"
+  },
+  {
+   "en": "half-body bath wrap",
+   "source": "6107990020",
+   "code": "6107990020",
+   "updated": "2026-12-29T00:56:33+00:00",
+   "by": "csilla.szabo"
   },
   {
    "en": "hand carry bag",
