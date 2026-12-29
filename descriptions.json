@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 925,
- "updated": "2026-12-29T12:15:53+00:00",
+ "revision": 926,
+ "updated": "2026-12-29T12:16:26+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -9693,6 +9693,14 @@
    "hu": "laptoptáska",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "laser level",
+   "hu": "Szintező",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-29T12:16:25+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "latte flower balls",
@@ -22416,6 +22424,13 @@
    "code": "6307901000",
    "updated": "2026-12-17T11:16:57+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "laser level",
+   "source": "9015301000",
+   "code": "9015301000",
+   "updated": "2026-12-29T12:16:25+00:00",
+   "by": "mariann.gyori"
   },
   {
    "en": "leather fabric",
