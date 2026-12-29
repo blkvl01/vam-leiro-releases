@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 927,
- "updated": "2026-12-29T12:17:10+00:00",
+ "revision": 928,
+ "updated": "2026-12-29T12:18:53+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -15205,6 +15205,14 @@
    "by": "mariann.gyori"
   },
   {
+   "en": "ski pants",
+   "hu": "Sínadrág",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-29T12:18:53+00:00",
+   "by": "mariann.gyori"
+  },
+  {
    "en": "ski suit",
    "hu": "síöltözet",
    "status": "approved",
@@ -23481,6 +23489,13 @@
    "source": "9506999000",
    "code": "9506999000",
    "updated": "2026-12-18T09:34:53+00:00",
+   "by": "mariann.gyori"
+  },
+  {
+   "en": "ski pants",
+   "source": "6203431900",
+   "code": "6203431900",
+   "updated": "2026-12-29T12:18:53+00:00",
    "by": "mariann.gyori"
   },
   {
