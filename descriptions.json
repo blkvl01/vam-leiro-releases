@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 936,
- "updated": "2026-12-30T10:59:55+00:00",
+ "revision": 937,
+ "updated": "2026-12-30T11:00:12+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -16274,6 +16274,14 @@
    "by": "mariann.gyori"
   },
   {
+   "en": "stringed instruments",
+   "hu": "húros hangszer",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2026-12-30T11:00:12+00:00",
+   "by": "erika.csikos"
+  },
+  {
    "en": "strings",
    "hu": "gitár kiegészítő készlet",
    "status": "approved",
@@ -23778,6 +23786,13 @@
    "code": "8206000000",
    "updated": "2026-12-18T12:58:10+00:00",
    "by": "mariann.gyori"
+  },
+  {
+   "en": "stringed instruments",
+   "source": "9202908000",
+   "code": "9202908000",
+   "updated": "2026-12-30T11:00:12+00:00",
+   "by": "erika.csikos"
   },
   {
    "en": "strings",
