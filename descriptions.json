@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 959,
- "updated": "2027-01-02T08:15:10+00:00",
+ "revision": 960,
+ "updated": "2027-01-02T08:15:42+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -18565,6 +18565,14 @@
    "source": "tanulas-2026-10-14"
   },
   {
+   "en": "webbed gloves",
+   "hu": "úszó kesztyű",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2027-01-02T08:15:42+00:00",
+   "by": "csilla.szabo"
+  },
+  {
    "en": "wedges",
    "hu": "szétszerelő ék",
    "status": "approved",
@@ -24582,6 +24590,13 @@
    "code": "3214900000",
    "updated": "2026-12-17T09:14:51+00:00",
    "by": "laszlone.sebok"
+  },
+  {
+   "en": "webbed gloves",
+   "source": "9506290000",
+   "code": "9506290000",
+   "updated": "2027-01-02T08:15:42+00:00",
+   "by": "csilla.szabo"
   },
   {
    "en": "welding head",
