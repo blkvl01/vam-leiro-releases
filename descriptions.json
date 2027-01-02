@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 938,
- "updated": "2027-01-02T08:03:42+00:00",
+ "revision": 939,
+ "updated": "2027-01-02T08:05:27+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -70,6 +70,14 @@
    "hu": "játéktartozék",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "accordion",
+   "hu": "Hatszögletű Harmonika",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2027-01-02T08:05:27+00:00",
+   "by": "csilla.szabo"
   },
   {
    "en": "acne needle",
@@ -20692,6 +20700,13 @@
    "code": "3926400000",
    "updated": "2026-12-18T14:09:55+00:00",
    "by": "mariann.gyori"
+  },
+  {
+   "en": "accordion",
+   "source": "9205909000",
+   "code": "9205909000",
+   "updated": "2027-01-02T08:05:27+00:00",
+   "by": "csilla.szabo"
   },
   {
    "en": "acne patch",
