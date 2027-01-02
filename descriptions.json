@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 957,
- "updated": "2027-01-02T08:14:49+00:00",
+ "revision": 958,
+ "updated": "2027-01-02T08:14:57+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -16856,6 +16856,14 @@
    "by": "Szótárellenőrzés 2026-10-14"
   },
   {
+   "en": "tanning oil",
+   "hu": "Barnítóolaj",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2027-01-02T08:14:57+00:00",
+   "by": "laszlone.sebok"
+  },
+  {
    "en": "tap wrench",
    "hu": "menetfúró-hajtó",
    "status": "approved",
@@ -24146,6 +24154,13 @@
    "code": "9609909000",
    "updated": "2026-12-17T10:35:03+00:00",
    "by": "mariann.gyori"
+  },
+  {
+   "en": "tanning oil",
+   "source": "3304990000",
+   "code": "3304990000",
+   "updated": "2027-01-02T08:14:57+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "tattoo machine",
