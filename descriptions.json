@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 940,
- "updated": "2027-01-02T08:05:43+00:00",
+ "revision": 941,
+ "updated": "2027-01-02T08:05:56+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -10506,6 +10506,14 @@
    "hu": "jelölőgyűrű",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "marking vest",
+   "hu": "sportmez",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2027-01-02T08:05:56+00:00",
+   "by": "csilla.szabo"
   },
   {
    "en": "mascara",
@@ -22787,6 +22795,13 @@
    "code": "3402509000",
    "updated": "2026-12-17T07:48:04+00:00",
    "by": "laszlone.sebok"
+  },
+  {
+   "en": "marking vest",
+   "source": "6110309900",
+   "code": "6110309900",
+   "updated": "2027-01-02T08:05:56+00:00",
+   "by": "csilla.szabo"
   },
   {
    "en": "mascara",
