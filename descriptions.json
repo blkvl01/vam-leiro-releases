@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 953,
- "updated": "2027-01-02T08:14:08+00:00",
+ "revision": 954,
+ "updated": "2027-01-02T08:14:11+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -8502,6 +8502,14 @@
    "source": "ellenorzes",
    "updated": "2026-10-14T12:57:25+00:00",
    "by": "Szótárellenőrzés 2026-10-14"
+  },
+  {
+   "en": "hanging sleeve",
+   "hu": "pisztolytartó táska",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2027-01-02T08:14:11+00:00",
+   "by": "csilla.szabo"
   },
   {
    "en": "hanging straps",
@@ -22504,6 +22512,13 @@
    "code": "8202100000",
    "updated": "2026-12-17T10:19:55+00:00",
    "by": "mariann.gyori"
+  },
+  {
+   "en": "hanging sleeve",
+   "source": "3926909790",
+   "code": "3926909790",
+   "updated": "2027-01-02T08:14:11+00:00",
+   "by": "csilla.szabo"
   },
   {
    "en": "hardness tester",
