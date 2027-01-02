@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 948,
- "updated": "2027-01-02T08:11:25+00:00",
+ "revision": 949,
+ "updated": "2027-01-02T08:11:40+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -10343,6 +10343,14 @@
    "source": "kozos",
    "updated": "2026-12-17T01:29:44+00:00",
    "by": "laszlone.sebok"
+  },
+  {
+   "en": "magnifying glass",
+   "hu": "rovargyűjtő készlet",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2027-01-02T08:11:40+00:00",
+   "by": "csilla.szabo"
   },
   {
    "en": "mahjong for board game",
@@ -22836,6 +22844,13 @@
    "code": "8505119099",
    "updated": "2026-12-18T09:03:55+00:00",
    "by": "mariann.gyori"
+  },
+  {
+   "en": "magnifying glass",
+   "source": "9011800000",
+   "code": "9011800000",
+   "updated": "2027-01-02T08:11:40+00:00",
+   "by": "csilla.szabo"
   },
   {
    "en": "mahjong for board game",
