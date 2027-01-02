@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 946,
- "updated": "2027-01-02T08:08:14+00:00",
+ "revision": 947,
+ "updated": "2027-01-02T08:11:22+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -2399,6 +2399,14 @@
    "source": "kozos",
    "updated": "2026-12-16T11:48:18+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "car display",
+   "hu": "autós kijelző",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2027-01-02T08:11:22+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "car door lock",
@@ -21252,6 +21260,13 @@
    "code": "8543709099",
    "updated": "2026-12-16T11:48:18+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "car display",
+   "source": "8527219800",
+   "code": "8527219800",
+   "updated": "2027-01-02T08:11:22+00:00",
+   "by": "laszlone.sebok"
   },
   {
    "en": "car horn",
