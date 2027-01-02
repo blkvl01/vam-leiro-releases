@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 947,
- "updated": "2027-01-02T08:11:22+00:00",
+ "revision": 948,
+ "updated": "2027-01-02T08:11:25+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -7449,6 +7449,14 @@
    "hu": "játékkonzol",
    "status": "approved",
    "source": "tanulas-2026-10-14"
+  },
+  {
+   "en": "game console accessories",
+   "hu": "érintőképernyős ujjvédő",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2027-01-02T08:11:25+00:00",
+   "by": "csilla.szabo"
   },
   {
    "en": "game controller",
@@ -22212,6 +22220,13 @@
    "code": "8536303000",
    "updated": "2026-12-23T11:15:48+00:00",
    "by": "vivien.haraszti"
+  },
+  {
+   "en": "game console accessories",
+   "source": "9504500000",
+   "code": "9504500000",
+   "updated": "2027-01-02T08:11:25+00:00",
+   "by": "csilla.szabo"
   },
   {
    "en": "garden hoe",
