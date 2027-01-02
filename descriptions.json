@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 949,
- "updated": "2027-01-02T08:11:40+00:00",
+ "revision": 950,
+ "updated": "2027-01-02T08:12:04+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -17805,6 +17805,14 @@
    "note": "„cső teteje”"
   },
   {
+   "en": "tuning fork",
+   "hu": "Hangvillák Jógához és Meditációhoz",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2027-01-02T08:12:04+00:00",
+   "by": "csilla.szabo"
+  },
+  {
    "en": "turning tool",
    "hu": "esztergaszerszám-esztergapenge",
    "status": "approved",
@@ -24279,6 +24287,13 @@
    "code": "9006910000",
    "updated": "2026-12-17T10:38:58+00:00",
    "by": "mariann.gyori"
+  },
+  {
+   "en": "tuning fork",
+   "source": "9209994000",
+   "code": "9209994000",
+   "updated": "2027-01-02T08:12:04+00:00",
+   "by": "csilla.szabo"
   },
   {
    "en": "turning tool",
