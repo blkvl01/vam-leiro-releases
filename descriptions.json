@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 945,
- "updated": "2027-01-02T08:07:52+00:00",
+ "revision": 946,
+ "updated": "2027-01-02T08:08:14+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -7527,6 +7527,14 @@
    "source": "ellenorzes",
    "updated": "2026-10-14T12:57:25+00:00",
    "by": "Szótárellenőrzés 2026-10-14"
+  },
+  {
+   "en": "garment steamer",
+   "hu": "Hordozható Mini Ruhavasaló",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2027-01-02T08:08:14+00:00",
+   "by": "csilla.szabo"
   },
   {
    "en": "garters",
@@ -22196,6 +22204,13 @@
    "code": "8201300000",
    "updated": "2026-12-28T06:19:34+00:00",
    "by": "laszlone.sebok"
+  },
+  {
+   "en": "garment steamer",
+   "source": "8516400000",
+   "code": "8516400000",
+   "updated": "2027-01-02T08:08:14+00:00",
+   "by": "csilla.szabo"
   },
   {
    "en": "gas detector",
