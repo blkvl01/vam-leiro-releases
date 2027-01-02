@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "revision": 944,
- "updated": "2027-01-02T08:06:37+00:00",
+ "revision": 945,
+ "updated": "2027-01-02T08:07:52+00:00",
  "entries": [
   {
    "en": "3d decorative elements",
@@ -1346,6 +1346,14 @@
    "source": "kozos",
    "updated": "2026-12-18T11:13:40+00:00",
    "by": "mariann.gyori"
+  },
+  {
+   "en": "bed flag",
+   "hu": "bojtos ágyneműtakaró",
+   "status": "approved",
+   "source": "kozos",
+   "updated": "2027-01-02T08:07:52+00:00",
+   "by": "csilla.szabo"
   },
   {
    "en": "bed pan",
@@ -21019,6 +21027,13 @@
    "code": "6302229000",
    "updated": "2026-12-18T11:13:40+00:00",
    "by": "mariann.gyori"
+  },
+  {
+   "en": "bed flag",
+   "source": "6304110000",
+   "code": "6304110000",
+   "updated": "2027-01-02T08:07:52+00:00",
+   "by": "csilla.szabo"
   },
   {
    "en": "bedside table",
